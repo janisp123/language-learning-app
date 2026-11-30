@@ -4,8 +4,9 @@
 
 - Source: `janisp123/language-learning-app`, canonical `main`; website https://janisp123.github.io/language-learning-app/ and /learn/. Actual hosted bytes require separate verification.
 - Current task remains **L-011**; full audit PR #43 is unmerged. Reading-guide PR #21 remains open and separate; preserve course/audio requirements. L-019/L-020 PR #50 and L-019 banner fix #51 are merged; older pending descriptions of these source slices are superseded. Do not equate merge with hosted verification.
-- MEMORY-001 (Owner approved, added by chat; implementation pending checked merge): compact current checkpoint, exact identity and revisions; [memory protocol](MEMORY_PROTOCOL.md). Read [current checkpoint](WORK_CHECKPOINT.md) before selecting any task. Preserve approved content and publication gates.
+- MEMORY-001 (Owner approved, added by chat; documentation merged; cross-client acceptance pending): compact current checkpoint, exact identity and revisions; [memory protocol](MEMORY_PROTOCOL.md). Read [current checkpoint](WORK_CHECKPOINT.md) before selecting any task. Preserve approved content and publication gates.
 
+## Existing backlog and historical context
 
 **Repository:** `janisp123/language-learning-app` • **Branch of record:** `main` • **Canonical path:** `docs/TD_LIST.md`  
 **Current handoff (2026-11-24):** **L-011 approved ten-cell slice DELIVERED/LIVE0.5.7**, PR47. Shared polite defaults and matching nine new recordings/one existing reuse;142 presentations;all other translations/audio/IDs/options and behavior preserved. [Receipt](delivery/2026-11-24-polite-defaults-live.json). Current task remains L-011:remaining meaning/safety/fluent decisions,F004 Japanese deferred. PR43/21 remain held. Checked publication authorization remains.
