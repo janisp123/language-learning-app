@@ -1,5 +1,10 @@
 # AGENTS.md — instructions for coding and planning agents
 
+## MEMORY-001 — shared durable project memory
+
+Identity: `janisp123/language-learning-app`; canonical backlog on remote `main`; language-learning app and its GitHub Pages routes, not the questionnaire. Read [docs/MEMORY_PROTOCOL.md](docs/MEMORY_PROTOCOL.md); use the compact TD index and current checkpoint, verify actual active branch/PR/head before acting, retrieve relevant evidence only, and save verified progress during work. This supersedes older exhaustive-reading instructions only; all safety, review, authorization, pause, deployment and project-specific gates remain binding.
+
+
 ## Project protocol v1.0 — read before any project action
 
 First fetch current remote `main:docs/TD_LIST.md`; then read this file, `docs/WORK_CHECKPOINT.md` and applicable `docs/DECISIONS.md`. Check overlapping PRs. Standard labels: **chat** = regular ChatGPT, **cw** = ChatGPT Work, **codex** = Codex; **Owner** approves. Follow `docs/AGENT_PROTOCOL.md`; tasks do not authorize themselves. Run `python tools/check_project_protocol.py` and use checked PRs for edits. All product/safety/release rules below remain binding.

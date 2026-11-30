@@ -59,3 +59,5 @@ After reviewing PR46 preparation and being told implementation/audio/publication
 ## CI-owned offline HTML — 2026-11-25 (Owner)
 
 Owner explicitly approved replacing the manual committed-download rule with automatic generation by GitHub Actions. `npm test` builds the canonical portable HTML into ignored `dist/` before testing. CI validates reproducibility and uploads the verified artifact. Authorized Pages deployment must run the checks and stage the exact tested bytes for online/offline use, with equality checks before publication. No agent needs to commit generated HTML. Existing history, checks, privacy and release verification remain intact; held PRs must reconcile against the current pipeline before integration. This supersedes older committed-download instructions, not their historical evidence.
+
+**MEMORY-001 (Owner, 2026-11-30):** shared Git-first memory, exact repository/ref verification and compact current checkpoint; history retained. Existing content, release and approval gates unchanged.
