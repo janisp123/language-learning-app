@@ -206,3 +206,7 @@ The touch-browser regression reproduced the original full-row outline and now pa
 Prior-task completion: PR #17 dark learning mode is merged ataae5147, deployed by44127976379 and passed main CI44127976406. Actual hosted phone-layout checks passed; prior evidence preserved in delivery/2026-11-17-learning-theme-deployment.json and learning-theme-hosted-browser.json.
 
 0.4.11 review delivery: source b3cd10f pushed on PR #18; CI44167704597 passed. Stable Drive upload followed source push and downloaded full bytes compare exactly; receipt delivery/2026-11-17-speaker-highlight-drive-sync.json. No merge/publication at delivery.
+
+## 2026-11-30 — MEMORY-001 STARTED (chat)
+
+Owner approved shared memory upgrade; baseline d8b741aeabb77d419a74ee851d86f2db30ac4f8c. Documentation-only candidate; corrected current PR pointers using GitHub metadata, previous checkpoint retained at exact revision. No app, recordings, workflow or release changes. Tests NOT RUN at start.
