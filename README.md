@@ -10,6 +10,10 @@ I'm Janis. I wanted a simple way to practise useful everyday words and phrases, 
 
 ![The live learning app in English, with an English prompt, four Russian answers and separate pronunciation buttons](docs/images/learning-current.png)
 
+## Why this hosting
+
+GitHub Pages serves the browser app. Lessons and audio don't require an account or an application server, so I link to the demo from my portfolio rather than run another service. [Portfolio hosting choices](https://github.com/janisp123#why-i-host-projects-differently).
+
 ## What works today
 
 - Kids/Adults selection on the learning page:100 items in 10 ten-question lessons per course, practical phrases from lesson 1.
