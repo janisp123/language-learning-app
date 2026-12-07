@@ -1,3 +1,7 @@
+## 0.5.10 — project feedback contact (candidate)
+
+Show the work mailbox next to the correction form so learners can paste and send their copied report themselves. No automatic sending, learner storage, course or audio changes.
+
 ## 0.5.9 — visible unit-completion announcement (chat, pending checks)
 
 Owner reported completion feedback not visible on mobile in0.5.8. Move it from below answer choices to a prominent sticky status banner that remains visible through the next prompt until the learner answers. No extra click, delay, engine or audio changes. Add required Chromium phone-viewport checks to PR and Pages CI. PR50's0.5.8 CI and Pages passed; independent hosted readback was not performed.

@@ -57,7 +57,7 @@ Requires Node 24+ and Python 3.12+. `npm test` first generates `dist/language-le
 
 ## Contributing and project records
 
-Start with [contribution guidance](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md). Helpful feedback includes unclear wording, audio issues and reproducible browser problems; use synthetic examples and never include personal learner information.
+Start with [contribution guidance](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md). Project feedback: [janis@paegle.dev](mailto:janis@paegle.dev). Helpful feedback includes unclear wording, audio issues and reproducible browser problems; use synthetic examples and never include personal learner information.
 
 - [Testing guide and verification limits](docs/BROWSER_TEST_BUILD.md)
 - [Common words and phrases reference library](library/README.md) · [Common-usage audit and proposed corrections](research/common-usage/README.md) (reference/review only)
