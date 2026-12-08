@@ -5,6 +5,8 @@ import tempfile
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import unquote
+from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -12,11 +14,15 @@ BUILDER = ROOT / 'tools/build_browser.py'
 
 class Page(HTMLParser):
     def __init__(self):
-        super().__init__(); self.ids=[]; self.remote=[]; self.scripts=[]
+        super().__init__(); self.ids=[]; self.remote=[]; self.scripts=[]; self.icons=[]
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if 'id' in a: self.ids.append(a['id'])
-        if tag in ('script','img','link','iframe') and ('src' in a or 'href' in a): self.remote.append(a)
+        if (tag == 'link' and a.get('rel') == 'icon' and a.get('type') == 'image/svg+xml'
+                and 'src' not in a and a.get('href', '').startswith('data:image/svg+xml,')):
+            self.icons.append(unquote(a['href'].split(',', 1)[1]))
+        elif tag in ('script','img','link','iframe') and ('src' in a or 'href' in a):
+            self.remote.append(a)
         if tag == 'script': self.scripts.append(a)
 
 class BuildTests(unittest.TestCase):
@@ -34,6 +40,10 @@ class BuildTests(unittest.TestCase):
             html=a.read_text(); page=Page(); page.feed(html)
             self.assertEqual(len(page.ids),len(set(page.ids)))
             self.assertEqual(page.remote,[])
+            self.assertEqual(len(page.icons), 1)
+            icon = ElementTree.fromstring(page.icons[0])
+            self.assertEqual(icon.tag, '{http://www.w3.org/2000/svg}svg')
+            self.assertIn('prefers-color-scheme:dark', page.icons[0])
             self.assertTrue('LanguageEngine' in html, 'engine missing from build')
             self.assertTrue('draft-human-review-pending' in html, 'draft content status missing')
             for name in ['setup','practice','finished','start','choices','restart','direction','course-data','ui-data','feedback','progress','unit-completion','unit-completion-text']:
