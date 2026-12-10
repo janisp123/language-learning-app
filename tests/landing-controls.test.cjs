@@ -40,7 +40,7 @@ test('landing language and theme controls translate, support keyboard, and reset
  await page.keyboard.press('Space');
  }
  assert.equal(titles.size,3);assert.equal(descriptions.size,3);assert.equal(themeLabels.size,3);
- assert.equal(await page.locator('footer p').first().innerText(),'Made by Janis Paegle 2026');
+ assert.equal(await page.locator('footer p').first().innerText(),'paegle.dev · 2026');
  assert.equal(await page.locator('a[href="learn/#theme=dark"]').count(),2);
  assert.equal(await page.locator('a[href="language-learning-test.html"]').count(),1);
  await page.locator('[data-language="ru"]').click();await page.locator('#theme-toggle').click();

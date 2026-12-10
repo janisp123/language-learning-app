@@ -214,3 +214,7 @@ Prior-task completion: PR #17 dark learning mode is merged ataae5147, deployed b
 ## 2026-11-30 — MEMORY-001 STARTED (chat)
 
 Owner approved shared memory upgrade; baseline d8b741aeabb77d419a74ee851d86f2db30ac4f8c. Documentation-only candidate; corrected current PR pointers using GitHub metadata, previous checkpoint retained at exact revision. No app, recordings, workflow or release changes. Tests NOT RUN at start.
+
+### 2026-12-10 · App footer credit — LOCAL VERIFIED (not released)
+
+The app credit uses paegle.dev · 2026. A phone-sized browser verified the link opens separately without a referrer. No publication.
