@@ -11,6 +11,8 @@
 
 ## Parked task navigation
 
+### L-011 (parked)
+
 - L-011 and L-010: content and reading-guide candidates #43/#21 remain separate and unmerged; reconcile exact current state if selected. L-019/L-020 source merged as noted above; no new publication claim.
 - Other task IDs L-001–009, L-019/020, prior delivery and standing execution authorization are retained in the pinned prior inventory. Historical completion labels must be checked against current Git and hosted evidence; no task is marked complete by this compaction. Preserve original language, audio, licensing and release requirements.
 
