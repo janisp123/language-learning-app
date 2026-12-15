@@ -1,5 +1,10 @@
 # Shared AI project protocol — v1.0
 
+## Execution focus (Owner, 2026-12-15)
+
+One explicit owner-selected objective per worker. Dot (`dt`), Chat (`chat`), Work (`cw`) and Codex (`codex`) are distinct workers. Owner STOP/PAUSE overrides old approvals and scheduled prompts. A wake is a notification, never task authority. Finish the current authorized objective and in-scope dependency steps; on a genuine blocker record one next action and park, without automatically switching projects or unrelated tasks. Backlog entries and historical evidence are navigation, not authorization. Read the compact current task/checkpoint first; verify exact PR and evidence. Preserve stronger project-specific security, privacy, independent review, CI and release gates.
+
+
 MEMORY-001: follow [MEMORY_PROTOCOL.md](MEMORY_PROTOCOL.md) for compact startup and exact repository/ref/PR recovery. Existing preflight requirements remain logical checks, not full historical reads; resume an existing authorized branch. No gate changes.
 
 

@@ -1,5 +1,7 @@
 # Current working checkpoint
 
+- **2026-12-15:** No new product objective selected by governance repair. Recover only the explicit owner objective; do not select a new project or task on a wake or blocker. All existing review, privacy and publication gates remain binding.
+
 Current task: L-011
 
 ## Current state (replace, do not append)
