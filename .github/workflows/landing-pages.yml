@@ -38,14 +38,13 @@ jobs:
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
         with:
           enablement: false
-      - name: Stage the landing page and browser test build only
+      - name: Stage on-demand site and verify standalone download parity
         run: |
           python tools/build_browser.py --output dist/rebuilt.html
           cmp dist/language-learning-test.html dist/rebuilt.html
-          python tools/build_site.py --output dist/landing --tested-app dist/language-learning-test.html
-          cmp dist/language-learning-test.html dist/landing/learn/index.html
+          python tools/build_site.py --output dist/landing --on-demand-audio
           cmp dist/language-learning-test.html dist/landing/language-learning-test.html
-          sha256sum dist/language-learning-test.html
+          sha256sum dist/landing/learn/index.html dist/landing/language-learning-test.html
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           path: dist/landing

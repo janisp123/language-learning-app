@@ -4,7 +4,7 @@ import hashlib
 from pathlib import Path
 from content_loader import read_module, require, text
 
-def load_audio(root: Path, course: dict, manifest=None):
+def load_audio(root: Path, course: dict, manifest=None, *, source_for_clip=None):
     if manifest is None:
         manifest = read_module(root/'content', 'audio/manifest.json')
     require(manifest.get('schemaVersion') == 1, 'unsupported audio schema')
@@ -38,12 +38,15 @@ def load_audio(root: Path, course: dict, manifest=None):
             except OSError as error:
                 raise ValueError('missing audio clip') from error
             require(len(data) > 100 and (data.startswith(b'ID3') or data[0] == 255), 'invalid MP3 clip')
-            require(hashlib.sha256(data).hexdigest() == entry.get('sha256'), 'audio checksum mismatch')
-            clips[language][ident] = {'text':entry['text'], 'src':'data:audio/mpeg;base64,' + base64.b64encode(data).decode('ascii')}
+            digest = hashlib.sha256(data).hexdigest()
+            require(digest == entry.get('sha256'), 'audio checksum mismatch')
+            src = (source_for_clip(data, digest) if source_for_clip is not None
+                   else 'data:audio/mpeg;base64,' + base64.b64encode(data).decode('ascii'))
+            clips[language][ident] = {'text': entry['text'], 'src': src}
     return {'directions':directions, 'clips':clips, 'ui':ui}
 
 
-def load_all_course_audio(root:Path, legacy_course:dict, focused_data:dict):
+def load_all_course_audio(root:Path, legacy_course:dict, focused_data:dict, *, source_for_clip=None):
     """Combine new-only recordings without changing the protected legacy manifest."""
     import copy
     original=read_module(root/'content','audio/manifest.json')
@@ -61,4 +64,4 @@ def load_all_course_audio(root:Path, legacy_course:dict, focused_data:dict):
     bank['phrases']+=focused_data['extensions']
     bank['contentVersion']=focused_data['contentVersion']
     merged['contentVersion']=bank['contentVersion']
-    return load_audio(root,bank,merged)
+    return load_audio(root,bank,merged,source_for_clip=source_for_clip)
