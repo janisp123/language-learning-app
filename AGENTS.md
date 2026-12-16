@@ -1,5 +1,9 @@
 # AGENTS.md — instructions for coding and planning agents
 
+## Task-specific rule lookup
+
+Before each new or resumed task, fetch the current remote [TD entry](docs/TD_LIST.md) and [checkpoint](docs/WORK_CHECKPOINT.md); read the mandatory authority, STOP, safety and release rules here and in the local project protocol. Verify the exact revision and overlapping PRs. Then read the complete applicable sections, including exceptions and dependencies, from the local [project protocol](docs/AGENT_PROTOCOL.md), [memory protocol](docs/MEMORY_PROTOCOL.md), and [decisions](docs/DECISIONS.md). Skip unrelated history. If a necessary rule is missing or conflicts, hold the affected action. This navigation does not change approvals or local safeguards.
+
 ## MEMORY-001 — shared durable project memory
 
 Identity: `janisp123/language-learning-app`; canonical backlog on remote `main`; language-learning app and its GitHub Pages routes, not the questionnaire. Read [docs/MEMORY_PROTOCOL.md](docs/MEMORY_PROTOCOL.md); use the compact TD index and current checkpoint, verify actual active branch/PR/head before acting, retrieve relevant evidence only, and save verified progress during work. This supersedes older exhaustive-reading instructions only; all safety, review, authorization, pause, deployment and project-specific gates remain binding.
@@ -13,7 +17,7 @@ First fetch current remote `main:docs/TD_LIST.md`; then read this file, `docs/WO
 
 This applies to project work by **chat**, **cw** and **codex**, including after a tool or usage-limit interruption. The phrase is not automatic authorization to code:
 
-- **"Continue" (alone): READ-ONLY preflight.** Fetch current remote `main:docs/TD_LIST.md` first, read this file, checkpoint, decisions, relevant evidence and open PRs; identify the last verified state and any conflicts. Reply with the specific task/ID, what was completed, what remains, the smallest next change, tests/risks and **"Should I proceed?"** Do **not** modify files, create branches/PRs, commit, merge, publish or perform external actions until the Owner answers.
+- **"Continue" (alone): READ-ONLY preflight.** Fetch current remote `main:docs/TD_LIST.md` first, read the mandatory rules here, checkpoint, applicable decisions, relevant evidence and overlapping open PRs; identify the last verified state and any conflicts. Reply with the specific task/ID, what was completed, what remains, the smallest next change, tests/risks and **"Should I proceed?"** Do **not** modify files, create branches/PRs, commit, merge, publish or perform external actions until the Owner answers.
 - **"Continue and implement":** The Owner explicitly authorizes execution of an already-approved, clearly identified scope. Still do the full preflight, check conflicts and proceed only with previously approved decisions; stop to request approval for new choices, changed scope, ambiguous repository/task, destructive actions, merges or releases requiring separate approval.
 - **"Check status":** Read-only status report; no implementation and no approval question required unless an ambiguity prevents a meaningful answer.
 - If the project or task is ambiguous, ask which one; do not invent a handoff. Usage limits resetting never trigger automatic work.
@@ -54,7 +58,7 @@ Read the checkpoint's standalone `Current task: L-NNN` line and match it to `doc
 - Prefer **one small task or independently testable slice per branch/PR**. Do not rebuild a verified component because a new prompt is vague.
 - Before editing, state the intended files, behavior, relevant tests and any impact on releases or saved progress.
 - Implement, test, commit, and document evidence. Include task ID, files, outcomes, checks, commit/PR reference and one clear next step.
-- Keep `main` stable. Open a PR; **do not merge or publish an app release without requested authorization**. Never force push or overwrite active changes without an explicit owner decision.
+- Keep `main` stable and use a checked PR. Do not ask again for an eligible routine merge or release already included in the Owner-approved scope. Keep independent review, required checks, the recorded target, and the separate Google Play publication gate; bare `Continue` stays read-only. Never force push or overwrite active changes without an explicit owner decision.
 - If interrupted, update the checkpoint with **DONE / PARTIAL / BLOCKED**, commit and next action. A local file is not proof GitHub or Google Play was updated.
 - Any agent that changes code should be identified truthfully. Do not claim Codex implemented documentation authored by ChatGPT.
 
