@@ -30,6 +30,11 @@ jobs:
           python tools/build_browser.py --output dist/rebuilt.html
           cmp dist/language-learning-test.html dist/rebuilt.html
           sha256sum dist/language-learning-test.html
+      - name: Verify the hosted layout without publishing
+        run: |
+          python tools/build_site.py --output dist/landing --on-demand-audio
+          cmp dist/language-learning-test.html dist/landing/language-learning-test.html
+          sha256sum dist/landing/learn/index.html dist/landing/language-learning-test.html
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: language-learning-test

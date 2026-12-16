@@ -7,10 +7,11 @@ from content_loader import load_content
 from audio_loader import load_audio, load_all_course_audio
 from focused_loader import load_focused_content
 
-def build(root: Path, output: Path) -> Path:
+def build(root: Path, output: Path, *, source_for_clip=None) -> Path:
     course, locales = load_content(root)
     focused=load_focused_content(root, course) if (root/'content/focused/catalog.json').exists() else None
-    audio=load_all_course_audio(root,course,focused) if focused else load_audio(root,course)
+    audio = (load_all_course_audio(root, course, focused, source_for_clip=source_for_clip)
+             if focused else load_audio(root, course, source_for_clip=source_for_clip))
     default_source = course['defaultDirection'].split('-')[0]
     default_ui = locales[default_source]
     template = (root / 'web/index.html').read_text(encoding='utf-8')
