@@ -4,7 +4,7 @@
 
 Focused **Kids and Adults courses with 100 words and short expressions each**:80 shared communication basics plus 20 for school/play or everyday shopping/travel. All six Latvian/Russian/English directions, plus English → Japanese. The original 510-item course remains available separately. Free to try in a browser, with pronunciation and no account or installation.
 
-**Browser review build: 0.5.9.** Makes remaining-unit feedback visible in a prominent, sticky announcement during the transition to the next lesson. Final course congratulations and automated offline generation are retained. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
+**Browser review build: 0.5.10.** The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
 
 I'm Janis. I wanted a simple way to practise useful everyday words and phrases, and a chance to see how far an idea could go with AI assistance. I use ChatGPT and Codex to help turn requirements into code, tests and working applications. This is a hobby project: I enjoy experimenting, checking the results and learning as I build.
 
@@ -15,7 +15,7 @@ I'm Janis. I wanted a simple way to practise useful everyday words and phrases, 
 - Kids/Adults selection on the learning page:100 items in 10 ten-question lessons per course, practical phrases from lesson 1.
 - The Full option in the same course selector contains 510 items. Stable IDs and unrelated content/recordings are preserved; approved corrections are recorded in the changelog.
 - Exactly seven directions: all six between Latvian, Russian and English, plus **English → Japanese only**. Japanese answers use Japanese script; this direction keeps the English interface.
-- Bundled pronunciation for every item in all four languages. The current prompt attempts playback automatically; its speaker replays it if autoplay is blocked. Each answer has its own speaker, which plays without submitting an answer.
+- Pronunciation for every item in all four languages. The current prompt attempts playback automatically; its speaker replays it if autoplay is blocked. Each answer has its own speaker, which plays without submitting an answer.
 - A responsive browser interface with light/dark mode. The project website has EN/RU/LV reading controls; the learning interface follows the source language.
 - Offline practice after downloading the self-contained HTML. No accounts, ads or tracking in the app.
 
@@ -45,7 +45,7 @@ python -m unittest discover -s tests -p 'test_*.py' -v
 python tools/build_browser.py
 ```
 
-Requires Node 24+ and Python 3.12+. `npm test` first generates `dist/language-learning-test.html` from canonical sources. CI checks that a second build is identical and uploads the verified artifact. Pages publishes the exact tested bytes as the browser app and offline download.
+Requires Node 24+ and Python 3.12+. `npm test` first generates `dist/language-learning-test.html` from canonical sources. CI checks that a second build is identical and uploads the verified artifact. The separately approved Pages workflow publishes the hosted app with on-demand audio and checks that the standalone download matches the tested offline build byte for byte.
 
 | Area | Source |
 |---|---|
