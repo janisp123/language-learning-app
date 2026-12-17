@@ -18,7 +18,7 @@ Course: stable id, source/target language, age-path id, content version
             pronunciation/audio reference if available, distractor options
 ```
 
-Canonical content lives in validated, versioned structured data independent of the presentation code (JSON is a reasonable starting point). Prefer **one source of truth** and content generation/build steps as needed; do not hand-edit duplicate copies. Do not assume native and browser code share the exact same runtime until proven. Shared behavior can be enforced with a single core implementation **or** a common conformance suite, depending on the smallest supportable architecture.
+Canonical content lives in validated, versioned structured data independent of the presentation code (JSON is a reasonable starting point). Prefer **one source of truth** and content generation/build steps as needed; do not hand-edit duplicate copies. Do not assume native and browser code share the exact same runtime until proven. Shared behavior can be enforced with a single core implementation **or** a common conformance suite, depending on the smallest reliable and reusable architecture.
 
 Keep reusable phrases/words referenced by stable IDs. Avoid accidental distinct entries for the same meaning. Languages and age paths are content labels, not hardcoded user-interface assumptions.
 
@@ -89,7 +89,7 @@ The owner requested data-only extension with existing questions/answers preserve
 
 ## Still requiring a deliberate technical decision
 
-The smallest appropriate cross-platform runtime (e.g. common core with wrappers vs portable web implementation with Android integration) and pronunciation delivery must be chosen in L-001. Do not assume a feature/hosting technique is approved merely because it appeared in an earlier brainstorming reply.
+The smallest reliable and reusable cross-platform runtime (e.g. common core with wrappers vs portable web implementation with Android integration) and pronunciation delivery must be chosen in L-001. Do not assume a feature/hosting technique is approved merely because it appeared in an earlier brainstorming reply.
 
 
 ## Owner-authorized English → Japanese addition (2026-11-17)
