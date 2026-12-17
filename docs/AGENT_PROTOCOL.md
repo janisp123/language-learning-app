@@ -33,7 +33,7 @@ These commands apply to project work across **chat**, **cw** and **codex**. A lo
 
 | Owner message | Required behavior |
 | --- | --- |
-| **Continue** | **READ ONLY.** Fetch current remote `main:docs/TD_LIST.md` first; read `AGENTS.md`, checkpoint, decisions, latest code/commits and relevant open PRs. State the exact last verified task/ID, completed versus pending work, planned smallest next change, tests, risks and blockers. Name the next action and who owns it. Request Owner input only if genuinely required. This read-only command never authorizes editing files, creating branches/PRs, committing, pushing, merging, deploying, publishing or taking external actions. |
+| **Continue** | **READ ONLY.** Fetch current remote `main:docs/TD_LIST.md` first; read `AGENTS.md`, checkpoint, decisions, latest code/commits and relevant open PRs. State the exact last verified task/ID, completed versus pending work, the next reliable, reusable change, tests, risks and blockers. Name the next action and who owns it. Request Owner input only if genuinely required. This read-only command never authorizes editing files, creating branches/PRs, committing, pushing, merging, deploying, publishing or taking external actions. |
 | **Continue and implement** | After the same preflight, proceed within the owner's **previously approved scope** only; stop for new decisions, uncertainty, scope changes, risky/destructive action, merges or releases that separately require permission. |
 | **Check status** | Read-only facts; do not implement or prompt for execution approval unless clarification is needed to identify the project. |
 
