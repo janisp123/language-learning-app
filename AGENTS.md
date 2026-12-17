@@ -17,7 +17,7 @@ First fetch current remote `main:docs/TD_LIST.md`; then read this file, `docs/WO
 
 This applies to project work by **chat**, **cw** and **codex**, including after a tool or usage-limit interruption. The phrase is not automatic authorization to code:
 
-- **"Continue" (alone): READ-ONLY preflight.** Fetch current remote `main:docs/TD_LIST.md` first, read the mandatory rules here, checkpoint, applicable decisions, relevant evidence and overlapping open PRs; identify the last verified state and any conflicts. Reply with the specific task/ID, what was completed, what remains, the smallest next change, tests/risks and **"Should I proceed?"** Do **not** modify files, create branches/PRs, commit, merge, publish or perform external actions until the Owner answers.
+- **"Continue" (alone): READ-ONLY preflight.** Fetch current remote `main:docs/TD_LIST.md` first, read the mandatory rules here, checkpoint, applicable decisions, relevant evidence and overlapping open PRs; identify the last verified state and any conflicts. Reply with the specific task/ID, what was completed, what remains, the smallest next change, tests/risks and name the next action and who owns it. Request Owner input only if genuinely required. This read-only command never authorizes modifying files, creating branches/PRs, committing, merging, publishing or performing external actions.
 - **"Continue and implement":** The Owner explicitly authorizes execution of an already-approved, clearly identified scope. Still do the full preflight, check conflicts and proceed only with previously approved decisions; stop to request approval for new choices, changed scope, ambiguous repository/task, destructive actions, merges or releases requiring separate approval.
 - **"Check status":** Read-only status report; no implementation and no approval question required unless an ambiguity prevents a meaningful answer.
 - If the project or task is ambiguous, ask which one; do not invent a handoff. Usage limits resetting never trigger automatic work.
@@ -126,3 +126,7 @@ Owner explicitly requested starting the common-usage implementation and shorteni
 ## Owner-approved CI-owned offline HTML (2026-11-25)
 
 Generate portable HTML from canonical sources automatically via `npm test` / GitHub Actions. Do not commit generated HTML or manually edit it. Verify deterministic build bytes, Node/Python/protocol checks, and exact tested online/offline artifact parity before authorized publication. A source-only PR must be buildable and testable in CI; no locally committed generated download is required. Keep historical receipts intact; use the successful CI artifact and actual public readback for new receipts. L-019 completion messages concern only the current session, never a saved record.
+
+## Operational communication
+
+Use [Attribution and handoffs](https://github.com/janisp123/ai-project-template-public/blob/main/docs/AGENT_PROTOCOL.md#attribution-and-handoffs) for status, next action, copyable relays, reserved approval controls and worker onboarding. Keep all project-specific safeguards; hold the affected action if mandatory rules can't be read.
