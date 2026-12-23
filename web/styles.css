@@ -38,3 +38,48 @@
 .unit-completion{position:sticky;top:.35rem;z-index:4;display:flex;align-items:center;gap:.65rem;padding:.85rem 1rem;margin:0 0 1rem;border:2px solid #3c6a44;border-radius:12px;background:#dfeccf;color:#173e24;font-size:1rem;font-weight:750;line-height:1.35;overflow-wrap:anywhere;box-shadow:0 3px 10px #0002}
 .unit-completion-icon{font-size:1.4rem;flex:none}
 [data-theme="dark"] .unit-completion{background:#244a35;border-color:#8dc79b;color:#ecffe9}
+
+/* Conversation practice shares the quiz palette and respects both themes. */
+#speak-start,#speak-end{font-size:.94rem;font-weight:650;margin:.5rem 0}
+#speak-unit{display:block;color:inherit;background:transparent;border:0;text-align:left;text-decoration:underline;text-underline-offset:.2em;font-size:.95rem;font-weight:650;padding:.25rem 0}
+#speak-dialog .report-heading h2{font-size:1.15rem}
+#speak-dialog{width:min(590px,calc(100% - 1.25rem));padding:1.15rem;line-height:1.45}
+#speak-dialog .report-heading{position:sticky;top:-1.15rem;z-index:1;background:inherit;padding:.45rem 0}
+#speak-dialog h3{margin:.35rem 0;font-size:1.1rem;line-height:1.36;overflow-wrap:anywhere}
+#speak-dialog .eyebrow{font-size:.75rem;margin:.9rem 0}
+#speak-scene p{margin:.45rem 0}
+#speak-dialog .small{font-size:.88rem}
+#speak-status:empty,.speech-hint:empty{display:none}
+.speech-line,.speech-built,.speech-tip{border-radius:11px;background:#edf1e4;padding:.8rem 1rem}
+.speech-line+.speech-line{margin-top:.7rem}
+.speech-line:nth-child(odd){background:#f8e8ca}
+.speech-model{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem .6rem;align-items:center;margin-top:.7rem;overflow-wrap:anywhere}
+.speech-model strong,.speech-built,.speech-hint strong{font-size:1.25rem}
+.speech-reading{grid-column:1;line-height:1.55}
+.speech-model button{grid-column:2;grid-row:1 / span 2}
+#speak-scene .speech-tip{margin:1rem 0;border-left:4px solid #6b9659;font-size:.95rem;background:transparent}
+.speech-actions,.speech-tiles{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.speech-actions button{flex:auto}
+.speech-tiles .speech-tile{overflow-wrap:anywhere;max-width:100%;min-height:48px;font-size:1.1rem;padding:.45rem .8rem;text-align:center}
+.speech-tiles .speech-tile:disabled{opacity:.42}
+#speak-dialog .primary:disabled{opacity:.55}
+.speech-built{min-height:3.75rem;border:1px dashed #6b9659}
+.speech-solution{border-top:1px solid #9cae9e;margin-top:1.25rem;padding-top:.7rem}
+[data-theme="dark"] .speech-line,[data-theme="dark"] .speech-built{background:#294635}
+[data-theme="dark"] .speech-line:nth-child(odd){background:#453b27}
+@media(max-width:440px){
+  #speak-start,#speak-unit{width:100%}
+  #speak-dialog{padding:.8rem}
+  #speak-dialog .report-heading{top:-.8rem}
+  #speak-dialog .primary{padding:.65rem .8rem}
+  .speech-line{padding:.6rem .7rem}
+  #speak-dialog .speech-model button{font-size:.8rem;padding:.3rem .55rem}
+  #speak-dialog .speech-model strong{font-size:1.12rem}
+  #speak-dialog .speech-reading{font-size:.95rem}
+  #speak-dialog label{margin:.25rem 0}
+  #speak-dialog select{margin-bottom:.55rem}
+  #speak-dialog h3{font-size:1.03rem}
+  #speak-dialog .eyebrow{font-size:.75rem;margin:.75rem 0}
+  #speak-dialog .speech-line p{margin:0}
+  .speech-line .speech-model{margin-top:.25rem}
+}

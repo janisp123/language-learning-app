@@ -20,6 +20,7 @@
     renderTheme();
     const focusedNode = $('focused-data');
     const focusedData = focusedNode?.textContent ? JSON.parse(focusedNode.textContent) : null;
+    const speaking = focusedData && globalThis.LanguageSentences?.create(document);
     let legacyCourse = null;
     let course = null;
     let state = null;
@@ -88,9 +89,11 @@
       course = focusedData && $('course-selection').value !== 'full'
         ? E.validateCourse(globalThis.LanguageCourseSelection.select(legacyCourse,focusedData,$('course-selection').value,$('direction').value))
         : legacyCourse;
+      if (speaking) speaking.select($('direction').value, $('course-selection').value);
     }
 
     function clearUnitCompletion() {
+      if (speaking) speaking.clear();
       $('unit-completion').hidden = true;
       $('unit-completion-text').textContent = '';
     }
@@ -179,6 +182,8 @@
         if (ticket !== generation || !pending) return;
         advanceTimer = null;
         $('correction-status').textContent = '';
+        const completedUnit = pending.lessonChanged || pending.completed;
+        const previousIndex = state.lessonIndex;
         state = pending.state; pending = null;
         if (state.phase === 'complete') {
           audio?.reset();
@@ -186,6 +191,7 @@
           screen('finished'); $('finished-title').focus();
         }
         else render(false);
+        if (speaking && completedUnit) speaking.offer(previousIndex, state.phase === 'complete');
       }
       if (pending.feedback.correct) {
         if (audio?.selected) {

@@ -3,9 +3,36 @@ import argparse
 import json
 from html import escape
 from pathlib import Path
-from content_loader import load_content
+from content_loader import load_content, require, text, unique_object
 from audio_loader import load_audio, load_all_course_audio
 from focused_loader import load_focused_content
+
+def load_sentences(root: Path, focused):
+    """Keep the speaking activities separate from scored questions and recording IDs."""
+    packs = {}
+    if not focused:
+        return packs
+    for pair, audience in [('en-ru', 'kids'), ('en-ja', 'adults')]:
+        path = root / 'content' / 'sentences' / (pair + '.json')
+        units = json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=unique_object)
+        blocks = focused['courses'][audience]['blocks']
+        require(isinstance(units, list) and len(units) == len(blocks), f'{pair}: one scene per lesson required')
+        for unit, block in zip(units, blocks):
+            context = pair + '/' + block['id']
+            require(isinstance(unit, dict) and text(unit.get('title')) and text(unit.get('tip')),
+                    f'{context}: missing title or pattern')
+            require('challenge' not in unit or text(unit['challenge']), f'{context}: invalid role play')
+            items = unit.get('items')
+            require(isinstance(items, list) and len(items) == 6, f'{context}: expected six lines')
+            for item in items:
+                require(isinstance(item, list) and len(item) in (3, 4) and all(text(x) and x == x.strip() for x in item),
+                        f'{context}: expected prompt, chunks, situation and optional reading')
+                chunks = item[1].split('|')
+                require(2 <= len(chunks) <= 6 and all(text(x) and x == x.strip() for x in chunks),
+                        f'{context}: invalid sentence pieces')
+            require(len({i[1].replace('|', '') for i in items}) == len(items), f'{context}: repeated target')
+        packs[pair] = {'audience': audience, 'units': units}
+    return packs
 
 def build(root: Path, output: Path, *, source_for_clip=None) -> Path:
     course, locales = load_content(root)
@@ -36,6 +63,10 @@ def build(root: Path, output: Path, *, source_for_clip=None) -> Path:
     html = html.replace('<!--NOSCRIPT-->', noscript)
     ui_data = json.dumps(locales, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
     html = html.replace('<!--UI-->', ui_data)
+    practice = json.dumps(load_sentences(root, focused), ensure_ascii=False, separators=(',', ':'))
+    html = html.replace('<!--SENTENCES-->', practice.replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026'))
+    module = (root/'web/sentences.js').read_text(encoding='utf-8')
+    html = html.replace('<!--SENTENCE-MODULE-->', '<script>\n' + module.replace('</script', '<\\/script') + '\n</script>')
     html = html.replace('<!--COURSE-->', data)
     html = html.replace('<!--FOCUSED-->', json.dumps(focused,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026'))
     audio_data = json.dumps(audio, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')

@@ -1,0 +1,132 @@
+[
+  {
+    "title":"Check on a friend",
+    "challenge":"Check on a friend. Then ask the same question politely of a stranger.",
+    "tip":"Friends often leave out “you” and “I”. Ask 大丈夫？ with a rising voice. Add よ to reassure someone. Use 大丈夫ですか with someone you don’t know.",
+    "items":[
+      ["Are you okay now?", "もう|大丈夫？", "Your friend fell a moment ago and is standing again.", "もうだいじょうぶ？"],
+      ["Yeah, I’m okay now.", "うん、|もう|大丈夫だよ。", "Reassure your friend.", "うん、もうだいじょうぶだよ。"],
+      ["Are you really okay?", "本当に|大丈夫？", "You’re still worried.", "ほんとうにだいじょうぶ？"],
+      ["Yeah, I’m fine.", "うん、|大丈夫だよ。", "Answer a friend warmly.", "うん、だいじょうぶだよ。"],
+      ["I really am okay.", "本当に|大丈夫だよ。", "Your friend doubts you. Reassure them.", "ほんとうにだいじょうぶだよ。"],
+      ["Are you okay?", "大丈夫|ですか？", "Ask a stranger politely.", "だいじょうぶですか？"]
+    ]
+  },
+  {
+    "title":"Catch a fast line",
+    "challenge":"Ask a friend what they just said. Ask them to say it again more slowly.",
+    "tip":"何 is “what”. In fast speech 言っている often becomes 言ってる. Ask a friend to repeat something with もう一回 and the verb in its て form.",
+    "items":[
+      ["What did you just say?", "今、|何て|言ったの？", "You missed a line.", "いま、なんていったの？"],
+      ["I said I’m fine.", "大丈夫だって|言ったの。", "Repeat the reassurance.", "だいじょうぶだっていったの。"],
+      ["Say it again.", "もう|一回|言って。", "Ask a friend for another try.", "もういっかいいって。"],
+      ["Say it slowly.", "ゆっくり|言って。", "A friend is talking too fast.", "ゆっくりいって。"],
+      ["Say it slowly one more time.", "もう一回|ゆっくり|言って。", "Combine both requests.", "もういっかいゆっくりいって。"],
+      ["What are you saying?", "何を|言ってるの？", "Question a surprising claim.", "なにをいってるの？"]
+    ]
+  },
+  {
+    "title":"Make a plan",
+    "challenge":"Ask where a friend is going. Invite them to go to school with you.",
+    "tip":"Put a destination before に or へ. 行く？ asks if somebody is going. 行かない？ can invite a friend. 行こう means “let’s go”.",
+    "items":[
+      ["Where are you going?", "どこに|行くの？", "A friend is heading out.", "どこにいくの？"],
+      ["I’m going to school.", "学校に|行くよ。", "Tell them your destination.", "がっこうにいくよ。"],
+      ["Want to go together?", "一緒に|行かない？", "Invite a friend.", "いっしょにいかない？"],
+      ["Let’s go together.", "一緒に|行こう。", "Agree on a plan.", "いっしょにいこう。"],
+      ["Are you going to school now?", "今から|学校に|行くの？", "Check the plan and the time.", "いまからがっこうにいくの？"],
+      ["Let’s go to school together.", "一緒に|学校に|行こう。", "Make a specific suggestion.", "いっしょにがっこうにいこう。"]
+    ]
+  },
+  {
+    "title":"Offer a snack",
+    "challenge":"Offer tea. Your friend wants water instead. Now ask what they want to eat.",
+    "tip":"Use が with a wish, as in パンが食べたい. Friends often drop を when offering something, so お茶を飲む？ becomes お茶、飲む？",
+    "items":[
+      ["What do you want to eat?", "何が|食べたい？", "Ask a friend at lunchtime.", "なにがたべたい？"],
+      ["I want to eat bread.", "パンが|食べたい。", "Give a simple answer.", "パンがたべたい。"],
+      ["Want some tea?", "お茶、|飲む？", "Offer a friend a drink.", "おちゃ、のむ？"],
+      ["I want some water.", "水|が|飲みたい。", "Say what you want to drink.", "みずがのみたい。"],
+      ["What do you want to drink?", "何が|飲みたい？", "Change the first question to drinks.", "なにがのみたい？"],
+      ["Want to eat together?", "一緒に|食べない？", "Invite someone to lunch.", "いっしょにたべない？"]
+    ]
+  },
+  {
+    "title":"Find someone",
+    "challenge":"Ask where a friend is. They are at school but their bag is at the station.",
+    "tip":"For people and animals, use いる. For things, use ある. Put the place before に. こっち means “this way” or “over here”.",
+    "items":[
+      ["Where are you now?", "今、|どこに|いるの？", "Call a friend you can’t see.", "いま、どこにいるの？"],
+      ["I’m at the station.", "駅に|いるよ。", "Tell them where you are.", "えきにいるよ。"],
+      ["Where’s my bag?", "私の|かばん、|どこに|あるの？", "Ask about an object.", "わたしのかばん、どこにあるの？"],
+      ["It’s over here.", "こっち|に|あるよ。", "Point to the bag.", "こっちにあるよ。"],
+      ["Are you at school now?", "今、|学校に|いるの？", "Check a friend’s location.", "いま、がっこうにいるの？"],
+      ["My bag is at the station.", "私のかばんは|駅に|あるよ。", "Say where you left a thing.", "わたしのかばんはえきにあるよ。"]
+    ]
+  },
+  {
+    "title":"Wait for me",
+    "challenge":"Ask a friend to come over and look at something. Then ask a visitor to wait here politely.",
+    "tip":"A verb ending in て or で can be a short request between friends. Add ください when speaking politely. Listen for ちょっと before a request.",
+    "items":[
+      ["Wait a second!", "ちょっと|待って！", "A friend starts walking away.", "ちょっとまって！"],
+      ["Okay, I’ll wait here.", "うん、|ここで|待つよ。", "Agree to wait.", "うん、ここでまつよ。"],
+      ["Come over here.", "こっち|に|来て。", "Call a friend over.", "こっちにきて。"],
+      ["Look at this.", "これ、|見て。", "Show something to a friend.", "これ、みて。"],
+      ["Please wait here.", "ここで|待って|ください。", "Speak politely to a visitor.", "ここでまってください。"],
+      ["Wait at the station.", "駅|で|待って。", "Tell a friend where to wait.", "えきでまって。"]
+    ]
+  },
+  {
+    "title":"Now, later or tomorrow?",
+    "challenge":"Suggest meeting at school tomorrow at three. Change the place to the station.",
+    "tip":"Time words such as 今日 and 明日 usually need no particle. Use に after a clock time. まだ means “still” or, with a negative, “not yet”.",
+    "items":[
+      ["What time shall we meet tomorrow?", "明日、|何時に|会う？", "Make a plan with a friend.", "あした、なんじにあう？"],
+      ["Let’s meet at three.", "三時に|会おう。", "Suggest a time.", "さんじにあおう。"],
+      ["I’m still at school.", "まだ|学校|に|いるよ。", "Explain why you’re late.", "まだがっこうにいるよ。"],
+      ["I’m going home now.", "今|から|帰るよ。", "Let a friend know you’re leaving.", "いまからかえるよ。"],
+      ["Let’s meet at the station tomorrow.", "明日、|駅で|会おう。", "Combine time, place and suggestion.", "あした、えきであおう。"],
+      ["Are you still at the station?", "まだ|駅に|いるの？", "You’ve just arrived.", "まだえきにいるの？"]
+    ]
+  },
+  {
+    "title":"React to a surprise",
+    "challenge":"Your friend looks surprised. Ask what they saw. Answer that you saw nothing.",
+    "tip":"Listen for どうしたの？ when something seems wrong. 何か means “something”. 何も with a negative means “nothing”.",
+    "items":[
+      ["What’s wrong? Did something happen?", "どうしたの？|何か|あった？", "A friend seems upset.", "どうしたの？なにかあった？"],
+      ["No, it’s nothing.", "ううん、|何でも|ないよ。", "Play down a small worry.", "ううん、なんでもないよ。"],
+      ["Did you see something?", "何か|見た|の？", "React to a sudden noise.", "なにかみたの？"],
+      ["I didn’t see anything.", "何|も|見なかった。", "Say that you saw nothing.", "なにもみなかった。"],
+      ["Did you really see it?", "本当に|見たの？", "A friend tells a surprising story.", "ほんとうにみたの？"],
+      ["Nothing happened.", "何も|なかったよ。", "Reassure the group.", "なにもなかったよ。"]
+    ]
+  },
+  {
+    "title":"Warn a friend",
+    "challenge":"Warn a friend not to go alone. Suggest going home together.",
+    "tip":"The negative form plus で asks someone not to do something. 行って means “go”. 行かないで means “don’t go”. 行って and 言って both sound like いって. Listen to the situation for “go” or “say”.",
+    "items":[
+      ["It’s dangerous! Don’t go!", "危ない！|行かないで！", "A friend is nearing danger.", "あぶない！いかないで！"],
+      ["It’s okay. I won’t go.", "大丈夫。|行かないよ。", "Reassure them.", "だいじょうぶ。いかないよ。"],
+      ["Don’t come over here!", "こっち|に|来ないで！", "Warn someone away.", "こっちにこないで！"],
+      ["Someone, help!", "誰か、|助けて！", "Call for help urgently.", "だれか、たすけて！"],
+      ["Don’t go alone.", "一人で|行かないで。", "Ask a friend to wait for company.", "ひとりでいかないで。"],
+      ["Let’s go home together.", "一緒に|帰ろう。", "Suggest a safe plan.", "いっしょにかえろう。"]
+    ]
+  },
+  {
+    "title":"Meet up after school",
+    "challenge":"Your friend is still at school. Arrange to meet at the station at three today, then invite them to eat with you.",
+    "tip":"Listen for に with where someone is and で with where an action takes place. Now give each reply before looking. Try changing the time, the place or the action.",
+    "items":[
+      ["Are you going home already?", "もう|帰るの？", "After school, a friend grabs their bag.", "もうかえるの？"],
+      ["No, I’m meeting a friend at the station.", "ううん、|駅で|友達と|会うよ。", "Explain your plan.", "ううん、えきでともだちとあうよ。"],
+      ["Want to go to the station together?", "一緒に|駅に|行かない？", "Invite that classmate along.", "いっしょにえきにいかない？"],
+      ["Wait a second. I want to drink some water.", "ちょっと|待って。|水|が|飲みたい。", "Ask for a short pause and explain why.", "ちょっとまって。みずがのみたい。"],
+      ["I’m still at school. Wait at the station.", "まだ|学校に|いるよ。|駅で|待って。", "Phone your friend and give two pieces of information.", "まだがっこうにいるよ。えきでまって。"],
+      ["Let’s meet at the station at three tomorrow.", "明日、|三時に|駅で|会おう。", "Arrange the next meeting from memory.", "あした、さんじにえきであおう。"]
+    ]
+  }
+]
