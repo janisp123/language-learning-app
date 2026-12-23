@@ -1,0 +1,201 @@
+direction,quizUnit,question,concept,cue,target,link,sampleLine,model
+en-ru,1,focused-s01,vocab-0001,hello,здравствуйте,direct,1.3,Здравствуйте! Меня зовут Макс.
+en-ru,1,focused-s02,vocab-0002,goodbye,до свидания,gap,-,
+en-ru,1,focused-s03,vocab-0004,thank you,спасибо,direct,2.4,Спасибо. Теперь я понимаю.
+en-ru,1,focused-s04,vocab-0005,sorry,извините,related,5.1,"Извините, где туалет?"
+en-ru,1,focused-s05,vocab-0006,yes,да,direct,3.2,"Да, конечно. Вот, пожалуйста."
+en-ru,1,focused-s06,vocab-0007,no,нет,direct,4.2,"Нет, спасибо. Я не люблю молоко."
+en-ru,1,focused-s07,focus-s07,My name is Anna,Меня зовут Анна,direct,1.2,Меня зовут Анна. Я из Латвии.
+en-ru,1,focused-s08,focus-s08,What is your name?,Как вас зовут?,direct,1.4,Как вас зовут?
+en-ru,1,focused-s09,focus-s09,Where are you from?,Откуда вы?,gap,-,
+en-ru,1,focused-s10,focus-s10,I am from Latvia,Я из Латвии,direct,1.2,Меня зовут Анна. Я из Латвии.
+en-ru,2,focused-s11,focus-s11,How are you?,Как дела?,gap,-,
+en-ru,2,focused-s12,focus-s12,I am fine,У меня всё хорошо,related,8.1,У тебя всё хорошо?
+en-ru,2,focused-s13,vocab-0504,I don't understand,я не понимаю,direct,2.2,"Я не понимаю. Повторите, пожалуйста."
+en-ru,2,focused-s14,focus-s14,Please repeat that,"Повторите, пожалуйста",direct,2.2,"Я не понимаю. Повторите, пожалуйста."
+en-ru,2,focused-s15,focus-s15,Please speak more slowly,"Говорите медленнее, пожалуйста",direct,2.3,"Говорите медленнее, пожалуйста."
+en-ru,2,focused-s16,focus-s16,What does this mean?,Что это значит?,gap,-,
+en-ru,2,focused-s17,focus-s17,I don’t know,Я не знаю,gap,-,
+en-ru,2,focused-s18,focus-s18-ru,I speak a little Russian,Я немного говорю по-русски,gap,-,
+en-ru,2,focused-s19,focus-s19-en,Do you speak English?,Вы говорите по-английски?,gap,-,
+en-ru,2,focused-s20,focus-s20,Please show me,"Покажите мне, пожалуйста",gap,-,
+en-ru,3,focused-s21,focus-s21,I want water,Я хочу воды,related,3.1,"Можно мне воды, пожалуйста?"
+en-ru,3,focused-s22,vocab-0501,I need help,мне нужна помощь,direct,8.2,Я плохо себя чувствую. Мне нужна помощь.
+en-ru,3,focused-s23,focus-s23,I have a phone,У меня есть телефон,gap,-,
+en-ru,3,focused-s24,focus-s24,I don’t have a phone,У меня нет телефона,gap,-,
+en-ru,3,focused-s25,focus-s25,I like apples,Я люблю яблоки,direct,4.4,Я люблю яблоки.
+en-ru,3,focused-s26,focus-s26,I don’t like milk,Я не люблю молоко,direct,4.2,"Нет, спасибо. Я не люблю молоко."
+en-ru,3,focused-s27,focus-s27,Can I sit here?,Можно здесь сесть?,direct,3.4,Можно здесь сесть?
+en-ru,3,focused-s28,focus-s28,Can you help me?,Вы можете мне помочь?,related,8.4,"Помогите мне, пожалуйста. Мне нужен врач."
+en-ru,3,focused-s29,focus-s29,This one,Вот этот,gap,-,
+en-ru,3,focused-s30,vocab-0265,no thank you,нет спасибо,direct,4.2,"Нет, спасибо. Я не люблю молоко."
+en-ru,4,focused-s31,vocab-0051,water,вода,direct,3.1,"Можно мне воды, пожалуйста?"
+en-ru,4,focused-s32,focus-s32,Food,Еда,gap,-,
+en-ru,4,focused-s33,vocab-0052,bread,хлеб,direct,4.3,Я хочу хлеб и яблоко.
+en-ru,4,focused-s34,vocab-0053,milk,молоко,direct,4.1,Ты хочешь молоко?
+en-ru,4,focused-s35,vocab-0054,tea,чай,gap,-,
+en-ru,4,focused-s36,vocab-0055,apple,яблоко,direct,3.3,Можно мне яблоко?
+en-ru,4,focused-s37,focus-s37,I am hungry,Я хочу есть,gap,-,
+en-ru,4,focused-s38,focus-s38,I am thirsty,Я хочу пить,gap,-,
+en-ru,4,focused-s39,focus-s39,"More, please","Ещё, пожалуйста",gap,-,
+en-ru,4,focused-s40,focus-s40,"Enough, thank you","Хватит, спасибо",gap,-,
+en-ru,5,focused-s41,focus-s41,Where is the toilet?,Где туалет?,direct,5.1,"Извините, где туалет?"
+en-ru,5,focused-s42,vocab-0033,here,здесь,direct,3.4,Можно здесь сесть?
+en-ru,5,focused-s43,vocab-0034,there,там,direct,5.4,"Школа там, справа."
+en-ru,5,focused-s44,vocab-0071,left,налево,direct,5.2,"Иди прямо, потом налево."
+en-ru,5,focused-s45,vocab-0072,right,направо,related,5.4,"Школа там, справа."
+en-ru,5,focused-s46,vocab-0073,straight,прямо,direct,5.2,"Иди прямо, потом налево."
+en-ru,5,focused-s47,vocab-0041,home,дом,gap,-,
+en-ru,5,focused-s48,vocab-0049,toilet,туалет,direct,5.1,"Извините, где туалет?"
+en-ru,5,focused-s49,focus-s49,Let’s go,Пойдём,gap,-,
+en-ru,5,focused-s50,focus-s50,Please wait,"Подождите, пожалуйста",related,10.3,"Подожди меня, пожалуйста."
+en-ru,6,focused-s51,vocab-0021,one,один,direct,6.3,У меня одно яблоко.
+en-ru,6,focused-s52,vocab-0022,two,два,direct,6.2,У меня два яблока.
+en-ru,6,focused-s53,vocab-0023,three,три,direct,6.5,У меня три яблока.
+en-ru,6,focused-s54,vocab-0024,four,четыре,direct,7.4,Встретимся завтра в четыре.
+en-ru,6,focused-s55,vocab-0025,five,пять,direct,6.4,У меня пять яблок.
+en-ru,6,focused-s56,vocab-0026,six,шесть,direct,6.6,У меня шесть яблок.
+en-ru,6,focused-s57,vocab-0027,seven,семь,gap,-,
+en-ru,6,focused-s58,vocab-0028,eight,восемь,gap,-,
+en-ru,6,focused-s59,vocab-0029,nine,девять,gap,-,
+en-ru,6,focused-s60,vocab-0030,ten,десять,gap,-,
+en-ru,7,focused-s61,vocab-0305,today,сегодня,direct,7.3,Встретимся сегодня?
+en-ru,7,focused-s62,vocab-0306,tomorrow,завтра,direct,7.1,Во сколько встретимся завтра?
+en-ru,7,focused-s63,vocab-0035,now,сейчас,related,2.4,Спасибо. Теперь я понимаю.
+en-ru,7,focused-s64,vocab-0036,later,позже,gap,-,
+en-ru,7,focused-s65,focus-s65,What time is it?,Который час?,gap,-,
+en-ru,7,focused-s66,focus-s66,What time shall we meet?,Во сколько встретимся?,direct,7.1,Во сколько встретимся завтра?
+en-ru,7,focused-s67,vocab-0461,good,хороший,gap,-,
+en-ru,7,focused-s68,vocab-0462,bad,плохой,gap,-,
+en-ru,7,focused-s69,vocab-0451,big,большой,gap,-,
+en-ru,7,focused-s70,vocab-0452,small,маленький,gap,-,
+en-ru,8,focused-s71,focus-s71,Help!,Помогите,related,8.4,"Помогите мне, пожалуйста. Мне нужен врач."
+en-ru,8,focused-s72,focus-s72,Stop!,Прекратите,gap,-,
+en-ru,8,focused-s73,focus-s73,I don’t want that,Я этого не хочу,gap,-,
+en-ru,8,focused-s74,focus-s74,I am lost,Я не могу найти дорогу,gap,-,
+en-ru,8,focused-s75,focus-s75,I am hurt,У меня травма,gap,-,
+en-ru,8,focused-s76,focus-s76,I feel unwell,Я плохо себя чувствую,direct,8.2,Я плохо себя чувствую. Мне нужна помощь.
+en-ru,8,focused-s77,vocab-0503,I need a doctor,мне нужен врач,direct,8.4,"Помогите мне, пожалуйста. Мне нужен врач."
+en-ru,8,focused-s78,vocab-0505,please call an ambulance,пожалуйста вызовите скорую помощь,gap,-,
+en-ru,8,focused-s79,vocab-0506,please call the police,пожалуйста вызовите полицию,gap,-,
+en-ru,8,focused-s80,vocab-0171,phone,телефон,gap,-,
+en-ru,9,focused-k01,vocab-0015,friend,друг,gap,-,
+en-ru,9,focused-k02,focus-k02,Mum,Мама,direct,8.3,Мне нужно позвонить маме.
+en-ru,9,focused-k03,focus-k03,Dad,Папа,gap,-,
+en-ru,9,focused-k04,vocab-0068,teacher,учитель,gap,-,
+en-ru,9,focused-k05,vocab-0042,school,школа,direct,5.3,Где школа?
+en-ru,9,focused-k06,vocab-0061,book,книга,direct,9.4,Я не могу найти свою книгу.
+en-ru,9,focused-k07,vocab-0063,pen,ручка,direct,9.3,Где моя ручка?
+en-ru,9,focused-k08,vocab-0391,schoolbag,школьный рюкзак,direct,9.1,Где мой рюкзак?
+en-ru,9,focused-k09,vocab-0069,lesson,урок,direct,10.4,Давай поиграем после урока.
+en-ru,9,focused-k10,vocab-0070,break,перемена,gap,-,
+en-ru,10,focused-k11,focus-k11,Can I play?,Можно поиграть?,direct,10.1,Привет! Можно с тобой поиграть?
+en-ru,10,focused-k12,focus-k12,Let’s play,Давай поиграем,direct,10.4,Давай поиграем после урока.
+en-ru,10,focused-k13,focus-k13,It is my turn,Моя очередь,gap,-,
+en-ru,10,focused-k14,focus-k14,It is your turn,Твоя очередь,direct,10.2,Конечно. Твоя очередь.
+en-ru,10,focused-k15,focus-k15,Can I join you?,Можно с вами?,related,10.1,Привет! Можно с тобой поиграть?
+en-ru,10,focused-k16,focus-k16,I need a break,Мне нужен перерыв,gap,-,
+en-ru,10,focused-k17,focus-k17,Wait for me,Подожди меня,direct,10.3,"Подожди меня, пожалуйста."
+en-ru,10,focused-k18,focus-k18,Can I borrow a pen?,Можно взять ручку на время?,gap,-,
+en-ru,10,focused-k19,focus-k19,How do I do this?,Как это сделать?,gap,-,
+en-ru,10,focused-k20,focus-k20,I can’t find my schoolbag,Я не могу найти свой рюкзак,direct,10.6,"Подожди меня, пожалуйста. Я не могу найти свой рюкзак."
+en-ja,1,focused-s01,vocab-0001,hello,こんにちは,gap,-,
+en-ja,1,focused-s02,vocab-0002,goodbye,さようなら,gap,-,
+en-ja,1,focused-s03,vocab-0004,thank you,ありがとうございます,gap,-,
+en-ja,1,focused-s04,vocab-0005,sorry,ごめんなさい,gap,-,
+en-ja,1,focused-s05,vocab-0006,yes,はい,related,1.2,うん、もう大丈夫だよ。
+en-ja,1,focused-s06,vocab-0007,no,いいえ,related,8.2,ううん、何でもないよ。
+en-ja,1,focused-s07,focus-s07,My name is Anna,アンナです,gap,-,
+en-ja,1,focused-s08,focus-s08,What is your name?,名前は何ですか,gap,-,
+en-ja,1,focused-s09,focus-s09,Where are you from?,どこから来ましたか,gap,-,
+en-ja,1,focused-s10,focus-s10,I am from Latvia,ラトビアから来ました,gap,-,
+en-ja,2,focused-s11,focus-s11,How are you?,元気ですか,related,1.6,大丈夫ですか？
+en-ja,2,focused-s12,focus-s12,I am fine,元気です,related,1.4,うん、大丈夫だよ。
+en-ja,2,focused-s13,vocab-0504,I don't understand,分かりません,gap,-,
+en-ja,2,focused-s14,focus-s14,Please repeat that,もう一度お願いします,related,2.3,もう一回言って。
+en-ja,2,focused-s15,focus-s15,Please speak more slowly,もっとゆっくり話してください,related,2.5,もう一回ゆっくり言って。
+en-ja,2,focused-s16,focus-s16,What does this mean?,これはどういう意味ですか,gap,-,
+en-ja,2,focused-s17,focus-s17,I don’t know,わかりません,gap,-,
+en-ja,2,focused-s18,focus-s18-ja,I speak a little Japanese,日本語を少し話せます,gap,-,
+en-ja,2,focused-s19,focus-s19-en,Do you speak English?,英語を話せますか,gap,-,
+en-ja,2,focused-s20,focus-s20,Please show me,見せてください,gap,-,
+en-ja,3,focused-s21,focus-s21,I want water,水が欲しいです,related,4.4,水が飲みたい。
+en-ja,3,focused-s22,vocab-0501,I need help,助けが必要です,related,9.4,誰か、助けて！
+en-ja,3,focused-s23,focus-s23,I have a phone,電話を持っています,gap,-,
+en-ja,3,focused-s24,focus-s24,I don’t have a phone,電話を持っていません,gap,-,
+en-ja,3,focused-s25,focus-s25,I like apples,りんごが好きです,gap,-,
+en-ja,3,focused-s26,focus-s26,I don’t like milk,牛乳が好きではありません,gap,-,
+en-ja,3,focused-s27,focus-s27,Can I sit here?,ここに座ってもいいですか,gap,-,
+en-ja,3,focused-s28,focus-s28,Can you help me?,手伝ってもらえますか,gap,-,
+en-ja,3,focused-s29,focus-s29,This one,これ,direct,6.4,これ、見て。
+en-ja,3,focused-s30,vocab-0265,no thank you,いいえ結構です,gap,-,
+en-ja,4,focused-s31,vocab-0051,water,水,direct,4.4,水が飲みたい。
+en-ja,4,focused-s32,focus-s32,Food,食べ物,gap,-,
+en-ja,4,focused-s33,vocab-0052,bread,パン,direct,4.2,パンが食べたい。
+en-ja,4,focused-s34,vocab-0053,milk,牛乳,gap,-,
+en-ja,4,focused-s35,vocab-0054,tea,お茶,direct,4.3,お茶、飲む？
+en-ja,4,focused-s36,vocab-0055,apple,りんご,gap,-,
+en-ja,4,focused-s37,focus-s37,I am hungry,お腹がすきました,gap,-,
+en-ja,4,focused-s38,focus-s38,I am thirsty,喉が渇きました,gap,-,
+en-ja,4,focused-s39,focus-s39,"More, please",もう少しお願いします,gap,-,
+en-ja,4,focused-s40,focus-s40,"Enough, thank you",もう十分です,gap,-,
+en-ja,5,focused-s41,focus-s41,Where is the toilet?,トイレはどこですか,gap,-,
+en-ja,5,focused-s42,vocab-0033,here,ここ,direct,6.2,うん、ここで待つよ。
+en-ja,5,focused-s43,vocab-0034,there,そこ,gap,-,
+en-ja,5,focused-s44,vocab-0071,left,左,gap,-,
+en-ja,5,focused-s45,vocab-0072,right,右,gap,-,
+en-ja,5,focused-s46,vocab-0073,straight,まっすぐ,gap,-,
+en-ja,5,focused-s47,vocab-0041,home,家,related,7.4,今から帰るよ。
+en-ja,5,focused-s48,vocab-0049,toilet,トイレ,gap,-,
+en-ja,5,focused-s49,focus-s49,Let’s go,行きましょう,related,3.4,一緒に行こう。
+en-ja,5,focused-s50,focus-s50,Please wait,少し待ってください,direct,6.5,ここで待ってください。
+en-ja,6,focused-s51,vocab-0021,one,一,direct,2.3,もう一回言って。
+en-ja,6,focused-s52,vocab-0022,two,二,gap,-,
+en-ja,6,focused-s53,vocab-0023,three,三,direct,7.2,三時に会おう。
+en-ja,6,focused-s54,vocab-0024,four,四,gap,-,
+en-ja,6,focused-s55,vocab-0025,five,五,gap,-,
+en-ja,6,focused-s56,vocab-0026,six,六,gap,-,
+en-ja,6,focused-s57,vocab-0027,seven,七,gap,-,
+en-ja,6,focused-s58,vocab-0028,eight,八,gap,-,
+en-ja,6,focused-s59,vocab-0029,nine,九,gap,-,
+en-ja,6,focused-s60,vocab-0030,ten,十,gap,-,
+en-ja,7,focused-s61,vocab-0305,today,今日,gap,-,
+en-ja,7,focused-s62,vocab-0306,tomorrow,明日,direct,7.1,明日、何時に会う？
+en-ja,7,focused-s63,vocab-0035,now,今,direct,5.1,今、どこにいるの？
+en-ja,7,focused-s64,vocab-0036,later,後で,gap,-,
+en-ja,7,focused-s65,focus-s65,What time is it?,今何時ですか,gap,-,
+en-ja,7,focused-s66,focus-s66,What time shall we meet?,何時に会いましょうか,related,7.1,明日、何時に会う？
+en-ja,7,focused-s67,vocab-0461,good,良い,gap,-,
+en-ja,7,focused-s68,vocab-0462,bad,悪い,gap,-,
+en-ja,7,focused-s69,vocab-0451,big,大きい,gap,-,
+en-ja,7,focused-s70,vocab-0452,small,小さい,gap,-,
+en-ja,8,focused-s71,focus-s71,Help!,助けて,direct,9.4,誰か、助けて！
+en-ja,8,focused-s72,focus-s72,Stop!,やめてください,gap,-,
+en-ja,8,focused-s73,focus-s73,I don’t want that,それは欲しくないです,gap,-,
+en-ja,8,focused-s74,focus-s74,I am lost,道に迷いました,gap,-,
+en-ja,8,focused-s75,focus-s75,I am hurt,けがをしました,gap,-,
+en-ja,8,focused-s76,focus-s76,I feel unwell,具合が悪いです,gap,-,
+en-ja,8,focused-s77,vocab-0503,I need a doctor,医者が必要です,gap,-,
+en-ja,8,focused-s78,vocab-0505,please call an ambulance,救急車を呼んでください,gap,-,
+en-ja,8,focused-s79,vocab-0506,please call the police,警察を呼んでください,gap,-,
+en-ja,8,focused-s80,vocab-0171,phone,電話,gap,-,
+en-ja,9,focused-a01,vocab-0043,shop,店,gap,-,
+en-ja,9,focused-a02,vocab-0271,money,お金,gap,-,
+en-ja,9,focused-a03,focus-a03,Payment card,クレジットカード,gap,-,
+en-ja,9,focused-a04,focus-a04,Cash,現金,gap,-,
+en-ja,9,focused-a05,vocab-0371,bus,バス,gap,-,
+en-ja,9,focused-a06,vocab-0374,train,列車,gap,-,
+en-ja,9,focused-a07,vocab-0378,station,駅,direct,5.2,駅にいるよ。
+en-ja,9,focused-a08,vocab-0380,ticket,切符,gap,-,
+en-ja,9,focused-a09,vocab-0045,hospital,病院,gap,-,
+en-ja,9,focused-a10,vocab-0044,pharmacy,薬局,gap,-,
+en-ja,10,focused-a11,focus-a11,How much does this cost?,これはいくらですか,gap,-,
+en-ja,10,focused-a12,focus-a12,Can I try it?,試してもいいですか,gap,-,
+en-ja,10,focused-a13,focus-a13,Can I pay by card?,カードで払えますか,gap,-,
+en-ja,10,focused-a14,focus-a14,"The bill, please",お会計をお願いします,gap,-,
+en-ja,10,focused-a15,focus-a15,Where is the bus stop?,バス停はどこですか,gap,-,
+en-ja,10,focused-a16,focus-a16,"One ticket to the centre, please",中心部までの切符を一枚お願いします,gap,-,
+en-ja,10,focused-a17,focus-a17,Does this go to the centre?,これは中心部に行きますか,gap,-,
+en-ja,10,focused-a18,focus-a18,What time does it leave?,何時に出発しますか,gap,-,
+en-ja,10,focused-a19,focus-a19,Where can I buy a ticket?,切符はどこで買えますか,gap,-,
+en-ja,10,focused-a20,focus-a20,I work in a shop,店で働いています,gap,-,
