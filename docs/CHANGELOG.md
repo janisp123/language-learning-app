@@ -1,3 +1,7 @@
+## 2026-12-23 · L-021 · STARTED · Work (cw)
+
+Owner requested sentence practice for English to Russian in Basic Kids and English to Japanese in Basic Adults, with natural everyday dialogue in familiar situations. Main 804f9ee0 has useful basic phrases and no opportunity to assemble or recall whole sentences. Keep the 100 graded prompts intact and add guided examples, recombination and independent spoken recall. Work coordinates, Codex implements the exercise and Russian material. Work provides Japanese content. Plan changes in content/sentences, browser templates, scripts and styles, browser build and tests. Verify both courses on small screens, privacy, quiz isolation, test suite and checked publication. No learner storage, transcript collection or new directions. No adoption of held #21 or #43.
+
 ## 0.5.10 — project feedback contact (candidate)
 
 Show the work mailbox next to the correction form so learners can paste and send their copied report themselves. No automatic sending, learner storage, course or audio changes.
