@@ -35,6 +35,8 @@ KANJI = sound_map("""
 迷=mayo 遊=aso 道=michi 部=bu 金=kin 電=den 願=nega 食=ta
 """)
 GROUPS = sound_map('切符=kippu 出発=shuppatsu 一緒=issho')
+# Narrow stress and consonant checks for the Russian forms reviewed on #66.
+RUSSIAN = sound_map('банковская=bánkafskaja карта=kárta картой=kártaj дела=dilá рюкзак=rjugzák')
 
 
 def japanese(target):
@@ -84,6 +86,13 @@ def check_pronunciation(direction, target, reading, units):
         pattern = (r'[a-zčģķļņšžāēīū́,?!-]+' if direction == 'lv-ru'
                    else r'[а-яё́,?!-]+')
         require(not re.search(r'(?<![aeiouаеёиоуыэюя])\u0301', reading), 'misplaced stress')
+    if direction == 'lv-ru':
+        words, hints = target.lower().split(), reading.split()
+        require(len(words) == len(hints), f'word count differs for {target}')
+        for word, hint in zip(words, hints):
+            word = word.rstrip(',?!')
+            if word in RUSSIAN:
+                require(hint.rstrip(',?!') == RUSSIAN[word], f'reviewed reading differs for {word}')
     require(0 < len(reading) <= 64 and
             all(0 < len(w) <= 20 and w[0].isalpha() and re.fullmatch(pattern, w) for w in reading.split(' ')),
             f'unreadable spacing, script or length for {target}')

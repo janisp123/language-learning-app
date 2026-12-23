@@ -16,6 +16,8 @@ The s prompts are shared across Kids and Adults, k prompts are for Kids and a pr
 
 Uzsvaru rāda zīme virs patskaņa. Piemēram, vārdā «вода» uzsvars ir beigās, bet «воды» šeit skan aptuveni kā «vadí». Krievu valodas «ы» nav precīza latviešu «i» skaņa. Ieklausies arī mīkstajos līdzskaņos vārdu «сесть» un «пить» beigās. Izmanto ierakstu kā paraugu.
 
+Salīdzini «ба́нковская ка́рта» un «оплатить ка́ртой». Uzsvars abās vārda «карта» formās paliek uz pirmās zilbes. Vārdā «дела́» lieto cietu l. Vārdā «рюкзак» pirms z dzirdams g. Ātrā runā arī «как дела́?» var skanēt kā «kag dilá?».
+
 | ID | Source | Answer | Pronunciation |
 |---|---|---|---|
 | vocab-0005 | piedodiet | извините | izviņíte |
@@ -23,7 +25,7 @@ Uzsvaru rāda zīme virs patskaņa. Piemēram, vārdā «вода» uzsvars ir b
 | focus-s08 | Kā jūs sauc? | Как вас зовут? | kak vas zavút? |
 | focus-s09 | No kurienes jūs esat? | Откуда вы? | atkúda vi? |
 | focus-s10 | Es esmu no Latvijas | Я из Латвии | ja iz látviji |
-| focus-s11 | Kā jums iet? | Как дела? | kak diļá? |
+| focus-s11 | Kā jums iet? | Как дела? | kak dilá? |
 | focus-s12 | Man iet labi | У меня всё хорошо | u miņá fsjo harašó |
 | focus-s14 | Lūdzu, atkārtojiet | Повторите, пожалуйста | paftaríte, pažálusta |
 | focus-s15 | Lūdzu, runājiet lēnāk | Говорите медленнее, пожалуйста | gavaríte médļiņije, pažálusta |
@@ -67,12 +69,12 @@ Uzsvaru rāda zīme virs patskaņa. Piemēram, vārdā «вода» uzsvars ir b
 | focus-k17 | Pagaidi mani | Подожди меня | padaždí miņá |
 | focus-k18 | Vai varu aizņemties pildspalvu? | Можно взять ручку на время? | móžna vzjat rúčku na vrémja? |
 | focus-k19 | Kā to izdarīt? | Как это сделать? | kak éta zdélat? |
-| focus-k20 | Es nevaru atrast savu somu | Я не могу найти свой рюкзак | ja ņi magú najtí svoj rjukzák |
-| focus-a03 | Maksājumu karte | Банковская карта | bankófskaja kárta |
+| focus-k20 | Es nevaru atrast savu somu | Я не могу найти свой рюкзак | ja ņi magú najtí svoj rjugzák |
+| focus-a03 | Maksājumu karte | Банковская карта | bánkafskaja kárta |
 | focus-a04 | Skaidra nauda | Наличные | naļíčnije |
 | focus-a11 | Cik tas maksā? | Сколько это стоит? | skóļka éta stóit? |
 | focus-a12 | Vai es varu to izmēģināt? | Можно попробовать? | móžna papróbavat? |
-| focus-a13 | Vai var maksāt ar karti? | Можно оплатить картой? | móžna aplatít kartój? |
+| focus-a13 | Vai var maksāt ar karti? | Можно оплатить картой? | móžna aplatít kártaj? |
 | focus-a14 | Rēķinu, lūdzu | Счёт, пожалуйста | ščot, pažálusta |
 | focus-a15 | Kur ir autobusa pietura? | Где автобусная остановка? | gde aftóbusnaja astanófka? |
 | focus-a16 | Vienu biļeti uz centru, lūdzu | Один билет до центра, пожалуйста | adín biļét da céntra, pažálusta |
@@ -232,4 +234,4 @@ The checker verifies the stable IDs, exact source and target forms, option count
 
 Keep distinct meanings even when they sound the same. Examples include извините for apologizing or attracting attention, and こんにちは as a greeting in two contexts. In Japanese, 分かりません and わかりません both sound like **wakarimasen**. Their English cues differ. Keep those IDs apart in the same choice set.
 
-For review, compare [Russian vowel reduction](https://gramota.ru/spravka/vopros/310916), [English consonants and vowels](https://dictionary.cambridge.org/help/phonetics.html) and [the Japan Foundation’s introduction to long and short sounds](https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L01.pdf#page=16). Those references explain sound patterns. The proposed spellings are editorial approximations. No listening validation against the clips, human pronunciation approval, screen-reader test or device test is claimed.
+For the reviewed Russian forms, compare [ба́нковская](https://ru.wiktionary.org/wiki/банковская), [ка́ртой](https://ru.wiktionary.org/wiki/картой), [как дела́](https://ru.wiktionary.org/wiki/как_дела) and [рюкзак](https://ru.wiktionary.org/wiki/рюкзак). For broader patterns, compare [Russian vowel reduction](https://gramota.ru/spravka/vopros/310916), [English consonants and vowels](https://dictionary.cambridge.org/help/phonetics.html) and [the Japan Foundation’s introduction to long and short sounds](https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L01.pdf#page=16). Those references explain sound patterns. The proposed spellings are editorial approximations. No listening validation against the clips, human pronunciation approval, screen-reader test or device test is claimed.
