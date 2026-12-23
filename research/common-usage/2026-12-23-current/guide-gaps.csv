@@ -1,0 +1,187 @@
+direction,concept,heldText,currentText,optionUses,issue
+lv-ru,vocab-0005,извини,извините,12,stale
+lv-ru,focus-a03,,Банковская карта,8,absent
+lv-ru,focus-a04,,Наличные,6,absent
+lv-ru,focus-a11,,Сколько это стоит?,3,absent
+lv-ru,focus-a12,,Можно попробовать?,1,absent
+lv-ru,focus-a13,,Можно оплатить картой?,1,absent
+lv-ru,focus-a14,,"Счёт, пожалуйста",6,absent
+lv-ru,focus-a15,,Где автобусная остановка?,1,absent
+lv-ru,focus-a16,,"Один билет до центра, пожалуйста",6,absent
+lv-ru,focus-a17,,Это едет до центра?,1,absent
+lv-ru,focus-a18,,Во сколько отправляется?,1,absent
+lv-ru,focus-a19,,Где можно купить билет?,1,absent
+lv-ru,focus-a20,,Я работаю в магазине,9,absent
+lv-ru,focus-k02,,Мама,4,absent
+lv-ru,focus-k03,,Папа,4,absent
+lv-ru,focus-k11,,Можно поиграть?,13,absent
+lv-ru,focus-k12,,Давай поиграем,4,absent
+lv-ru,focus-k13,,Моя очередь,10,absent
+lv-ru,focus-k14,,Твоя очередь,8,absent
+lv-ru,focus-k15,,Можно с вами?,14,absent
+lv-ru,focus-k16,,Мне нужен перерыв,9,absent
+lv-ru,focus-k17,,Подожди меня,5,absent
+lv-ru,focus-k18,,Можно взять ручку на время?,11,absent
+lv-ru,focus-k19,,Как это сделать?,6,absent
+lv-ru,focus-k20,,Я не могу найти свой рюкзак,9,absent
+lv-ru,focus-s07,,Меня зовут Анна,10,absent
+lv-ru,focus-s08,,Как вас зовут?,3,absent
+lv-ru,focus-s09,,Откуда вы?,6,absent
+lv-ru,focus-s10,,Я из Латвии,12,absent
+lv-ru,focus-s11,,Как дела?,5,absent
+lv-ru,focus-s12,,У меня всё хорошо,12,absent
+lv-ru,focus-s14,,"Повторите, пожалуйста",8,absent
+lv-ru,focus-s15,,"Говорите медленнее, пожалуйста",13,absent
+lv-ru,focus-s16,,Что это значит?,7,absent
+lv-ru,focus-s17,,Я не знаю,4,absent
+lv-ru,focus-s18-ru,,Я немного говорю по-русски,10,absent
+lv-ru,focus-s19-lv,,Вы говорите по-латышски?,9,absent
+lv-ru,focus-s20,,"Покажите мне, пожалуйста",11,absent
+lv-ru,focus-s21,,Я хочу воды,8,absent
+lv-ru,focus-s23,,У меня есть телефон,5,absent
+lv-ru,focus-s24,,У меня нет телефона,4,absent
+lv-ru,focus-s25,,Я люблю яблоки,4,absent
+lv-ru,focus-s26,,Я не люблю молоко,4,absent
+lv-ru,focus-s27,,Можно здесь сесть?,7,absent
+lv-ru,focus-s28,,Вы можете мне помочь?,7,absent
+lv-ru,focus-s29,,Вот этот,10,absent
+lv-ru,focus-s32,,Еда,8,absent
+lv-ru,focus-s37,,Я хочу есть,4,absent
+lv-ru,focus-s38,,Я хочу пить,3,absent
+lv-ru,focus-s39,,"Ещё, пожалуйста",9,absent
+lv-ru,focus-s40,,"Хватит, спасибо",5,absent
+lv-ru,focus-s41,,Где туалет?,7,absent
+lv-ru,focus-s49,,Пойдём,6,absent
+lv-ru,focus-s50,,"Подождите, пожалуйста",10,absent
+lv-ru,focus-s65,,Который час?,8,absent
+lv-ru,focus-s66,,Во сколько встретимся?,12,absent
+lv-ru,focus-s71,,Помогите,6,absent
+lv-ru,focus-s72,,Прекратите,5,absent
+lv-ru,focus-s73,,Я этого не хочу,3,absent
+lv-ru,focus-s74,,Я не могу найти дорогу,4,absent
+lv-ru,focus-s75,,У меня травма,4,absent
+lv-ru,focus-s76,,Я плохо себя чувствую,8,absent
+ru-en,focus-a03,,Payment card,8,absent
+ru-en,focus-a04,,Cash,6,absent
+ru-en,focus-a11,,How much does this cost?,3,absent
+ru-en,focus-a12,,Can I try it?,1,absent
+ru-en,focus-a13,,Can I pay by card?,1,absent
+ru-en,focus-a14,,"The bill, please",6,absent
+ru-en,focus-a15,,Where is the bus stop?,1,absent
+ru-en,focus-a16,,"One ticket to the centre, please",6,absent
+ru-en,focus-a17,,Does this go to the centre?,1,absent
+ru-en,focus-a18,,What time does it leave?,1,absent
+ru-en,focus-a19,,Where can I buy a ticket?,1,absent
+ru-en,focus-a20,,I work in a shop,9,absent
+ru-en,focus-k02,,Mum,4,absent
+ru-en,focus-k03,,Dad,4,absent
+ru-en,focus-k11,,Can I play?,13,absent
+ru-en,focus-k12,,Let’s play,4,absent
+ru-en,focus-k13,,It is my turn,10,absent
+ru-en,focus-k14,,It is your turn,8,absent
+ru-en,focus-k15,,Can I join you?,14,absent
+ru-en,focus-k16,,I need a break,9,absent
+ru-en,focus-k17,,Wait for me,5,absent
+ru-en,focus-k18,,Can I borrow a pen?,11,absent
+ru-en,focus-k19,,How do I do this?,6,absent
+ru-en,focus-k20,,I can’t find my schoolbag,9,absent
+ru-en,focus-s07,,My name is Anna,10,absent
+ru-en,focus-s08,,What is your name?,3,absent
+ru-en,focus-s09,,Where are you from?,6,absent
+ru-en,focus-s10,,I am from Latvia,12,absent
+ru-en,focus-s11,,How are you?,5,absent
+ru-en,focus-s12,,I am fine,12,absent
+ru-en,focus-s14,,Please repeat that,8,absent
+ru-en,focus-s15,,Please speak more slowly,13,absent
+ru-en,focus-s16,,What does this mean?,7,absent
+ru-en,focus-s17,,I don’t know,4,absent
+ru-en,focus-s18-en,,I speak a little English,10,absent
+ru-en,focus-s19-ru,,Do you speak Russian?,9,absent
+ru-en,focus-s20,,Please show me,11,absent
+ru-en,focus-s21,,I want water,8,absent
+ru-en,focus-s23,,I have a phone,5,absent
+ru-en,focus-s24,,I don’t have a phone,4,absent
+ru-en,focus-s25,,I like apples,4,absent
+ru-en,focus-s26,,I don’t like milk,4,absent
+ru-en,focus-s27,,Can I sit here?,7,absent
+ru-en,focus-s28,,Can you help me?,7,absent
+ru-en,focus-s29,,This one,10,absent
+ru-en,focus-s32,,Food,8,absent
+ru-en,focus-s37,,I am hungry,4,absent
+ru-en,focus-s38,,I am thirsty,3,absent
+ru-en,focus-s39,,"More, please",9,absent
+ru-en,focus-s40,,"Enough, thank you",5,absent
+ru-en,focus-s41,,Where is the toilet?,7,absent
+ru-en,focus-s49,,Let’s go,6,absent
+ru-en,focus-s50,,Please wait,10,absent
+ru-en,focus-s65,,What time is it?,8,absent
+ru-en,focus-s66,,What time shall we meet?,12,absent
+ru-en,focus-s71,,Help!,6,absent
+ru-en,focus-s72,,Stop!,5,absent
+ru-en,focus-s73,,I don’t want that,3,absent
+ru-en,focus-s74,,I am lost,4,absent
+ru-en,focus-s75,,I am hurt,4,absent
+ru-en,focus-s76,,I feel unwell,8,absent
+en-ja,vocab-0001,やあ,こんにちは,12,stale
+en-ja,vocab-0004,ありがとう,ありがとうございます,12,stale
+en-ja,focus-a03,,クレジットカード,8,absent
+en-ja,focus-a04,,現金,6,absent
+en-ja,focus-a11,,これはいくらですか,3,absent
+en-ja,focus-a12,,試してもいいですか,1,absent
+en-ja,focus-a13,,カードで払えますか,1,absent
+en-ja,focus-a14,,お会計をお願いします,6,absent
+en-ja,focus-a15,,バス停はどこですか,1,absent
+en-ja,focus-a16,,中心部までの切符を一枚お願いします,6,absent
+en-ja,focus-a17,,これは中心部に行きますか,1,absent
+en-ja,focus-a18,,何時に出発しますか,1,absent
+en-ja,focus-a19,,切符はどこで買えますか,1,absent
+en-ja,focus-a20,,店で働いています,9,absent
+en-ja,focus-k02,,お母さん,4,absent
+en-ja,focus-k03,,お父さん,4,absent
+en-ja,focus-k11,,遊んでもいいですか,13,absent
+en-ja,focus-k12,,遊ぼう,4,absent
+en-ja,focus-k13,,私の番です,10,absent
+en-ja,focus-k14,,あなたの番です,8,absent
+en-ja,focus-k15,,一緒に遊んでもいいですか,14,absent
+en-ja,focus-k16,,少し休みたいです,9,absent
+en-ja,focus-k17,,待って,5,absent
+en-ja,focus-k18,,ペンを借りてもいいですか,11,absent
+en-ja,focus-k19,,これはどうやりますか,6,absent
+en-ja,focus-k20,,かばんが見つかりません,9,absent
+en-ja,focus-s07,,アンナです,10,absent
+en-ja,focus-s08,,名前は何ですか,3,absent
+en-ja,focus-s09,,どこから来ましたか,6,absent
+en-ja,focus-s10,,ラトビアから来ました,12,absent
+en-ja,focus-s11,,元気ですか,5,absent
+en-ja,focus-s12,,元気です,12,absent
+en-ja,focus-s14,,もう一度お願いします,8,absent
+en-ja,focus-s15,,もっとゆっくり話してください,13,absent
+en-ja,focus-s16,,これはどういう意味ですか,7,absent
+en-ja,focus-s17,,わかりません,4,absent
+en-ja,focus-s18-ja,,日本語を少し話せます,10,absent
+en-ja,focus-s19-en,,英語を話せますか,9,absent
+en-ja,focus-s20,,見せてください,11,absent
+en-ja,focus-s21,,水が欲しいです,8,absent
+en-ja,focus-s23,,電話を持っています,5,absent
+en-ja,focus-s24,,電話を持っていません,4,absent
+en-ja,focus-s25,,りんごが好きです,4,absent
+en-ja,focus-s26,,牛乳が好きではありません,4,absent
+en-ja,focus-s27,,ここに座ってもいいですか,7,absent
+en-ja,focus-s28,,手伝ってもらえますか,7,absent
+en-ja,focus-s29,,これ,10,absent
+en-ja,focus-s32,,食べ物,8,absent
+en-ja,focus-s37,,お腹がすきました,4,absent
+en-ja,focus-s38,,喉が渇きました,3,absent
+en-ja,focus-s39,,もう少しお願いします,9,absent
+en-ja,focus-s40,,もう十分です,5,absent
+en-ja,focus-s41,,トイレはどこですか,7,absent
+en-ja,focus-s49,,行きましょう,6,absent
+en-ja,focus-s50,,少し待ってください,10,absent
+en-ja,focus-s65,,今何時ですか,8,absent
+en-ja,focus-s66,,何時に会いましょうか,12,absent
+en-ja,focus-s71,,助けて,6,absent
+en-ja,focus-s72,,やめてください,5,absent
+en-ja,focus-s73,,それは欲しくないです,3,absent
+en-ja,focus-s74,,道に迷いました,4,absent
+en-ja,focus-s75,,けがをしました,4,absent
+en-ja,focus-s76,,具合が悪いです,8,absent

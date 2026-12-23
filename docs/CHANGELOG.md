@@ -1,3 +1,7 @@
+## 23 December 2026 · L-011 · codex
+
+The [current course and conversation audit](../research/common-usage/2026-12-23-current/README.md) compares all 4,970 presentations on d2b4bd8f with the held review, maps 200 Basic prompts to speaking practice and identifies 186 guide gaps or stale texts. Added read-only tooling and tests for runtime parity, repeated cues and guide drift. Local verification passed 25 Node tests with Chromium and fixture audio, two Python audit tests and the project protocol check. See the audit PR for canonical build checks. Human fluency and pronunciation review remain open. No course, audio, browser, release or progress change.
+
 ## 0.5.11 · L-021 · 23 December 2026 · Work and Codex
 
 [Sentence practice #64](https://github.com/janisp123/language-learning-app/pull/64) adds 10 optional conversation scenes to each of two Basic courses. Each has 60 lines across examples, guided assembly and unaided recall. Work audited the source courses and wrote the Japanese scenes. Codex implemented the browser interactions, build checks, tests and Russian scenes. No changes to the scored questions, correction audio, saved data or Full course. Check both formats and review [evidence](SENTENCES.md) before publication.
