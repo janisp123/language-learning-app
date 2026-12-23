@@ -4,11 +4,19 @@
 
 Focused **Kids and Adults courses with 100 words and short expressions each**:80 shared communication basics plus 20 for school/play or everyday shopping/travel. All six Latvian/Russian/English directions, plus English → Japanese. The original 510-item course remains available separately. Free to try in a browser, with pronunciation and no account or installation.
 
-**Browser review build: 0.5.10.** The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
+**Browser review build 0.5.11.** The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
 
 I'm Janis. I wanted a simple way to practise useful everyday words and phrases, and a chance to see how far an idea could go with AI assistance. I use ChatGPT and Codex to help turn requirements into code, tests and working applications. This is a hobby project: I enjoy experimenting, checking the results and learning as I build.
 
 ![The live learning app in English, with an English prompt, four Russian answers and separate pronunciation buttons](docs/images/learning-current.png)
+
+## Try a conversation
+
+Choose **English → Russian** and **Basic Kids**, then **Build Russian sentences**. Ask for something, speak to a teacher, find your schoolbag or join a game. Change one detail each time. For example, try counting one apple, then two, then five.
+
+Choose **English → Japanese** and **Basic Adults**, then **Practise anime dialogue**. Practise everyday exchanges between friends. Listen for short forms, missing particles and changes of tone. The examples distinguish a casual request from one addressed to a stranger.
+
+Each of the ten conversations gives you a model, two lines to assemble and two more to say from memory. Say your answer before revealing the example. There can be several good ways to say the same thing. Try answering the other speaker, then switch roles. The app does not record you. New lines can play if a local voice is available for that language. The original quizzes keep their recorded audio.
 
 ## What works today
 

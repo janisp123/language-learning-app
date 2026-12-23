@@ -1,0 +1,179 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const {html} = require('./runtime.cjs');
+const {shuffled, localVoice, withExtra} = require('../web/sentences.js');
+const packs = JSON.parse(html.match(/id="sentence-data">([\s\S]*?)<\/script>/)[1]);
+
+test('both Basic courses have ten dialogues with new prompts, meaningful choices and no missing readings', () => {
+  assert.deepEqual(Object.keys(packs).sort(), ['en-ja', 'en-ru']);
+  for (const [direction, {units, audience}] of Object.entries(packs)) {
+    const japanese = direction === 'en-ja';
+    assert.equal(audience, japanese ? 'adults' : 'kids');
+    assert.equal(units.length, 10);
+    assert.deepEqual(units, require('../content/sentences/' + direction + '.json'));
+    for (const {items} of units) {
+      assert.equal(items.length, 6);
+      assert.equal(new Set(items.map(item => item[1].replaceAll('|', ''))).size, 6);
+      for (const item of items) {
+        assert.match(item[1], japanese ? /[ぁ-んァ-ヺ一-龯]/u : /[а-яё]/iu);
+        if (japanese) {
+          assert.doesNotMatch(item[1], /[a-z]/i);
+          assert.match(item[3], /[ぁ-んァ-ヺ]/u);
+        } else assert.ok(item[1].replaceAll('|', ' ').split(' ').length <= 12);
+      }
+      for (const i of [2, 3]) {
+        const answer = items[i][1].split('|');
+        const tiles = withExtra(answer, items[5 - i][1].split('|'));
+        assert.equal(tiles.length, answer.length + 1);
+        for (const value of [0, .3, .9, .999]) {
+          const pool = shuffled(tiles, () => value);
+          assert.notDeepEqual(pool.slice(0, answer.length), answer);
+          assert.deepEqual(pool.slice().sort(), tiles.slice().sort());
+        }
+      }
+    }
+  }
+});
+
+test('speech only selects matching voices explicitly marked local', () => {
+  const local = {lang:'ja-JP', localService:true};
+  const voices = [{lang:'ja-JP', localService:false}, {lang:'ja'}, local];
+  assert.equal(localVoice(voices, 'ja'), local);
+  assert.equal(localVoice(voices, 'ru'), undefined);
+  assert.equal(localVoice(voices.slice(0, 2), 'ja'), undefined);
+});
+
+let chromium;
+try { ({chromium} = require('playwright')); } catch {}
+const executablePath = process.env.CHROME_BIN || chromium?.executablePath();
+test('a learner can build, recall and return to the exact quiz in both courses', {
+  skip: !chromium || !executablePath || !fs.existsSync(executablePath) ? 'Optional Chromium unavailable' : false
+}, async () => {
+  const browser = await chromium.launch({executablePath, headless:true, args:['--no-sandbox']});
+  try {
+    for (const [pair, {audience, units}] of Object.entries(packs)) {
+      const page = await browser.newPage({viewport:pair === 'en-ru' ? {width:320,height:568} : {width:390,height:720}});
+      const errors = [];
+      page.on('pageerror', e => errors.push(String(e)));
+      await page.evaluate(() => {
+        HTMLMediaElement.prototype.play = () => Promise.reject(new Error('Audio unavailable in fixture'));
+        const original = window.setTimeout;
+        window.setTimeout = (fn, delay) => original(fn, delay === 1000 ? 0 : delay);
+        const remote = {lang:'ja-JP',localService:false};
+        window.spoken = [];
+        Object.defineProperty(window, 'speechSynthesis', {value:{
+          getVoices:()=>[remote,{lang:'ru-RU',localService:true}],
+          speak:line=>window.spoken.push(line.text), cancel:()=>{}
+        }});
+        window.SpeechSynthesisUtterance = class { constructor(text){this.text=text;} };
+      });
+      await page.setContent(html);
+      if (pair === 'en-ja') await page.click('#learning-theme-toggle');
+      await page.selectOption('#direction', pair);
+      for (const other of ['full', audience === 'kids' ? 'adults' : 'kids']) {
+        await page.selectOption('#course-selection', other);
+        assert.equal(await page.isVisible('#speak-start'), false);
+      }
+      await page.selectOption('#course-selection', audience);
+      await page.click('#speak-start');
+      await page.click('.speech-model button');
+      assert.deepEqual(await page.evaluate(() => window.spoken),
+        pair === 'en-ru' ? [units[0].items[0][1].replaceAll('|', ' ')] : []);
+      if (pair === 'en-ja') assert.match(await page.textContent('#speak-status'), /No local voice/);
+      const scenes = await page.evaluate(({units, pair}) => {
+        const $ = sel => document.querySelector(sel);
+        const check = (v, label) => { if (!v) throw new Error(label); };
+        const fit = () => {
+          const dialog = $('#speak-dialog');
+          check(dialog.scrollWidth <= dialog.clientWidth + 1, 'dialog width');
+          check(document.documentElement.scrollWidth <= innerWidth, 'page width');
+        };
+        const next = () => $('#speak-scene .primary').click();
+        const choose = i => {
+          const picker = $('#speak-unit-list');
+          picker.value = String(i);
+          picker.dispatchEvent(new Event('change'));
+        };
+        for (const [index, unit] of units.entries()) {
+          check($('#speak-unit-list').value === String(index), 'topic order');
+          check(document.querySelectorAll('.speech-line').length === 2, 'model dialogue');
+          fit();
+          next();
+          for (const [i, line] of unit.items.slice(2, 6).entries()) {
+            fit();
+            const answer = line[1].split('|');
+            const value = answer.join(pair === 'en-ja' ? '' : ' ');
+            if (i < 2) {
+              check($('#speak-scene .primary').disabled, 'empty comparison');
+              $('.speech-tile').click();
+              $('.speech-actions button').click();
+              check(!$('.speech-built').textContent, 'undo');
+              for (const text of answer) {
+                [...document.querySelectorAll('.speech-tile:enabled')].find(tile => tile.textContent === text).click();
+              }
+              check($('.speech-built').textContent === value, 'assembled answer');
+              check(!$('.speech-tile:enabled'), 'spare piece');
+            } else {
+              check(!$('.speech-tile') && !$('.speech-model') && !$('.speech-tip'), 'recall has no answer bank');
+              check(!$('#speak-scene').textContent.includes(value), 'hidden model');
+            }
+            next();
+            check($('.speech-model strong').textContent === value, 'solution');
+            if (pair === 'en-ja') check($('.speech-reading').textContent === line[3], 'reading');
+            fit();
+            next();
+          }
+          if (index < units.length - 1) next();
+        }
+        choose(0);
+        next();
+        const extra = units[0].items[2][1].split('|').length;
+        for (const button of [...document.querySelectorAll('.speech-tile')].slice(0, extra)) button.click();
+        next();
+        check($('.speech-attempt') && $('.speech-model'), 'alternate word order can be compared');
+        return units.length;
+      }, {units, pair});
+      assert.equal(scenes, 10);
+      await page.keyboard.press('Escape');
+      await page.click('#start');
+      const count = await page.evaluate(async ({pair, audience}) => {
+        const $ = id => document.getElementById(id);
+        const read = id => JSON.parse($(id).textContent);
+        const active = LanguageCourseSelection.select(read('course-data'), read('focused-data'), audience, pair);
+        const snapshot = () => [$('lesson-label'), $('question'), $('mistakes'), $('choices')].map(e => e.textContent).join('|');
+        let count = 0;
+        for (const [i, lesson] of active.lessons.entries()) {
+          for (const q of lesson.prompts) {
+            document.querySelector('[data-option-id="' + q.correctAnswerId + '"]').click();
+            if (!$('speak-unit').hidden) throw new Error('Pending answer must not open practice');
+            const deadline = performance.now() + 5000;
+            while (!$('practice').hidden && document.querySelector('.choice').disabled) {
+              if (performance.now() > deadline) throw new Error('Quiz did not advance');
+              await new Promise(resolve => setTimeout(resolve, 1));
+            }
+          }
+          const launch = $(i < 9 ? 'speak-unit' : 'speak-end');
+          if (launch.hidden) throw new Error('Missing lesson practice ' + i);
+          if (i < 9) {
+            const banner = $('unit-completion').getBoundingClientRect();
+            const prompt = $('question').getBoundingClientRect();
+            if (banner.bottom > prompt.top || prompt.bottom > innerHeight + 1) throw new Error('Question obscured');
+          }
+          const before = snapshot();
+          launch.click();
+          if ($('speak-unit-list').value !== String(i)) throw new Error('Wrong lesson');
+          $('speak-close').click();
+          if (snapshot() !== before) throw new Error('Practice mutated quiz');
+          count++;
+        }
+        return count;
+      }, {pair, audience});
+      assert.equal(count, 10);
+      await page.click('#again');
+      assert.equal(await page.isVisible('#speak-unit'), false);
+      assert.deepEqual(errors, []);
+      await page.close();
+    }
+  } finally { await browser.close(); }
+});

@@ -1,0 +1,132 @@
+[
+  {
+    "title": "Meet a classmate",
+    "tip": "Меня зовут means “my name is”. Add a name. Я из means “I’m from”. Use ты with a classmate and вы with a teacher.",
+    "challenge": "Now play Max. Greet a teacher politely and introduce yourself as Max. Then ask the teacher’s name.",
+    "items": [
+      ["Hi! What’s your name?", "Привет!|Как тебя|зовут?", "A new classmate says hello."],
+      ["My name is Anna. I’m from Latvia.", "Меня|зовут|Анна.|Я|из Латвии.", "Anna introduces herself."],
+      ["Hello! My name is Max.", "Здравствуйте!|Меня|зовут|Макс.", "Max meets his teacher."],
+      ["What’s your name?", "Как|вас|зовут?", "Max asks the teacher politely."],
+      ["Hi! My name is Anna.", "Привет!|Меня|зовут|Анна.", "Anna meets someone her age."],
+      ["My name is Max. I’m from Latvia.", "Меня|зовут|Макс.|Я|из Латвии.", "Now play Max."]
+    ]
+  },
+  {
+    "title": "Ask the teacher to slow down",
+    "tip": "Не before a verb makes it negative. Я понимаю means “I understand”. Я не понимаю means “I don’t understand”. Add пожалуйста to a request.",
+    "challenge": "Imagine the teacher repeats the words, but too fast. Ask for slower speech, then say that you understand.",
+    "items": [
+      ["Do you understand?", "Ты|понимаешь?", "Your teacher checks in."],
+      ["I don’t understand. Please repeat that.", "Я|не понимаю.|Повторите,|пожалуйста.", "Ask the teacher to say it again."],
+      ["Please speak more slowly.", "Говорите|медленнее,|пожалуйста.", "Ask the teacher for more time."],
+      ["Thank you. Now I understand.", "Спасибо.|Теперь|я|понимаю.", "It makes sense now."],
+      ["I don’t understand. Please speak more slowly.", "Я|не понимаю.|Говорите|медленнее,|пожалуйста.", "The explanation is too fast."],
+      ["Please repeat that more slowly.", "Повторите|медленнее,|пожалуйста.", "Make one short request."]
+    ]
+  },
+  {
+    "title": "Ask for something",
+    "tip": "Можно мне …? asks for something. Можно здесь …? asks to do something here. Notice how вода changes to воды when asking for some water.",
+    "challenge": "Change the request to an apple. Then ask to sit down and answer as the person offering a chair.",
+    "items": [
+      ["May I have some water, please?", "Можно|мне|воды,|пожалуйста?", "Ask at lunch."],
+      ["Yes, of course. Here you go.", "Да,|конечно.|Вот,|пожалуйста.", "An adult hands you a cup."],
+      ["May I have an apple?", "Можно|мне|яблоко?", "Ask for one fruit."],
+      ["May I sit here?", "Можно|здесь|сесть?", "There’s an empty chair."],
+      ["May I have an apple, please?", "Можно|мне|яблоко,|пожалуйста?", "Ask politely at lunch."],
+      ["May I sit here, please?", "Можно|здесь|сесть,|пожалуйста?", "You want to sit by a friend."]
+    ]
+  },
+  {
+    "title": "Choose a snack",
+    "tip": "Я хочу means “I want”. Я люблю means “I like”. Use хлеб for bread, молоко for milk and яблоки for apples.",
+    "challenge": "Offer an apple instead of milk. Accept it and say you like apples.",
+    "items": [
+      ["Do you want some milk?", "Ты|хочешь|молоко?", "A friend offers a drink."],
+      ["No, thank you. I don’t like milk.", "Нет,|спасибо.|Я|не люблю|молоко.", "Say no politely."],
+      ["I want bread and an apple.", "Я|хочу|хлеб|и|яблоко.", "Choose two things."],
+      ["I like apples.", "Я|люблю|яблоки.", "Say what you enjoy."],
+      ["Do you want an apple?", "Ты|хочешь|яблоко?", "Offer one to a friend."],
+      ["Yes, thank you. I like apples.", "Да,|спасибо.|Я|люблю|яблоки.", "Accept the offer."]
+    ]
+  },
+  {
+    "title": "Find your way",
+    "tip": "Где means “where”. You can answer with здесь for “here” or там for “there”. Потом means “then”. Use направо to turn right and справа for something on the right.",
+    "challenge": "Ask where the school is, then point it out on the right. Swap roles and ask about the toilet.",
+    "items": [
+      ["Excuse me, where is the toilet?", "Извините,|где|туалет?", "Ask a teacher."],
+      ["Go straight, then turn left.", "Иди|прямо,|потом|налево.", "Your teacher gives directions."],
+      ["Where is the school?", "Где|школа?", "Look at a map with a friend."],
+      ["The school is there, on the right.", "Школа|там,|справа.", "Point to a building on the map."],
+      ["Excuse me, where is the school?", "Извините,|где|школа?", "Ask an adult politely."],
+      ["The toilet is there, on the right.", "Туалет|там,|справа.", "Help a classmate."]
+    ]
+  },
+  {
+    "title": "Count things at lunch",
+    "tip": "Watch the ending. One apple is одно яблоко, two to four use яблока, and five to ten use яблок. Сколько asks “how many”.",
+    "challenge": "Count imaginary apples. Start with one, then answer again with three, then six. Listen for three different endings.",
+    "items": [
+      ["How many apples do you have?", "Сколько|у тебя|яблок?", "Your friend is packing lunch."],
+      ["I have two apples.", "У меня|два|яблока.", "Count both."],
+      ["I have one apple.", "У меня|одно|яблоко.", "One is left."],
+      ["I have five apples.", "У меня|пять|яблок.", "Count a bowl of fruit."],
+      ["I have three apples.", "У меня|три|яблока.", "There are three in your lunchbox."],
+      ["I have six apples.", "У меня|шесть|яблок.", "You’ve counted six in the bowl."]
+    ]
+  },
+  {
+    "title": "Make a plan",
+    "tip": "Встретимся means “we’ll meet”. Add a time using в, then a place using у. У школы means “by the school”.",
+    "challenge": "Change the plan to today at four by the school. Ask the question and give the new answer.",
+    "items": [
+      ["What time shall we meet tomorrow?", "Во сколько|встретимся|завтра?", "Two friends make a plan."],
+      ["Let’s meet by the school at three.", "Встретимся|в три|у школы.", "Agree on a time and place."],
+      ["Shall we meet today?", "Встретимся|сегодня?", "Suggest an earlier day."],
+      ["Let’s meet tomorrow at four.", "Встретимся|завтра|в четыре.", "Suggest a new time."],
+      ["What time shall we meet today?", "Во сколько|встретимся|сегодня?", "Ask about today’s plan."],
+      ["Let’s meet by the school at four.", "Встретимся|в четыре|у школы.", "Keep the place but change the time."]
+    ]
+  },
+  {
+    "title": "Get help from an adult",
+    "tip": "Мне нужно means “I need to” before an action. For a person or thing, use мне нужен врач or мне нужна помощь. Use позвонить маме to say “call Mum”.",
+    "challenge": "The child needs to call Mum. Keep the teacher’s question and add that request to the reply.",
+    "items": [
+      ["Are you all right?", "У тебя|всё|хорошо?", "A teacher checks on a child."],
+      ["I feel unwell. I need help.", "Я|плохо себя чувствую.|Мне|нужна помощь.", "Tell the teacher how you feel."],
+      ["I need to call Mum.", "Мне|нужно|позвонить|маме.", "You need a parent."],
+      ["Please help me. I need a doctor.", "Помогите|мне,|пожалуйста.|Мне|нужен врач.", "Tell a trusted adult what you need."],
+      ["I feel unwell. I need to call Mum.", "Я|плохо себя чувствую.|Мне|нужно|позвонить маме.", "Explain what is wrong and ask to call home."],
+      ["I need help. I need a doctor.", "Мне|нужна помощь.|Мне|нужен врач.", "Ask clearly for help."]
+    ]
+  },
+  {
+    "title": "Find a missing schoolbag",
+    "tip": "Use мой for рюкзак and моя for ручка or книга. After не могу найти, ручка becomes ручку and книга becomes книгу.",
+    "challenge": "Switch from a schoolbag to a pen. Ask where your pen is and explain that you can’t find it.",
+    "items": [
+      ["Where is my schoolbag?", "Где|мой|рюкзак?", "You’re packing up after class."],
+      ["Your schoolbag is here, on the chair.", "Твой|рюкзак|здесь,|на стуле.", "Your friend points it out."],
+      ["Where is my pen?", "Где|моя|ручка?", "Look in your bag."],
+      ["I can’t find my book.", "Я|не могу|найти|свою книгу.", "Tell a classmate what is missing."],
+      ["Where is my book?", "Где|моя|книга?", "Ask about a different thing."],
+      ["I can’t find my pen.", "Я|не могу|найти|свою ручку.", "Tell a friend what you’re looking for."]
+    ]
+  },
+  {
+    "title": "Join a game at school",
+    "tip": "Можно …? asks for permission. Давай … invites a friend to do something together. Connect the new words to the questions and requests you already know.",
+    "challenge": "Act out a longer scene. Ask to join a game, invite your friend to play tomorrow at three, then ask them to wait while you look for your bag.",
+    "items": [
+      ["Hi! Can I play with you?", "Привет!|Можно|с тобой|поиграть?", "You see a classmate playing."],
+      ["Of course. It’s your turn.", "Конечно.|Твоя|очередь.", "Your friend invites you in."],
+      ["Wait for me, please.", "Подожди|меня,|пожалуйста.", "You need a moment."],
+      ["Let’s play after the lesson.", "Давай|поиграем|после урока.", "Offer a different time."],
+      ["Hi! Let’s play tomorrow at three.", "Привет!|Давай|поиграем|завтра|в три.", "Use the time pattern from lesson seven."],
+      ["Wait for me, please. I can’t find my schoolbag.", "Подожди|меня,|пожалуйста.|Я|не могу найти|свой рюкзак.", "Give your friend a reason to wait."]
+    ]
+  }
+]

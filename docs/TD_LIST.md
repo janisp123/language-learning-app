@@ -1,10 +1,15 @@
 # TD list — active approved tasks for the language-learning app
 
-## Current index — 2026-11-30
+## Current index — 2026-12-23
 
 - Source: `janisp123/language-learning-app`, canonical `main`; website https://janisp123.github.io/language-learning-app/ and /learn/. Actual hosted bytes require separate verification.
-- Current task remains **L-011**; full audit PR #43 is unmerged. Reading-guide PR #21 remains open and separate; preserve course/audio requirements. L-019/L-020 PR #50 and L-019 banner fix #51 are merged; older pending descriptions of these source slices are superseded. Do not equate merge with hosted verification.
+- **L-021** is the active speaking practice change. L-011 remains separate; full audit PR #43 is unmerged. Reading-guide PR #21 remains open and separate; preserve course/audio requirements. L-019/L-020 PR #50 and L-019 banner fix #51 are merged; older pending descriptions of these source slices are superseded. Do not equate merge with hosted verification.
 - MEMORY-001 (Owner approved, added by chat; documentation merged; cross-client acceptance pending): compact current checkpoint, exact identity and revisions; [memory protocol](MEMORY_PROTOCOL.md). Read [current checkpoint](WORK_CHECKPOINT.md) before selecting any task. Preserve approved content and publication gates.
+
+### L-021 — Use Basic words in real sentences
+
+- Requested by Owner. Added by cw. [#64](https://github.com/janisp123/language-learning-app/pull/64) covers optional guided speaking for English to Russian in Kids and English to Japanese in Adults. Preserve every graded prompt and recording. [Audit, activities and checks](SENTENCES.md). Verify the release on the hosted learning route and the offline build.
+- Keep L-011 translation decisions and L-010 reading guides separate.
 
 ## Existing backlog and historical context
 
