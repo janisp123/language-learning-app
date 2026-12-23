@@ -1,3 +1,7 @@
+## 23 December 2026 · L-010 · codex
+
+[Draft pronunciations](review/BASIC_READINGS.md) cover 183 missing Basic entries and three stale answers flagged by #65 on ba698510. The offline checker verified source and target bindings, all 1,242 uses, scripts, Japanese sound units and overlap with the pinned 153 modules. The app, recordings and held branches are unchanged. Listening and fluent-speaker approval remain pending.
+
 ## 23 December 2026 · L-011 · codex
 
 The [current course and conversation audit](../research/common-usage/2026-12-23-current/README.md) compares all 4,970 presentations on d2b4bd8f with the held review, maps 200 Basic prompts to speaking practice and identifies 186 guide gaps or stale texts. Added read-only tooling and tests for runtime parity, repeated cues and guide drift. Local verification passed 25 Node tests with Chromium and fixture audio, two Python audit tests and the project protocol check. See the audit PR for canonical build checks. Human fluency and pronunciation review remain open. No course, audio, browser, release or progress change.

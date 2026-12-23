@@ -3,6 +3,7 @@
 ## Current index — 2026-12-23
 
 - Source: `janisp123/language-learning-app`, canonical `main`; website https://janisp123.github.io/language-learning-app/ and /learn/. Actual hosted bytes require separate verification.
+- **L-010** has a separate [unshipped pronunciation review](review/BASIC_READINGS.md). Keep the held implementation separate.
 - **L-011** is in editorial review. Read the [current course and conversation audit](../research/common-usage/2026-12-23-current/README.md) for all four languages, the two new Basic conversations and the L-010 guide gaps. PRs #43 and #21 and the Japanese F004 decision remain held. Any product change needs its own approval.
 - **L-021** merged as #64 at d2b4bd8f. [Pages run 51261472884](https://github.com/janisp123/language-learning-app/actions/runs/51261472884) succeeded. Refer to separate delivery evidence for hosted bytes. L-019/L-020 PR #50 and L-019 banner fix #51 are merged. Older pending descriptions of these source slices are superseded.
 - MEMORY-001 (Owner approved, added by chat; documentation merged; cross-client acceptance pending): compact current checkpoint, exact identity and revisions; [memory protocol](MEMORY_PROTOCOL.md). Read [current checkpoint](WORK_CHECKPOINT.md) before selecting any task. Preserve approved content and publication gates.
@@ -108,6 +109,7 @@ For each task: fetch current remote `main:docs/TD_LIST.md` first; then check `AG
 - **Verification:** 41 Node / 28 Python tests pass, including explicit allowlists, forbidden/forged session directions, full seven-direction completion, source-only UI/audio and target-first catalog order. Chromium traversed all 510 en-ja prompts at 320 px with English audio bindings, autoplay/cancellation, unchanged 499/500 ms timing, empty storage/cookies and reload reset. All 1,530 old clip hashes and all 510 old translations in each language unchanged. Independent code/content review issues resolved. Fluent human Japanese review, physical devices and full screen-reader audit remain pending.
 
 ### L-010 — Source-language reading guides in three directions
+- **23 December review (codex)** · [Pronunciation proposals](review/BASIC_READINGS.md) cover the 183 missing Basic rows and three stale forms in the #65 audit. These are drafts for human review only. The older implementation and publication directions below remain superseded by the hold on #21. No integration or release is approved here.
 - **Current next action after delivered L-018 (2026-11-24):** Reconcile held #21 against live0.5.6,preserve shared canonicalgoodbye, the report module/bindings,full correct playback+1000ms, mistake correction, focused100-item courses/original510/zero saves, apply greeting patch and new focused phrase/variant guide coverage. Read current checkpoint; do not blindly merge obsolete branch protocol/content. Verify then publish under standing owner authorization. Existing notes below are historical feature evidence, not current deployment claims.
 - **Added by:** Codex (explicit owner request, 2026-11-17)
 - **Implemented by:** Codex (local implementation; integration/review delivery tracked in the feature PR)

@@ -1,11 +1,12 @@
 # Current working checkpoint
 
-Current task: L-011
+Current task: L-010
 
 ## Current state (replace, do not append)
 
-- **L-011 in review** · 23 December 2026 · codex. See the [current course and conversation audit](../research/common-usage/2026-12-23-current/README.md) on `research/l011-current-audit` from `janisp123/language-learning-app` main `d2b4bd8f0500b627affcbca018b0c8c0380f57d4`. Check the PR for its exact tested head and CI. The review covers 577 concepts, all seven directions, 200 question-to-conversation links or gaps and 186 mismatched or absent reading entries.
-- **Next** · Review the eight priority decisions with the owner, starting with the distinction between stopping an action and halting movement. Only the audit is authorized here. Keep both held branches and Japanese F004 untouched. Any approved wording batch needs aligned text, guide and recording checks. No change to the app or deployment is needed for this review.
+- **L-010 editorial review** · 23 December 2026 · codex. [Draft reading proposals](review/BASIC_READINGS.md) on `docs/l010-basic-reading-review`, based on `janisp123/language-learning-app` main `ba69851040ef5ca5819b9e1bb630a842344ae517`. The PR records the exact head and CI. The document and offline checker cover 183 missing and three stale reading entries across 1,242 option uses. The app does not load them.
+- **Next** · Have fluent speakers compare the draft readings with the recorded targets. Preserve #21 and #43 on hold, including the deferred Japanese F004 decision. No guide integration, content change or publication is authorized by this review.
+- **L-011** · [#65](https://github.com/janisp123/language-learning-app/pull/65) merged at ba698510. See the [course and conversation audit](../research/common-usage/2026-12-23-current/README.md) for all 577 concepts, 200 question-to-conversation links or gaps and the eight decisions awaiting owner review.
 - **L-021** · [Sentence practice #64](https://github.com/janisp123/language-learning-app/pull/64) merged at d2b4bd8f. [Pages deployment](https://github.com/janisp123/language-learning-app/actions/runs/51261472884) succeeded. Hosted bytes were not independently rechecked for this audit. Preserve the on-demand learning page and standalone HTML, all seven directions, zero saves and [the new speaking practice](SENTENCES.md).
 
 - MEMORY-001 documentation verification: [PR #52](https://github.com/janisp123/language-learning-app/pull/52) merged at `cb4388fe40b6a773746d14946e2b886c7f246828`; remote main readback verified. Existing task pointers and release gates unchanged.
