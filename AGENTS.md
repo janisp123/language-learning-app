@@ -15,10 +15,10 @@ First fetch current remote `main:docs/TD_LIST.md`; then read this file, `docs/WO
 
 ## Owner command convention — "continue" (2026-11-18)
 
-This applies to project work by **chat**, **cw** and **codex**, including after a tool or usage-limit interruption. The phrase is not automatic authorization to code:
+For project work, including after an interruption, current shared commands apply:
 
-- **"Continue" (alone): READ-ONLY preflight.** Fetch current remote `main:docs/TD_LIST.md` first, read the mandatory rules here, checkpoint, applicable decisions, relevant evidence and overlapping open PRs; identify the last verified state and any conflicts. Reply with the specific task/ID, what was completed, what remains, the next reliable, reusable change, tests/risks and name the next action and who owns it. Request Owner input only if genuinely required. This read-only command never authorizes modifying files, creating branches/PRs, committing, merging, publishing or performing external actions.
-- **"Continue and implement":** The Owner explicitly authorizes execution of an already-approved, clearly identified scope. Still do the full preflight, check conflicts and proceed only with previously approved decisions; stop to request approval for new choices, changed scope, ambiguous repository/task, destructive actions, merges or releases requiring separate approval.
+- **C / Continue:** after fresh TD/checkpoint and exact revision/overlap preflight, resume identifiable previously authorized work. No new scope, approval, spend or hold clearance.
+- **Continue and implement:** follows the same scope and safety rules; separate reserved decisions and Google Play release gates remain binding.
 - **"Check status":** Read-only status report; no implementation and no approval question required unless an ambiguity prevents a meaningful answer.
 - If the project or task is ambiguous, ask which one; do not invent a handoff. Usage limits resetting never trigger automatic work.
 
@@ -58,7 +58,7 @@ Read the checkpoint's standalone `Current task: L-NNN` line and match it to `doc
 - Prefer **one small task or independently testable slice per branch/PR**. Do not rebuild a verified component because a new prompt is vague.
 - Before editing, state the intended files, behavior, relevant tests and any impact on releases or saved progress.
 - Implement, test, commit, and document evidence. Include task ID, files, outcomes, checks, commit/PR reference and one clear next step.
-- Keep `main` stable and use a checked PR. Do not ask again for an eligible routine merge or release already included in the Owner-approved scope. Keep independent review, required checks, the recorded target, and the separate Google Play publication gate; bare `Continue` stays read-only. Never force push or overwrite active changes without an explicit owner decision.
+- Keep `main` stable and use a checked PR. Do not ask again for an eligible routine merge or release already included in the Owner-approved scope. Keep independent review, required checks, the recorded target, and the separate Google Play publication gate; `S/RO/R` stay read-only; `Continue` resumes previously authorized scope. Never force push or overwrite active changes without an explicit owner decision.
 - If interrupted, update the checkpoint with **DONE / PARTIAL / BLOCKED**, commit and next action. A local file is not proof GitHub or Google Play was updated.
 - Any agent that changes code should be identified truthfully. Do not claim Codex implemented documentation authored by ChatGPT.
 
