@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
-const {html} = require('./runtime.cjs');
+const html=fs.readFileSync('dist/language-learning-test.html','utf8');
 const {shuffled, localVoice, withExtra} = require('../web/sentences.js');
 const packs = JSON.parse(html.match(/id="sentence-data">([\s\S]*?)<\/script>/)[1]);
 
@@ -71,11 +71,8 @@ test('a learner can build, recall and return to the exact quiz in both courses',
       await page.setContent(html);
       if (pair === 'en-ja') await page.click('#learning-theme-toggle');
       await page.selectOption('#direction', pair);
-      for (const other of ['full', audience === 'kids' ? 'adults' : 'kids']) {
-        await page.selectOption('#course-selection', other);
-        assert.equal(await page.isVisible('#speak-start'), false);
-      }
-      await page.selectOption('#course-selection', audience);
+      assert.equal(await page.isVisible('#course-selection'), false);
+      assert.equal(await page.locator('#course-selection').inputValue(),audience);
       await page.click('#speak-start');
       await page.click('.speech-model button');
       assert.deepEqual(await page.evaluate(() => window.spoken),

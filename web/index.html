@@ -28,7 +28,7 @@
       <p id="intro" class="lead"><!--TEXT:intro--></p>
       <label id="direction-caption" for="direction"><!--TEXT:direction-caption--></label>
       <select id="direction"><!--DIRECTIONS--></select>
-      <div id="focused-controls">
+      <div id="focused-controls" hidden>
         <label id="course-caption" for="course-selection"><!--TEXT:course-caption--></label>
         <select id="course-selection"><option id="course-kids" value="kids" selected><!--TEXT:course-kids--></option><option id="course-adults" value="adults"><!--TEXT:course-adults--></option><option id="course-full" value="full"><!--TEXT:course-full--></option></select>
       </div>
@@ -99,6 +99,7 @@
   </dialog>
   <script type="application/json" id="sentence-data"><!--SENTENCES--></script>
   <script type="application/json" id="focused-data"><!--FOCUSED--></script>
+  <script type="application/json" id="active-courses"><!--ACTIVE-COURSES--></script>
   <script type="application/json" id="course-data"><!--COURSE--></script>
   <script type="application/json" id="ui-data"><!--UI--></script>
   <script type="application/json" id="audio-data"><!--AUDIO-DATA--></script>

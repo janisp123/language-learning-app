@@ -20,6 +20,8 @@
     renderTheme();
     const focusedNode = $('focused-data');
     const focusedData = focusedNode?.textContent ? JSON.parse(focusedNode.textContent) : null;
+    const activeNode = $('active-courses');
+    const activeCourses = activeNode?.textContent ? JSON.parse(activeNode.textContent) : null;
     const speaking = focusedData && globalThis.LanguageSentences?.create(document);
     let legacyCourse = null;
     let course = null;
@@ -57,9 +59,14 @@
       $('report-open').setAttribute('aria-label',t('reportOpen'));
       $('report-open').title = t('reportOpen');
       for (const [id, value] of Object.entries(messages.static)) $(id).textContent = value;
+      if (activeCourses) {
+        $('direction-caption').textContent = 'Choose a course';
+        $('intro').textContent = 'Choose Russian for kids or Japanese for adults. Each course has 100 essential words and short phrases.';
+        $('outline-note').textContent = 'Ten short lessons in each course.';
+      }
       for (const option of $('direction').options) {
         const [from, to] = option.value.split('-');
-        option.textContent = `${messages.names[from].label} → ${messages.names[to].label}`;
+        option.textContent = `${messages.names[from].label} → ${messages.names[to].label}` + (activeCourses ? ' · ' + messages.static['course-'+activeCourses[option.value]] : '');
       }
       $('choices').setAttribute('aria-label', t('choices'));
       $('lesson-list').replaceChildren();
@@ -72,20 +79,32 @@
       setup(); selectCourse(); localize();
       if (loadFailed) $('error').textContent = t('error');
     });
-    legacyCourse = E.validateCourse(JSON.parse($('course-data').textContent));
+    const bank=JSON.parse($('course-data').textContent);
+    legacyCourse = activeCourses ? bank : E.validateCourse(bank);
     course = legacyCourse;
     for (const locale of new Set(course.directions.map(direction => direction.split('-')[0]))) for (const lesson of course.lessons) {
       if (!locales[locale].lessons[lesson.id]) throw new Error('Missing lesson translation.');
     }
     if (focusedData) {
       $('course-selection').value = 'kids';
-      $('course-selection').addEventListener('change',()=>{setup();selectCourse();localize();});
+      if (activeCourses) {
+        $('focused-controls').hidden = true;
+        $('course-selection').disabled = true;
+      } else {
+        $('focused-controls').hidden=false;
+        $('course-selection').addEventListener('change',()=>{setup();selectCourse();localize();});
+      }
       selectCourse();
     } else if ($('focused-controls')) $('focused-controls').hidden = true;
     localize();
 
     function selectCourse() {
       if (!legacyCourse) return;
+      if (activeCourses) {
+        const audience=activeCourses[$('direction').value];
+        if (!Object.hasOwn(activeCourses,$('direction').value) || !focusedData) throw new Error('Unsupported active course.');
+        $('course-selection').value=audience;
+      }
       course = focusedData && $('course-selection').value !== 'full'
         ? E.validateCourse(globalThis.LanguageCourseSelection.select(legacyCourse,focusedData,$('course-selection').value,$('direction').value))
         : legacyCourse;

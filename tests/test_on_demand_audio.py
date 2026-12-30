@@ -41,8 +41,18 @@ class OnDemandAudioTest(unittest.TestCase):
                     self.assertEqual((output / 'learn/audio' / name).read_bytes(), data)
                     expected_files.add(name)
                     count += 1
-            self.assertGreater(count, 1000)
+            self.assertEqual(set(offline_pack['clips']), {'en','ru','ja'})
+            self.assertGreaterEqual(count, 300)
+            self.assertLess(count, 600)
             self.assertEqual({p.name for p in (output / 'learn/audio').iterdir()}, expected_files)
+
+    def test_archive_review_cannot_be_staged_as_a_public_release(self):
+        with tempfile.TemporaryDirectory() as work:
+            archive=Path(work)/'archive.html';archive.write_text('<script id="active-courses">null</script>',encoding='utf-8')
+            target=Path(work)/'site'
+            with self.assertRaisesRegex(ValueError,'not the active course release'):
+                build_site(ROOT,target,archive)
+            self.assertFalse(target.exists())
 
     def test_tested_app_and_split_mode_are_exclusive(self):
         with tempfile.TemporaryDirectory() as work:

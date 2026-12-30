@@ -4,8 +4,10 @@ import json
 from html import escape
 from pathlib import Path
 from content_loader import load_content, require, text, unique_object
-from audio_loader import load_audio, load_all_course_audio
+from audio_loader import load_audio, load_all_course_audio, load_active_course_audio
 from focused_loader import load_focused_content
+
+from active_courses import ACTIVE_COURSES, project_active
 
 def load_sentences(root: Path, focused):
     """Keep the speaking activities separate from scored questions and recording IDs."""
@@ -34,12 +36,18 @@ def load_sentences(root: Path, focused):
         packs[pair] = {'audience': audience, 'units': units}
     return packs
 
-def build(root: Path, output: Path, *, source_for_clip=None) -> Path:
+def build(root: Path, output: Path, *, source_for_clip=None, archive_review=False) -> Path:
     course, locales = load_content(root)
     focused=load_focused_content(root, course) if (root/'content/focused/catalog.json').exists() else None
-    audio = (load_all_course_audio(root, course, focused, source_for_clip=source_for_clip)
-             if focused else load_audio(root, course, source_for_clip=source_for_clip))
-    default_source = course['defaultDirection'].split('-')[0]
+    if archive_review:
+        audio = (load_all_course_audio(root, course, focused, source_for_clip=source_for_clip)
+                 if focused else load_audio(root, course, source_for_clip=source_for_clip))
+        active=None; default_direction=course['defaultDirection']
+    else:
+        course,focused,required=project_active(course,focused)
+        audio=load_active_course_audio(root,course,focused,required,source_for_clip=source_for_clip)
+        active=ACTIVE_COURSES;default_direction=next(iter(active))
+    default_source = default_direction.split('-')[0]
     default_ui = locales[default_source]
     template = (root / 'web/index.html').read_text(encoding='utf-8')
     css = (root / 'web/styles.css').read_text(encoding='utf-8')
@@ -54,11 +62,14 @@ def build(root: Path, output: Path, *, source_for_clip=None) -> Path:
     html = html.replace('<!--DEFAULT-LANGUAGE-->', default_source)
     options = []
     for direction in course['directions']:
+        audience=active.get(direction) if active else None
         source, target = direction.split('-')
-        selected = ' selected' if direction == course['defaultDirection'] else ''
+        selected = ' selected' if direction == default_direction else ''
         label = default_ui['names'][source]['label'] + ' → ' + default_ui['names'][target]['label']
+        if audience:label += ' · ' + default_ui['static']['course-'+audience]
         options.append(f'<option id="direction-{direction}" value="{direction}"{selected}>{escape(label)}</option>')
     html = html.replace('<!--DIRECTIONS-->', ''.join(options))
+    html = html.replace('<!--ACTIVE-COURSES-->', json.dumps(active,separators=(',',':')))
     noscript = ''.join(f'<p class="error" lang="{code}">{escape(locales[code]["messages"]["noscript"])}</p>' for code in locales)
     html = html.replace('<!--NOSCRIPT-->', noscript)
     ui_data = json.dumps(locales, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
@@ -83,6 +94,8 @@ def build(root: Path, output: Path, *, source_for_clip=None) -> Path:
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, default=Path('dist/language-learning-test.html'))
+    parser.add_argument('--archive-review', action='store_true', help='Nonpublished historical regression fixture only')
     args = parser.parse_args()
-    result = build(Path(__file__).resolve().parents[1], args.output)
+    if args.archive_review and args.output==Path('dist/language-learning-test.html'):parser.error('archive review requires a separate --output file')
+    result = build(Path(__file__).resolve().parents[1], args.output, archive_review=args.archive_review)
     print(f'Built {result} ({result.stat().st_size} bytes)')

@@ -111,7 +111,7 @@ class ContentModuleTests(unittest.TestCase):
             from build_browser import build
             # This fixture exercises the independent legacy catalog, not focused courses.
             shutil.rmtree(root/'content/focused')
-            output=build(root,root/'test.html').read_text()
+            output=build(root,root/'test.html',archive_review=True).read_text(encoding='utf-8')
             self.assertEqual(output.count('<option id="direction-'),14)
             self.assertIn('value="zz-lv"',output);self.assertIn('value="en-zz"',output)
 
