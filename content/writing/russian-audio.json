@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "attribution": "Russian conventional letter names generated as a bounded static batch with the existing Google Translate speech (gTTS-compatible, Russian) provider route; undocumented endpoint, no blanket redistribution rights claimed. Original full-word course recordings unchanged.",
+  "clips": {
+    "а": {
+      "text": "а",
+      "file": "audio/writing/ru/a.mp3",
+      "sha256": "419b13e414322ce55557232e5eb6d8fa6d904a47c2d5fda44bf940aa9c7336a7"
+    },
+    "бэ": {
+      "text": "бэ",
+      "file": "audio/writing/ru/be.mp3",
+      "sha256": "f3bd6d2a5024ff3fb6f4f032a37760972f39e9f978858d8f50240c7119e26b02"
+    },
+    "вэ": {
+      "text": "вэ",
+      "file": "audio/writing/ru/ve.mp3",
+      "sha256": "2db19d3afc0f6f4c0f6986e5f2fbe904da118990d81a4599795697bf09cc59f8"
+    },
+    "гэ": {
+      "text": "гэ",
+      "file": "audio/writing/ru/ge.mp3",
+      "sha256": "de35d10c5f090a23d67a285e28656b29ac13d0eabe13ed45f99b3171ed23c470"
+    },
+    "дэ": {
+      "text": "дэ",
+      "file": "audio/writing/ru/de.mp3",
+      "sha256": "6b434b968ecfe4d95a2d70d08dcebd165088f45e75e5dd00e390d21cdf6aa299"
+    },
+    "е": {
+      "text": "е",
+      "file": "audio/writing/ru/ye.mp3",
+      "sha256": "2ef09869cdfe2189bf830caa0c5f896f424edca00f011c8d648f5d24e0996e54"
+    },
+    "ё": {
+      "text": "ё",
+      "file": "audio/writing/ru/yo.mp3",
+      "sha256": "50aecb1b2d55cdc0d1f2af11af1311a0beadeb15880a1cddbd16d518b495aed9"
+    },
+    "жэ": {
+      "text": "жэ",
+      "file": "audio/writing/ru/zhe.mp3",
+      "sha256": "85e9d137c3be2dbd07fc54e3c3e17b2414c3ef05b1d0a2d27cb13e7745fe3898"
+    },
+    "зэ": {
+      "text": "зэ",
+      "file": "audio/writing/ru/ze.mp3",
+      "sha256": "a947e969e099112677ff3e283f78f901d49512b1e157dd6eceab1b4852f2d08e"
+    },
+    "и": {
+      "text": "и",
+      "file": "audio/writing/ru/i.mp3",
+      "sha256": "3d415afac7158b417ad7bc13f8b1d192a5c967c47b1949d93365a9ccefd8c611"
+    },
+    "и краткое": {
+      "text": "и краткое",
+      "file": "audio/writing/ru/i-kratkoe.mp3",
+      "sha256": "030edbb1f55e3e1b24e81d62726953016e1a7f9c96babdc0a80bee68e709785d"
+    },
+    "ка": {
+      "text": "ка",
+      "file": "audio/writing/ru/ka.mp3",
+      "sha256": "e6e0ea49f012827c2899ddd451067bc500ac6487513f711fffa88912bb58f17b"
+    },
+    "эль": {
+      "text": "эль",
+      "file": "audio/writing/ru/el.mp3",
+      "sha256": "1f34e55d4a2ff9194d11c4dc3e920aab7bcd836350db51f8ee41bcd68b7e8448"
+    },
+    "эм": {
+      "text": "эм",
+      "file": "audio/writing/ru/em.mp3",
+      "sha256": "780cbfc146005a6ed15b7949c24b425274023ad265d59d6c9d00066e07cfc36e"
+    },
+    "эн": {
+      "text": "эн",
+      "file": "audio/writing/ru/en.mp3",
+      "sha256": "dbcbc6932a9f893ed6d0a2f900098999e5f3b94bcb6ab3a3d7414539cdc6fdc3"
+    },
+    "о": {
+      "text": "о",
+      "file": "audio/writing/ru/o.mp3",
+      "sha256": "a0b14d90dfffa7cbe6da49b386b68c7908c60c2ac8874b1348dd9681d33d1056"
+    },
+    "пэ": {
+      "text": "пэ",
+      "file": "audio/writing/ru/pe.mp3",
+      "sha256": "c0cdd4d26fd3cb6f6edac1601f140c61bc5c5584327949ed96a022b192687a89"
+    },
+    "эр": {
+      "text": "эр",
+      "file": "audio/writing/ru/er.mp3",
+      "sha256": "6c00a50cdd1d9e80e17a12a972caf3915c551a4466ebb76ebfc66889a21488f4"
+    },
+    "эс": {
+      "text": "эс",
+      "file": "audio/writing/ru/es.mp3",
+      "sha256": "3e81d0562dd55e22819b3dae9a6a9e084b624411452a387374341974bf88820f"
+    },
+    "тэ": {
+      "text": "тэ",
+      "file": "audio/writing/ru/te.mp3",
+      "sha256": "4b2bfe25d0dbb5369170266f10f2cbe46af14149744f9cee7f1d87143383f6ed"
+    },
+    "у": {
+      "text": "у",
+      "file": "audio/writing/ru/u.mp3",
+      "sha256": "17a0d6705db3101fbc2629ae60a3ef1e4e345fa70a20006faf6cdcdafe64e2f9"
+    },
+    "эф": {
+      "text": "эф",
+      "file": "audio/writing/ru/ef.mp3",
+      "sha256": "40a3238fe5bda2ba1f2cbb10bb4a164bef03430b2514716a7cc873090968fbda"
+    },
+    "ха": {
+      "text": "ха",
+      "file": "audio/writing/ru/kha.mp3",
+      "sha256": "d359a80b88befd09731cc1b05c7eafa72099b45a5a2a06796b4a24f3edd0848b"
+    },
+    "цэ": {
+      "text": "цэ",
+      "file": "audio/writing/ru/tse.mp3",
+      "sha256": "a8735cca39ceb89693ad4827b771067fa02d3265f6be6b5ec8371eaa59d2cd3a"
+    },
+    "че": {
+      "text": "че",
+      "file": "audio/writing/ru/che.mp3",
+      "sha256": "be48120f90b2942162c96bd9a2ef65589dac9295ed7fefab397d78af58daa26c"
+    },
+    "ша": {
+      "text": "ша",
+      "file": "audio/writing/ru/sha.mp3",
+      "sha256": "e0717a02d892d465df79db9508baf7b7c9c2a9f46d77d8673440d1a5089d4cbe"
+    },
+    "ща": {
+      "text": "ща",
+      "file": "audio/writing/ru/shcha.mp3",
+      "sha256": "a19bbce0b5d7a5cd75b976ae13b8050beddd3e9d57b9211c84f6adae852c3ec3"
+    },
+    "ы": {
+      "text": "ы",
+      "file": "audio/writing/ru/y.mp3",
+      "sha256": "a1b771e0836d097dd7d3fdc8c9d14c99b13c54496c8bcac49457e0ef3881b853"
+    },
+    "мягкий знак": {
+      "text": "мягкий знак",
+      "file": "audio/writing/ru/myagkiy-znak.mp3",
+      "sha256": "542036e7ca4a05537e59585aba7fbeafca56fcd30b83d2a4730ead3adc926f8e"
+    },
+    "э": {
+      "text": "э",
+      "file": "audio/writing/ru/e.mp3",
+      "sha256": "1383299bbb9cefa71821aadd6849aeba5cca1c3e2534c8e54c0974b133d11c5a"
+    },
+    "ю": {
+      "text": "ю",
+      "file": "audio/writing/ru/yu.mp3",
+      "sha256": "ab2adff93a07caea9d131993a2559e419b416a115ec274885884524d1b69e452"
+    },
+    "я": {
+      "text": "я",
+      "file": "audio/writing/ru/ya.mp3",
+      "sha256": "1178bff0aa7081d1d43742ca5611d2fe7d6161f186f461f29f7d41d64ffe2371"
+    }
+  }
+}

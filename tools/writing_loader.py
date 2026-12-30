@@ -30,6 +30,7 @@ def load_course_writing(root, course, focused, direction, audience, paths, *, so
     if lang=='ja':require(attribution.get('license')=='CC BY-SA 3.0','KanjiVG license differs')
     clips={};credit=''
     path=root/'content'/paths[2]
+    require(path.exists(),'active writing audio manifest missing')
     if path.exists():
         manifest=read_module(root/'content',paths[2])
         require(manifest.get('schemaVersion')==1 and isinstance(manifest.get('clips'),dict),'invalid writing audio manifest')
@@ -53,6 +54,6 @@ def load_writing(root, course, focused, *, source_for_clip=None):
       'en-ru':('kids',('writing/russian-readings.json','writing/cyrillic-strokes.json','writing/russian-audio.json')),
     }
     for direction,(audience,paths) in specs.items():
-        if (root/'content'/paths[0]).exists():
-            courses[direction]=load_course_writing(root,course,focused,direction,audience,paths,source_for_clip=source_for_clip)
+        require((root/'content'/paths[0]).exists(),'active writing course data missing')
+        courses[direction]=load_course_writing(root,course,focused,direction,audience,paths,source_for_clip=source_for_clip)
     return {'courses':courses}

@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "clips": {
+    "こ": {
+      "text": "こ",
+      "file": "audio/writing/ja-083ed6fbedae1760.mp3",
+      "sha256": "5c04b690fd2ed93c5d5d12be55218baa58045301ec27d673e40d5f2fe5bcdcd6"
+    },
+    "ん": {
+      "text": "ん",
+      "file": "audio/writing/ja-3bad3747efd88e63.mp3",
+      "sha256": "42425afe7071f81111d8badafd2eaa435e73fcce7a699ff039b539b2ca5b20c2"
+    },
+    "に": {
+      "text": "に",
+      "file": "audio/writing/ja-5f945f18ef589732.mp3",
+      "sha256": "12d43832d4b75ef40c954209e85a573f7f410f168302c6f7532c3730ad219722"
+    },
+    "ち": {
+      "text": "ち",
+      "file": "audio/writing/ja-2bcee2b466317c94.mp3",
+      "sha256": "74a9642da97269ae17c3002b0a4e1dded1eafad0ec4531387c2d8cf62f996609"
+    },
+    "わ": {
+      "text": "わ",
+      "file": "audio/writing/ja-f466e5f296542629.mp3",
+      "sha256": "7330748f2b5a50c49722970fd162dd1083470166c0ecb2b8fe718d8325211568"
+    },
+    "さ": {
+      "text": "さ",
+      "file": "audio/writing/ja-598e6dcaa5412a9a.mp3",
+      "sha256": "583b0f9847e553575c9093844f672507b0120933d93841fe3edaf1a1958537a7"
+    },
+    "よ": {
+      "text": "よ",
+      "file": "audio/writing/ja-7a0a3e30c7c42e14.mp3",
+      "sha256": "7cf9745bd1c7b7e56006bd6b7dd27b157cec1323e10ce36f1a456457a41df852"
+    },
+    "う": {
+      "text": "う",
+      "file": "audio/writing/ja-8a0179143e31b095.mp3",
+      "sha256": "367e007890964b9a6ebaf32d5401dd1cb5f4cb72eab982cc100653819a8a1c9b"
+    },
+    "な": {
+      "text": "な",
+      "file": "audio/writing/ja-30decdf427451393.mp3",
+      "sha256": "b37d6726a16f7c9f29efba50b3cf72d20fc420103cdd1e78ae9bfcc356cbf91d"
+    },
+    "ら": {
+      "text": "ら",
+      "file": "audio/writing/ja-08f1c786678cb288.mp3",
+      "sha256": "c0c376a916c9247182515b72d34bb258590f3c06a2c89e306b1667a411f8d77b"
+    },
+    "あ": {
+      "text": "あ",
+      "file": "audio/writing/ja-dc5a4d3d82f7e157.mp3",
+      "sha256": "eb042cefdf15790d1ddefd512ff56bea51e16d387dd57acf9a8d954582cdb3f7"
+    },
+    "り": {
+      "text": "り",
+      "file": "audio/writing/ja-1828fe931380bc20.mp3",
+      "sha256": "f1951e2a388ea2d598c45473b772934d6acb8df5f44d3cc3feacaa328ac463c2"
+    },
+    "が": {
+      "text": "が",
+      "file": "audio/writing/ja-e3b21956ce958d25.mp3",
+      "sha256": "775311e621143ccf04a8c41cd3d8e1ff10b37d2bde197f112d40060a40995dfb"
+    },
+    "と": {
+      "text": "と",
+      "file": "audio/writing/ja-427566260604d16f.mp3",
+      "sha256": "3c15d067adfe020ba43bc3b805893ba92845763b2f6b7c5373c8caa2599de056"
+    },
+    "ご": {
+      "text": "ご",
+      "file": "audio/writing/ja-a01669e6ccf908c0.mp3",
+      "sha256": "ea7072aecdcc901b7f61d427664bd063b21809183116ab4035c1b7b7c90f361e"
+    },
+    "ざ": {
+      "text": "ざ",
+      "file": "audio/writing/ja-125a2a0798c75356.mp3",
+      "sha256": "035c670e7e32988222c9b9267a69c1110d803c59212c2e17efe5e3ed42901c78"
+    },
+    "い": {
+      "text": "い",
+      "file": "audio/writing/ja-4c6ff24613969749.mp3",
+      "sha256": "6368fc470fff25d21524c4872ba6680001c6a0cf85162b150e8ae4e1fd84dd09"
+    },
+    "ま": {
+      "text": "ま",
+      "file": "audio/writing/ja-f044d12b2a9f611b.mp3",
+      "sha256": "9de1bb30e28ee4e4f251a9cae73e8d9799fa7dd9d56e25e1fa50d8a46bfcd5ba"
+    },
+    "す": {
+      "text": "す",
+      "file": "audio/writing/ja-a4a4c9f8a8ed62c3.mp3",
+      "sha256": "1334b7a6ad54e80513662e8ea6ca4ac494282e0b8639cb993967ab86a3a8fb59"
+    },
+    "め": {
+      "text": "め",
+      "file": "audio/writing/ja-1d37bdf9abb0f388.mp3",
+      "sha256": "0a01391bc191d6cb9ca23956620eb6789e537c331e3867443615c3833d7e1438"
+    },
+    "は": {
+      "text": "は",
+      "file": "audio/writing/ja-de77c92e70001383.mp3",
+      "sha256": "b74a8c77dc0adea35bb01522dd6899733e72adb9dbbb059b75d4683eae4ebc3a"
+    },
+    "え": {
+      "text": "え",
+      "file": "audio/writing/ja-3b0a650001298c05.mp3",
+      "sha256": "dc30ef7777a88bd7f7872307d8ab3346c394b4314ce0162ae48182945b20df66"
+    },
+    "で": {
+      "text": "で",
+      "file": "audio/writing/ja-a2e54fdcf32b8cea.mp3",
+      "sha256": "4cfad0e891f248d45b7375878bc23d2a1964cb1f5fe5738a0a929e1f6770882c"
+    },
+    "なまえ": {
+      "text": "なまえ",
+      "file": "audio/writing/ja-d8d3e6f210e2a9ce.mp3",
+      "sha256": "ded98c2b236b0264421cf48ba7d305cc5b1ca260292271e6c72a4a7c20bfac82"
+    },
+    "なん": {
+      "text": "なん",
+      "file": "audio/writing/ja-916cafe9495cdd69.mp3",
+      "sha256": "be68ed25a4a3b53b5150fb4e7ad7d42384af99933170735e56aa52b26b9a7590"
+    },
+    "か": {
+      "text": "か",
+      "file": "audio/writing/ja-f500b3b07ce5e1c7.mp3",
+      "sha256": "1d3510053898706e86d9bd46426ecc2469356cbac1b70da824639ee31c03eb68"
+    },
+    "ど": {
+      "text": "ど",
+      "file": "audio/writing/ja-83e3e6bb20d612f7.mp3",
+      "sha256": "e9ae7546fdfbb35c9b430870fc7b290e4e0bab149bb4e058df6bb4a6bd088ccc"
+    },
+    "き": {
+      "text": "き",
+      "file": "audio/writing/ja-614459aa75868bbf.mp3",
+      "sha256": "d7180cbb15851fac0746a5f385bbdc52fd4ad6bec79e1f981def55f8f56d8ff9"
+    },
+    "し": {
+      "text": "し",
+      "file": "audio/writing/ja-1bb602cd1cb01953.mp3",
+      "sha256": "d7ffdfe94e47a648b9d7d47087d0ecfa6d5bde5362da643baa6517575dcac1a0"
+    },
+    "た": {
+      "text": "た",
+      "file": "audio/writing/ja-4cef96814184d968.mp3",
+      "sha256": "a74960df35bda9455449269b9ef4fba6ad4bbd2fb307401ddb378aa5a92b5c86"
+    },
+    "び": {
+      "text": "び",
+      "file": "audio/writing/ja-2c61ff462011cf8b.mp3",
+      "sha256": "e923cf98beaa394382785d8407a52e58029ef8ea7c1fc2bc4e3c34c26594370f"
+    },
+    "げんき": {
+      "text": "げんき",
+      "file": "audio/writing/ja-83460c5bb06bd9a0.mp3",
+      "sha256": "a1f31cef95f3b582ed0ed846a727893df56ede488dbdfbcbb9bff3f1c78fe7a6"
+    },
+    "せ": {
+      "text": "せ",
+      "file": "audio/writing/ja-910204a13a70c71b.mp3",
+      "sha256": "561167a1b3a1517aeea226204c85f35aa513e040d09ca586406c7341fe4c38fd"
+    },
+    "も": {
+      "text": "も",
+      "file": "audio/writing/ja-06ccdf06d7529eb8.mp3",
+      "sha256": "ba2fb071d32d499a213df6379b0d2a9bdb3626cb64f349eed5826bd59347f1b8"
+    },
+    "いちど": {
+      "text": "いちど",
+      "file": "audio/writing/ja-695055df0f63b74d.mp3",
+      "sha256": "78ff291f2e3ed6a427702b4a1a5f0df58e5cf3525afc322bbe51364ed443a3a9"
+    },
+    "お": {
+      "text": "お",
+      "file": "audio/writing/ja-762c1a1a571413e6.mp3",
+      "sha256": "2970b9647f370c7d57b9d421462bc2dd98f547dee83b61c8e7639b0548f9c451"
+    },
+    "ねが": {
+      "text": "ねが",
+      "file": "audio/writing/ja-5fee29a601a46e61.mp3",
+      "sha256": "950d5c6c5d765bd836eb3ba03d1ffd1610d60edba00a47bd8b73c270ab510a01"
+    },
+    "もっと": {
+      "text": "もっと",
+      "file": "audio/writing/ja-77e1f59c6a7c1730.mp3",
+      "sha256": "1d1a16b40ffcf3509e997b79491eb19952a3d553342126505367d166c6efff91"
+    },
+    "ゆっく": {
+      "text": "ゆっく",
+      "file": "audio/writing/ja-b249e656fbf85ee4.mp3",
+      "sha256": "480dff925fa52159774a9988ddf0df87681e1e01667ced2f8047f8a531f861ba"
+    },
+    "はな": {
+      "text": "はな",
+      "file": "audio/writing/ja-6b06f159af5ff740.mp3",
+      "sha256": "e40696b38f360de7f73df59db073e05eb1f6edeb18128f542cbfc734ccc2d93e"
+    },
+    "て": {
+      "text": "て",
+      "file": "audio/writing/ja-afafbae591c156ee.mp3",
+      "sha256": "72e5d465e45b11d7f5621a7771ab65617bc2efa6bb3983df4f04d5b93c6bcbac"
+    },
+    "く": {
+      "text": "く",
+      "file": "audio/writing/ja-10c477b2569aa9d2.mp3",
+      "sha256": "b1fc9e55a1540052031fd829d1293a19664015c5d3ad4fb0ee6b1921ef8ec36c"
+    },
+    "だ": {
+      "text": "だ",
+      "file": "audio/writing/ja-8b53bf6f987a8b5b.mp3",
+      "sha256": "34affeb543a7f21d71995400a3a26b87932b9a60b69053fae3d6d6b42dcdc818"
+    },
+    "れ": {
+      "text": "れ",
+      "file": "audio/writing/ja-653c7a8efdbb2997.mp3",
+      "sha256": "1c654dda7a0aa3c1d6be521f53a8338705e7bbef6257c2e24349eaf9d81abf34"
+    },
+    "いみ": {
+      "text": "いみ",
+      "file": "audio/writing/ja-0c625377f24c8097.mp3",
+      "sha256": "461bd8728601462e2e95cc4ca3608ccca2b9049f987d64817c13d579e33f2882"
+    },
+    "にほんご": {
+      "text": "にほんご",
+      "file": "audio/writing/ja-519f9962f040e8c0.mp3",
+      "sha256": "7550c9e04ef4d770b7e4f74c58f00aedea126ace1f2b3c0c52f1b3aa897f14b2"
+    },
+    "すこ": {
+      "text": "すこ",
+      "file": "audio/writing/ja-3291af34d5d99bc7.mp3",
+      "sha256": "9243c7c514466098e325b6bde87b5cd21d2cf131b46d92b150500a88ed7cf541"
+    },
+    "えいご": {
+      "text": "えいご",
+      "file": "audio/writing/ja-5288f470a9b6ce68.mp3",
+      "sha256": "a36d8f00e5936234b83ea020fd7594bd7d3eed1a0330c689f09d64cf7737cecd"
+    },
+    "み": {
+      "text": "み",
+      "file": "audio/writing/ja-71541c68c80f279e.mp3",
+      "sha256": "ba1e2f1372f94202a161b1359e5d9bdf7f7c50c76eda71465998ea4702647c2b"
+    },
+    "みず": {
+      "text": "みず",
+      "file": "audio/writing/ja-986430368256f18d.mp3",
+      "sha256": "9062cdd1fdf1e96145c4ab6d25e460134b1776952b8f49745e4a45b5054d1739"
+    },
+    "ほ": {
+      "text": "ほ",
+      "file": "audio/writing/ja-5a742a1142b8ad7c.mp3",
+      "sha256": "377e80c448696ae8cefec3bef17411c4e889f278f05fd31c54aa6acbc03d2742"
+    },
+    "たす": {
+      "text": "たす",
+      "file": "audio/writing/ja-a74a5f45c60bc8c3.mp3",
+      "sha256": "79addeefbb90cf52a64ed56d78c1ac05b52a3a3ae695e83d14122b38c88ecee6"
+    },
+    "け": {
+      "text": "け",
+      "file": "audio/writing/ja-81744914c053bfc3.mp3",
+      "sha256": "9700b8ec81158f9b4f11c3c347f3ef318dec65bf0c314adee5af17d620009ee7"
+    },
+    "ひつよう": {
+      "text": "ひつよう",
+      "file": "audio/writing/ja-4711d38c17e5f285.mp3",
+      "sha256": "d0588725983c04514f722b1e0b79f91f4a6c0e51b556e1555adf6a49fb98467d"
+    },
+    "でんわ": {
+      "text": "でんわ",
+      "file": "audio/writing/ja-45b3fda8a8179411.mp3",
+      "sha256": "9a43ee97cf9aab16ab93c173af5e3276ccef3845011e629e12f3ff8013d797bd"
+    },
+    "って": {
+      "text": "って",
+      "file": "audio/writing/ja-c313903ea0395adf.mp3",
+      "sha256": "34cb06a88a2e84fe0d7503415cd0319289b71decb9a64a0d4cd1c28966591a17"
+    },
+    "ぎゅうにゅう": {
+      "text": "ぎゅうにゅう",
+      "file": "audio/writing/ja-e72d920f78967c59.mp3",
+      "sha256": "b03cd9a6fcfdf8e55f848cba8f1810d953515ec333f956d3c2727ef96d3d6aef"
+    },
+    "すわ": {
+      "text": "すわ",
+      "file": "audio/writing/ja-9523010b094e4722.mp3",
+      "sha256": "bd04f1619e1f129bbb9e4399390fae54c5d3c9e120fa4d82bc36c509499e469c"
+    },
+    "てつだ": {
+      "text": "てつだ",
+      "file": "audio/writing/ja-645d26eeb653df01.mp3",
+      "sha256": "948be56c1465522fddaa4f6ddf7acd4b793501d76964b9613c476abfc03bfd97"
+    },
+    "けっこう": {
+      "text": "けっこう",
+      "file": "audio/writing/ja-6dfb8d1c7b770920.mp3",
+      "sha256": "a6fa1ac2cd58a6c3332216790831c7f09b6eb30da17c0fb3f0186ed1a7bbd90f"
+    },
+    "べ": {
+      "text": "べ",
+      "file": "audio/writing/ja-46c8d60d8bc65169.mp3",
+      "sha256": "181e3d2d70bc2701f2d0f41de6b831e4b8939ee4f2dd98d5408efe00d36e4a1f"
+    },
+    "もの": {
+      "text": "もの",
+      "file": "audio/writing/ja-7f627e12807378e3.mp3",
+      "sha256": "bb04c46cf43fc72afb56ac8ca70c7aaf1a29b312cc83e9e44e94d32c0d90fe0a"
+    },
+    "ぱ": {
+      "text": "ぱ",
+      "file": "audio/writing/ja-2ccb5d56a6f044e3.mp3",
+      "sha256": "7c963b7edb12ab007714fae3ea5cad26937b9e1297b85258962e95cab49ada01"
+    },
+    "ちゃ": {
+      "text": "ちゃ",
+      "file": "audio/writing/ja-40567f336c59951f.mp3",
+      "sha256": "68aed3c0cf9747ff13f1b5b1c0fdf84a77d89a961b715764e42b34c10480c887"
+    },
+    "なか": {
+      "text": "なか",
+      "file": "audio/writing/ja-f928a1d8b5112862.mp3",
+      "sha256": "6f59bdfae07884e4fb0f1e0a105de826b4834f1fb1cbf9eb059ea6a683dbd725"
+    },
+    "のど": {
+      "text": "のど",
+      "file": "audio/writing/ja-ccdf3d91b03717bb.mp3",
+      "sha256": "cc713d6fc70899e8c6be738e9422fa172de58fe18ad3559221604caceb7ceeee"
+    },
+    "かわ": {
+      "text": "かわ",
+      "file": "audio/writing/ja-417efe554a1f6164.mp3",
+      "sha256": "da55fadf2c8652eee5965fbcea2f0ea7367662624670c401fcb422277cf008c0"
+    },
+    "じゅうぶん": {
+      "text": "じゅうぶん",
+      "file": "audio/writing/ja-4aab6fde51dbbfc1.mp3",
+      "sha256": "eb7507aee99f2b12ca34c2acfbf02553bf26d015b839ac8f55a75cbc1e9b5972"
+    },
+    "そ": {
+      "text": "そ",
+      "file": "audio/writing/ja-b6059c658b2c4ded.mp3",
+      "sha256": "fbe4a4c5a2646f6ed3dfa2fb5beb26f62c4825e26f70c16f5457dce5ec470fcd"
+    },
+    "ひだり": {
+      "text": "ひだり",
+      "file": "audio/writing/ja-fce6964ad2878a94.mp3",
+      "sha256": "7036ce44311d73a6b69430c3623929898100e8d15f66be48fe60571d510ffbb7"
+    },
+    "みぎ": {
+      "text": "みぎ",
+      "file": "audio/writing/ja-e7c11911d1b44d4b.mp3",
+      "sha256": "c8b368ecce94c3820a27caa077b4df76d6f3bcc991168ccfc08cb26b2f96599e"
+    },
+    "まっす": {
+      "text": "まっす",
+      "file": "audio/writing/ja-bb189a362f8951df.mp3",
+      "sha256": "0b4a4d68e27ea4c878b0ba7bd0e8a8065fc7ac9831f078e9e8460b2c0562e094"
+    },
+    "ぐ": {
+      "text": "ぐ",
+      "file": "audio/writing/ja-bcfd3bc6b7b47707.mp3",
+      "sha256": "9ae642051edc2be6e62be3b319b9dab1c5730b4602f9cf507e85dd65da2240b4"
+    },
+    "いえ": {
+      "text": "いえ",
+      "file": "audio/writing/ja-cef7e4b1dd35429c.mp3",
+      "sha256": "ca9cdba0169470947cca0d39953d3f662c14b6cdae2d691f82e2cc180f4fcede"
+    },
+    "しょ": {
+      "text": "しょ",
+      "file": "audio/writing/ja-ef05e9c5bd344f92.mp3",
+      "sha256": "e4104f94753dbc4bb5eb898d9de8bc132ad6e104d4ed6b14d8223f51e8982e8e"
+    },
+    "いち": {
+      "text": "いち",
+      "file": "audio/writing/ja-6f649784b6e2de37.mp3",
+      "sha256": "561737de2258202567445ce6096e29fced508e20d8cf325716a39fef8f1420f9"
+    },
+    "さん": {
+      "text": "さん",
+      "file": "audio/writing/ja-93663a351728650f.mp3",
+      "sha256": "bc60b2f61ad42eb0f4b575e2e81bcd28cbd24d9a7d9f923b96993066abde517f"
+    },
+    "よん": {
+      "text": "よん",
+      "file": "audio/writing/ja-308465d1f0ee014a.mp3",
+      "sha256": "4cc22c1d0a0aaddda6ff67f0dec49f030c4bca1ac2cf4e7f50398be8d42dcaa4"
+    },
+    "ろく": {
+      "text": "ろく",
+      "file": "audio/writing/ja-d0918ba51ee84a85.mp3",
+      "sha256": "8858b3d6427309c95b2f972cef4b52f926ea753259d3d7338434c30d5b25f314"
+    },
+    "なな": {
+      "text": "なな",
+      "file": "audio/writing/ja-daff72dcd96b7501.mp3",
+      "sha256": "77a449b7345c8c9ac413135ad0a5dc4b1d025e1220af4421633e15e793a9fece"
+    },
+    "はち": {
+      "text": "はち",
+      "file": "audio/writing/ja-a6986525311afc11.mp3",
+      "sha256": "a486aee8bfc8600a56b399f89a76264cbe42bd9397cea8d037b1b12554680951"
+    },
+    "きゅう": {
+      "text": "きゅう",
+      "file": "audio/writing/ja-af4c0bc14f5f5fac.mp3",
+      "sha256": "e6bf67f9d7cc6b388c4e19db563688f001b081b2c56158c863c67fd99a755c26"
+    },
+    "じゅう": {
+      "text": "じゅう",
+      "file": "audio/writing/ja-c9997849191670ee.mp3",
+      "sha256": "8534477a6805616ad4b151a9478d98d51120797b032c7a6fa7cdff84ca5767c4"
+    },
+    "きょう": {
+      "text": "きょう",
+      "file": "audio/writing/ja-131fb267428c1d94.mp3",
+      "sha256": "db630a9a5a62e5ac5dfba88cfe2b0244332f088dd4245fbb0f70ea4dd2c3d0e7"
+    },
+    "あした": {
+      "text": "あした",
+      "file": "audio/writing/ja-6fdd239788dafa3c.mp3",
+      "sha256": "10607d862b3ed7ae13da0381309135d709ae6476b0a3da0f4bdd4c650c246e07"
+    },
+    "いま": {
+      "text": "いま",
+      "file": "audio/writing/ja-91f3baf763cdc915.mp3",
+      "sha256": "dc6f5588979d02ded60bcd9de1aa4ad41a04ba4d546a918f9752e24956f38c35"
+    },
+    "あと": {
+      "text": "あと",
+      "file": "audio/writing/ja-e220ac43d34b0ded.mp3",
+      "sha256": "c4b0fc908ffa22138b601b66649de50b8fb356cd05568c39291edf16cea209ea"
+    },
+    "なんじ": {
+      "text": "なんじ",
+      "file": "audio/writing/ja-5b14a15891a3796e.mp3",
+      "sha256": "67faa3d3f8a6ee99767685617aeb69617b50410bdcc83893a11132e4719a4545"
+    },
+    "よい": {
+      "text": "よい",
+      "file": "audio/writing/ja-cd2c62f5ab5dcc97.mp3",
+      "sha256": "6707fb076eb3143c301873880b4d554bccc64ae4d302eb44403249d6df6c5cc2"
+    },
+    "わる": {
+      "text": "わる",
+      "file": "audio/writing/ja-51614c4ae133e46d.mp3",
+      "sha256": "c5174c22264632501f7df2a5e1e34d05e1972dda3c6b8398f730fe1e99c32ca1"
+    },
+    "おお": {
+      "text": "おお",
+      "file": "audio/writing/ja-256e5e8dd30c7ca6.mp3",
+      "sha256": "b92182f2d0da81b72e5ea05a38df57a69a79c52fa2f5b6f6e663703d942e6a79"
+    },
+    "ちい": {
+      "text": "ちい",
+      "file": "audio/writing/ja-9bce268de470def1.mp3",
+      "sha256": "4de5e0c3c54d3f24beb4865f7ef4b397f2f235ca7c9dfec2d7fcbad0c5a2ab22"
+    },
+    "や": {
+      "text": "や",
+      "file": "audio/writing/ja-6a8f5a639349d940.mp3",
+      "sha256": "8358631cb37d1fdfd88f6c35b63db4d7ef52907e0b8e8329ca5be6aeb24084a6"
+    },
+    "みち": {
+      "text": "みち",
+      "file": "audio/writing/ja-e1acc6ebfed9b707.mp3",
+      "sha256": "81b3d153268428afb8b739bf06ad254fbf7301ef7a84277f7f8e123e53ff6139"
+    },
+    "まよ": {
+      "text": "まよ",
+      "file": "audio/writing/ja-100aca9bb246d4ad.mp3",
+      "sha256": "04c8cd7da4e402fde0ef41c190c486f10bf95369d27345735d43cb78ae1415b9"
+    },
+    "ぐあい": {
+      "text": "ぐあい",
+      "file": "audio/writing/ja-9c215ec064b43937.mp3",
+      "sha256": "fc0c8665dcaf5d543899c68dc9b4da72f26a71e2431bf4cc83aaad773dcc3cce"
+    },
+    "いしゃ": {
+      "text": "いしゃ",
+      "file": "audio/writing/ja-159e355a03f48265.mp3",
+      "sha256": "dee2445266c6f00081ba04d87a2f29cfff9e72d42635d0f55117907b88651824"
+    },
+    "きゅうきゅうしゃ": {
+      "text": "きゅうきゅうしゃ",
+      "file": "audio/writing/ja-a7a8bea67bffc07c.mp3",
+      "sha256": "4442c785867010f2e439cc80caace5a91b549d86f247629d824727cdf9d8c715"
+    },
+    "けいさつ": {
+      "text": "けいさつ",
+      "file": "audio/writing/ja-7130c4656dcc6c0c.mp3",
+      "sha256": "3b741d35b501c11022402a3bdbe575d2cbbeffaa5c2fefe6ef7489dfaf9e949d"
+    },
+    "みせ": {
+      "text": "みせ",
+      "file": "audio/writing/ja-82bae538d2c2aabb.mp3",
+      "sha256": "85400cfed06dbb4383336d97cb4aa416b6519bdae086d1e000f808aad7eb4abb"
+    },
+    "かね": {
+      "text": "かね",
+      "file": "audio/writing/ja-536ffd57ea75245a.mp3",
+      "sha256": "195969954d04289a659ddf719cad041fc2c3ca46225cd76a277c9eb2897d3c69"
+    },
+    "じっと": {
+      "text": "じっと",
+      "file": "audio/writing/ja-b54efe3ba1bdc247.mp3",
+      "sha256": "8995e9afe07a33047f388cffc5cab0bd63cf6ed2e03b89bd7a6b301dc086a8a6"
+    },
+    "かー": {
+      "text": "かー",
+      "file": "audio/writing/ja-3a0f5abcc491a501.mp3",
+      "sha256": "141c998852e4d5a99c34244fcd77f8177614a4b39312ebbee0fb7c069486a7aa"
+    },
+    "げんきん": {
+      "text": "げんきん",
+      "file": "audio/writing/ja-89750ad31c03035b.mp3",
+      "sha256": "89fcfd2203f0985514703ae486ff000f1dd83fa8f95899a66b1e1fa27c0e6492"
+    },
+    "ば": {
+      "text": "ば",
+      "file": "audio/writing/ja-6eb4beb351ba4dd8.mp3",
+      "sha256": "e1d7f0c74462a2d76bc0438625742c8e836db276d93044affaf9ff7efbb5642b"
+    },
+    "れっしゃ": {
+      "text": "れっしゃ",
+      "file": "audio/writing/ja-a86f9b993ade2bb5.mp3",
+      "sha256": "76933a934dab3a5c609acbc3cfdd08af8a4a018f2263377fd536bfcb7e9d9b78"
+    },
+    "えき": {
+      "text": "えき",
+      "file": "audio/writing/ja-c02bb5c1eec50dbd.mp3",
+      "sha256": "9fe4b167911eaaa32484040ea924972d8dfb3c774c0b4c60f220c9d155a26ba1"
+    },
+    "きっぷ": {
+      "text": "きっぷ",
+      "file": "audio/writing/ja-f71997d91d96ba1c.mp3",
+      "sha256": "406494030cd6454923af41f916c6c0daa9ea5a05a17363686f0dc1a4c2f9d7f2"
+    },
+    "びょういん": {
+      "text": "びょういん",
+      "file": "audio/writing/ja-001ba7ef732eea56.mp3",
+      "sha256": "75785749cd789423fad08761095c5e7e43b547523affd4c552b0f77a28ac83e1"
+    },
+    "やっきょく": {
+      "text": "やっきょく",
+      "file": "audio/writing/ja-252bd2be43c8f134.mp3",
+      "sha256": "d2340e3d8b11c80138b1a0e3f2f246b585f5aff072179f49d5a29bdc45be68d9"
+    },
+    "ため": {
+      "text": "ため",
+      "file": "audio/writing/ja-80ff0b4917cdc5da.mp3",
+      "sha256": "3561549dc98b12ccbf73fd059a67ff36067156196348f37df1bbbf53e23da753"
+    },
+    "はら": {
+      "text": "はら",
+      "file": "audio/writing/ja-c895b61c39ee9c46.mp3",
+      "sha256": "1f71aa256dcfb016973fe47a76835fad7d4beddfc9eaad28df99e0462a602607"
+    },
+    "かいけい": {
+      "text": "かいけい",
+      "file": "audio/writing/ja-ee16530a391b1249.mp3",
+      "sha256": "e60142ae8c1b7335b9b606165b6914941d8353329e7cfd7ca050014e1c0cdfde"
+    },
+    "てい": {
+      "text": "てい",
+      "file": "audio/writing/ja-bb235d1d39d857a5.mp3",
+      "sha256": "2148497e289efd93f63715c3324217bd4d8433074bf2776bee07a5f24b69208a"
+    },
+    "ちゅうしんぶ": {
+      "text": "ちゅうしんぶ",
+      "file": "audio/writing/ja-917dc7709622ef13.mp3",
+      "sha256": "34edfd93a5511ebfee216643164b3f86c04e241c75c619cace754c3450f181c1"
+    },
+    "の": {
+      "text": "の",
+      "file": "audio/writing/ja-3b2e79bc71937994.mp3",
+      "sha256": "4035d1c18e75aabdad482996a280e6fe1d21f66ed35a5383d95e2ce114b2956b"
+    },
+    "いちまい": {
+      "text": "いちまい",
+      "file": "audio/writing/ja-4545719c30cf9879.mp3",
+      "sha256": "6134bf833ba97787072262fd93732972c88b890e385fa716a92ed0185d9c6dd3"
+    },
+    "しゅっぱつ": {
+      "text": "しゅっぱつ",
+      "file": "audio/writing/ja-44686859e5c0c3fd.mp3",
+      "sha256": "cfd709124a5ed22d40d41f0342687a0622bc8a69bab18efa72ffa081ea865dea"
+    },
+    "はたら": {
+      "text": "はたら",
+      "file": "audio/writing/ja-c8f561e4dc6141ac.mp3",
+      "sha256": "6b04379699332039f72c7eae8fb3084f4a9a3d51d0179d1a0fec66c40c1bc581"
+    }
+  },
+  "attribution": "Japanese contextual audio: VOICEVOX Nemo 女声1 (ノーマル, style 10005), engine 0.26.0. Generated speech permitted for commercial/noncommercial use with credit; no machine-learning use. Terms: https://voicevox.hiroshiba.jp/nemo/term/ and https://voicevox.hiroshiba.jp/term/."
+}
