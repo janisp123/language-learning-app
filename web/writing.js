@@ -55,7 +55,9 @@ function create(document,data,{playWord,playReading,stopAudio,onComplete}){
   $('writing-reading').textContent=question.target==='ja'?entry.groups.map(g=>g[1]).join(''):'Trace each letter · letter names';
   $('writing-reading').lang=question.target==='ja'?'ja':'en';
   const attr=$('writing-stroke-credit');attr.replaceChildren();
-  const a=course.attribution,link=document.createElement('a');link.textContent=a.title;link.href=a.source;link.target='_blank';link.rel='noopener noreferrer';attr.append(document.createTextNode('Stroke paths: '),link,document.createTextNode(' · '+a.author+' · '));
+  const a=course.attribution;attr.append(document.createTextNode(shown.target==='ja'?'Stroke paths adapted from ':'Stroke paths: '));
+  if(/^https:\/\//.test(a.source)){const link=document.createElement('a');link.textContent=a.title;link.href=a.source;link.target='_blank';link.rel='noopener noreferrer';attr.append(link)}else attr.append(document.createTextNode(a.title));
+  attr.append(document.createTextNode(' · '+(a.copyright||a.author)+' · '));
   if(a.licenseUrl){const license=document.createElement('a');license.textContent=a.license;license.href=a.licenseUrl;license.target='_blank';license.rel='noopener noreferrer';attr.append(license)}else attr.append(document.createTextNode(a.license));
   $('writing-audio-credit').textContent=course.audioCredit||'Reading audio uses an available local voice; the existing full-word recording works offline.';
   renderSymbol();return true;
