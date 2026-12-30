@@ -79,18 +79,27 @@ canvas.addEventListener('pointerdown',e=>{
  drawing=e.pointerId;canvas.setPointerCapture(e.pointerId);preview={start:progress,progress,last:p,motion:0,forward:0,backward:0,outside:0};message('');
 });
 canvas.addEventListener('pointermove',e=>{if(e.pointerId!==drawing)return;const events=e.getCoalescedEvents?.()||[];for(const p of events.length?events:[e])movePoint(point(p));paint()});
-canvas.addEventListener('pointerup',e=>{
- if(e.pointerId!==drawing)return;movePoint(point(e));const t=preview,g=expected[strokes.length];cancelDrawing();
- // Partial valid forward motion is retained; stray/reverse scribbles are not.
- const good=t.motion>=.016&&t.forward>=.008&&t.progress>t.start&&t.outside<=t.motion*.45&&t.backward<=Math.max(.025,t.forward*.8);
+function finishStroke(e,readFinalPoint){
+ if(e.pointerId!==drawing)return;
+ if(readFinalPoint)movePoint(point(e));
+ const t=preview,g=expected[strokes.length];cancelDrawing();
+ // A resumed short tail deserves a proportionate movement threshold; never accept a tap.
+ const remaining=g.length*(1-t.start/LAST);
+ const minMotion=Math.max(.004,Math.min(.016,remaining*.3)),minForward=Math.max(.003,Math.min(.008,remaining*.2));
+ const good=t.motion>=minMotion&&t.forward>=minForward&&t.progress>t.start&&t.outside<=t.motion*.45&&t.backward<=Math.max(.025,t.forward*.8);
  if(!good){paint();message('Keep tracing from the blue dot.','retry');return}
- progress=t.progress;
- if(progress/LAST<.88||distance(t.last,g.points[LAST])>corridor(g)){paint();message('Good! Continue from the blue dot.','good');return}
+ // Reaching the final projected sample is sufficient even if the lift overshoots.
+ // A nearly completed stroke may finish inside a forgiving endpoint corridor.
+ const complete=t.progress===LAST||(t.progress/LAST>=.90&&distance(t.last,g.points[LAST])<=corridor(g)*1.4);
+ if(!complete){progress=Math.min(t.progress,LAST-1);paint();message('Good! Continue from the blue dot.','good');return}
  strokes.push(true);progress=0;paint();
  if(strokes.length<expected.length){message('Good! Next stroke.','good');return}
  locked=true;$('audio').disabled=true;message('✓ Character complete!','good');completeCharacter(generation);
-});
-for(const type of ['pointercancel','lostpointercapture'])canvas.addEventListener(type,e=>{if(e.pointerId===drawing){cancelDrawing();paint();message('Continue from the blue dot.','retry')}});
+}
+canvas.addEventListener('pointerup',e=>finishStroke(e,true));
+// Cancellation/lost capture can lack a reliable last coordinate. Use the genuine
+// motion already recorded, retain valid progress, and never process release twice.
+for(const type of ['pointercancel','lostpointercapture'])canvas.addEventListener(type,e=>finishStroke(e,false));
 function stopAudio(){if(audioCancel){const cancel=audioCancel;audioCancel=null;cancel()}if(player){player.pause();player=null}if(speechUtterance){speechUtterance=null;window.speechSynthesis?.cancel()}}
 function localJapaneseVoice(){
  try{return window.speechSynthesis?.getVoices().find(v=>v.localService===true&&/^ja(?:[-_]|$)/i.test(v.lang))||null}catch{return null}
