@@ -71,11 +71,8 @@ test('a learner can build, recall and return to the exact quiz in both courses',
       await page.setContent(html);
       if (pair === 'en-ja') await page.click('#learning-theme-toggle');
       await page.selectOption('#direction', pair);
-      for (const other of ['full', audience === 'kids' ? 'adults' : 'kids']) {
-        await page.selectOption('#course-selection', other);
-        assert.equal(await page.isVisible('#speak-start'), false);
-      }
-      await page.selectOption('#course-selection', audience);
+      assert.equal(await page.isVisible('#course-selection'), false);
+      assert.equal(await page.locator('#course-selection').inputValue(),audience);
       await page.click('#speak-start');
       await page.click('.speech-model button');
       assert.deepEqual(await page.evaluate(() => window.spoken),

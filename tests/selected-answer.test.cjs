@@ -20,9 +20,9 @@ test('correct submissions play fully in every course/direction and wait one addi
   });
   await page.goto('http://127.0.0.1:'+server.address().port);
   const directions=await page.locator('#direction option').evaluateAll(es=>es.map(e=>e.value));
-  assert.equal(directions.length,7);
-  for(const direction of directions)for(const selection of ['kids','adults','full']){
-   await page.selectOption('#direction',direction);await page.selectOption('#course-selection',selection);await page.click('#start');
+  assert.deepEqual(directions,['en-ru','en-ja']);
+  for(const direction of directions){
+   const selection=direction==='en-ru'?'kids':'adults';await page.selectOption('#direction',direction);await page.click('#start');
    const result=await page.evaluate(({direction,selection})=>{
     const legacy=JSON.parse(document.getElementById('course-data').textContent);
     const focused=JSON.parse(document.getElementById('focused-data').textContent);
@@ -43,7 +43,7 @@ test('correct submissions play fully in every course/direction and wait one addi
   }
   // Rejected audio recovers through the same one-second pause.
   await page.evaluate(()=>{HTMLMediaElement.prototype.play=function(){return Promise.reject(new Error('Blocked'));};});
-  await page.selectOption('#direction','en-ja');await page.selectOption('#course-selection','full');await page.click('#start');
+  await page.selectOption('#direction','en-ja');await page.click('#start');
   await page.evaluate(()=>{
    const c=JSON.parse(document.getElementById('course-data').textContent);const id=c.lessons[0].prompts[0].phraseId;
    [...document.querySelectorAll('.choice')].find(b=>b.dataset.optionId===id).click();

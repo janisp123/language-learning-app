@@ -7,6 +7,9 @@ from content_loader import load_content, require, text, unique_object
 from audio_loader import load_audio, load_all_course_audio
 from focused_loader import load_focused_content
 
+# Owner-selected normal practice. The full canonical bank remains intact.
+ACTIVE_COURSES = {"en-ru": "kids", "en-ja": "adults"}
+
 def load_sentences(root: Path, focused):
     """Keep the speaking activities separate from scored questions and recording IDs."""
     packs = {}
@@ -39,7 +42,9 @@ def build(root: Path, output: Path, *, source_for_clip=None) -> Path:
     focused=load_focused_content(root, course) if (root/'content/focused/catalog.json').exists() else None
     audio = (load_all_course_audio(root, course, focused, source_for_clip=source_for_clip)
              if focused else load_audio(root, course, source_for_clip=source_for_clip))
-    default_source = course['defaultDirection'].split('-')[0]
+    default_direction = next(iter(ACTIVE_COURSES))
+    require(focused is not None and all(d in course['directions'] and a in focused['courses'] for d,a in ACTIVE_COURSES.items()), 'active course missing')
+    default_source = default_direction.split('-')[0]
     default_ui = locales[default_source]
     template = (root / 'web/index.html').read_text(encoding='utf-8')
     css = (root / 'web/styles.css').read_text(encoding='utf-8')
@@ -53,12 +58,14 @@ def build(root: Path, output: Path, *, source_for_clip=None) -> Path:
     html = html.replace('<!--TITLE-->', escape(default_ui['messages']['pageTitle']))
     html = html.replace('<!--DEFAULT-LANGUAGE-->', default_source)
     options = []
-    for direction in course['directions']:
+    for direction, audience in ACTIVE_COURSES.items():
         source, target = direction.split('-')
-        selected = ' selected' if direction == course['defaultDirection'] else ''
+        selected = ' selected' if direction == default_direction else ''
         label = default_ui['names'][source]['label'] + ' → ' + default_ui['names'][target]['label']
+        label += ' · ' + default_ui['static']['course-'+audience]
         options.append(f'<option id="direction-{direction}" value="{direction}"{selected}>{escape(label)}</option>')
     html = html.replace('<!--DIRECTIONS-->', ''.join(options))
+    html = html.replace('<!--ACTIVE-COURSES-->', json.dumps(ACTIVE_COURSES,separators=(',',':')))
     noscript = ''.join(f'<p class="error" lang="{code}">{escape(locales[code]["messages"]["noscript"])}</p>' for code in locales)
     html = html.replace('<!--NOSCRIPT-->', noscript)
     ui_data = json.dumps(locales, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')

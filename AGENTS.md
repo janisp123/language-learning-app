@@ -64,6 +64,8 @@ Read the checkpoint's standalone `Current task: L-NNN` line and match it to `doc
 
 ## 5. Non-negotiable product constraints for v1
 
+**Owner decision 2026-12-30:** Normal browser selection/publication is now only English → Russian Basic Kids and English → Japanese Basic Adults, 100 items each. The older seven-direction/full-course rules below describe retained canonical content, not visible choices. Learning rules, zero-saves, stable IDs, review and release gates are unchanged. See `docs/DECISIONS.md`.
+
 - Product scope: roughly 500 crucial words and short phrases for survival basics and everyday communication. Practical usefulness, intelligibility, pronunciation and reuse take priority over breadth or an exact marketing count. Current development focus is Russian ↔ Latvian. Do not turn this into a broad language curriculum or Duolingo-style feature set; see `docs/CONTENT_RULES.md`. The owner-authorized practical-core revision contains 510 entries: all original 500 plus ten reusable requests/restrictions.
 - Android and GitHub Pages browser learning; no account, remote user database, advertising, subscriptions or payments.
 - **Zero learner-state saves on every platform (owner decision, 2026-11-17):** Browser, Android and any future wrapper keep progress only in memory. Never persist answers, lesson position, highest lesson, counters, history or learning preferences to cookies, localStorage/sessionStorage, IndexedDB, native preferences/databases/files, cloud or backup/export files. Do not restore learner state through OS lifecycle/backup mechanisms. Every fresh session, reload or process restart begins at lesson 1. Bundled course/audio assets are application content, not saved learner state.

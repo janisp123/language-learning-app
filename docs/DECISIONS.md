@@ -62,3 +62,7 @@ After reviewing PR46 preparation and being told implementation/audio/publication
 Owner explicitly approved replacing the manual committed-download rule with automatic generation by GitHub Actions. `npm test` builds the canonical portable HTML into ignored `dist/` before testing. CI validates reproducibility and uploads the verified artifact. Authorized Pages deployment must run the checks and stage the exact tested bytes for online/offline use, with equality checks before publication. No agent needs to commit generated HTML. Existing history, checks, privacy and release verification remain intact; held PRs must reconcile against the current pipeline before integration. This supersedes older committed-download instructions, not their historical evidence.
 
 **MEMORY-001 (Owner, 2026-11-30):** shared Git-first memory, exact repository/ref verification and compact current checkpoint; history retained. Existing content, release and approval gates unchanged.
+
+## Owner-selected personal courses - 2026-12-30
+
+Owner requested only English → Russian Basic Kids and English → Japanese Basic Adults, approximately 100 important words and short phrases each. Reuse the existing 100-item focused courses and recordings. This supersedes older selectable seven-direction/full-course rules only for normal browser setup and publication; retain all canonical data, stable question/answer IDs, zero-saves behavior, learning rules and release gates. Other courses remain in source/history, not normal selection.

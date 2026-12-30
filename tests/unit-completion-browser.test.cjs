@@ -14,15 +14,14 @@ test('unit completion banner stays in the phone viewport before and after advanc
  try{
   browser=await chromium.launch({headless:true,args:['--no-sandbox']});
   for(const {width,height,direction,preset,remaining,light} of [
-   {width:320,height:568,direction:'lv-ru',preset:'kids',remaining:9,light:false},
-   {width:390,height:720,direction:'ru-en',preset:'adults',remaining:9,light:true},
-   {width:390,height:660,direction:'en-ja',preset:'full',remaining:50,light:false}
+   {width:320,height:568,direction:'en-ru',preset:'kids',remaining:9,light:false},
+   {width:390,height:720,direction:'en-ja',preset:'adults',remaining:9,light:true}
   ]){
    const page=await browser.newPage({viewport:{width,height}});const errors=[];page.on('pageerror',e=>errors.push(String(e)));
    await page.addInitScript(()=>{HTMLMediaElement.prototype.play=function(){return Promise.reject(new Error('Test: blocked audio'));};});
    await page.goto('http://127.0.0.1:'+server.address().port);
    if(light)await page.click('#learning-theme-toggle');
-   await page.selectOption('#direction',direction);await page.selectOption('#course-selection',preset);await page.click('#start');
+   await page.selectOption('#direction',direction);await page.click('#start');
    const ids=await page.evaluate(({direction,preset})=>{
     const c=JSON.parse(document.getElementById('course-data').textContent);
     const f=JSON.parse(document.getElementById('focused-data').textContent);
