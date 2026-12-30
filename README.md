@@ -2,7 +2,7 @@
 
 **[Try the app](https://janisp123.github.io/language-learning-app/learn/)** · [Project website](https://janisp123.github.io/language-learning-app/)
 
-Two focused courses: **English → Russian for kids** and **English → Japanese for adults**, each 100 words and short expressions (80 common basics + 20 school/play or shopping/travel). Other courses and the original 510-item bank remain in source/history. Free to try in a browser, with pronunciation and no account or installation.
+Two focused courses: **English → Russian for kids** and **English → Japanese for adults**, each 100 words and short expressions (80 common basics + 20 school/play or shopping/travel). Other courses and the original 510-item bank remain disabled in source/history, excluded from current release data and routine maintenance. Free to try in a browser, with pronunciation and no account or installation.
 
 **Source review build 0.5.12.** Publication is verified separately. The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
 
@@ -21,7 +21,7 @@ Each of the ten conversations gives you a model, two lines to assemble and two m
 ## What works today
 
 - Two selectable learning courses: English → Russian Basic Kids and English → Japanese Basic Adults, each 100 items in 10 ten-question lessons with practical phrases from lesson 1.
-- The former Full 510-item bank and other directions remain in source/history, not normal selection. Stable IDs and existing recordings are unchanged.
+- The former Full 510-item bank and other directions remain in source/history, not normal selection, publication or routine updates. Stable IDs and existing recordings are unchanged.
 - English prompts and interface for both courses, Russian or Japanese answers. Japanese answers use Japanese script.
 - Recorded pronunciation for every item and answer choice in both selected courses. The current prompt attempts playback automatically; its speaker replays it if autoplay is blocked. Each answer has its own speaker, which plays without submitting an answer.
 - A responsive browser interface with light/dark mode. The project website has EN/RU/LV reading controls; the learning interface follows the source language.
@@ -53,7 +53,7 @@ python -m unittest discover -s tests -p 'test_*.py' -v
 python tools/build_browser.py
 ```
 
-Requires Node 24+ and Python 3.12+. `npm test` first generates `dist/language-learning-test.html` from canonical sources. CI checks that a second build is identical and uploads the verified artifact. The separately approved Pages workflow publishes the hosted app with on-demand audio and checks that the standalone download matches the tested offline build byte for byte.
+Requires Node 24+ and Python 3.12+. The default build and audit include only the two active selections; explicit `--archive-review` generates a nonpublished read-only historical regression fixture. Only active clips can be authored with the existing audio generator. `npm test` first generates `dist/language-learning-test.html` from canonical sources. CI checks that a second build is identical and uploads the verified artifact. The separately approved Pages workflow publishes the hosted app with on-demand audio and checks that the standalone download matches the tested offline build byte for byte.
 
 | Area | Source |
 |---|---|

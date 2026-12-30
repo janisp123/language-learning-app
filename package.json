@@ -4,7 +4,7 @@
   "private": true,
   "description": "Portable browser test build for Latvian, Russian and English practice",
   "scripts": {
-    "pretest": "npm run build",
+    "pretest": "npm run build && python tools/build_browser.py --archive-review --output dist/archive-review.html",
     "test": "node --test --test-isolation=none tests/*.test.cjs",
     "build": "python tools/build_browser.py"
   },

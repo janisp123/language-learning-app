@@ -2,13 +2,16 @@ const {test}=require('node:test');const assert=require('node:assert/strict');con
 test('built active allowlist includes only exact existing 100-item courses with complete audio',()=>{
  const html=fs.readFileSync('dist/language-learning-test.html','utf8');const data=id=>JSON.parse(html.match(new RegExp('id="'+id+'">([\\s\\S]*?)<\\/script>'))[1]);
  const active=data('active-courses'),legacy=data('course-data'),focused=data('focused-data'),audio=data('audio-data');
- assert.deepEqual(active,{'en-ru':'kids','en-ja':'adults'});assert.deepEqual([...html.matchAll(/<option id="direction-[^"]+" value="([^"]+)"/g)].map(m=>m[1]),Object.keys(active));
+ assert.deepEqual(active,{'en-ru':'kids','en-ja':'adults'});assert.deepEqual(legacy.lessons,[]);assert.deepEqual(audio.directions,Object.keys(active));assert.deepEqual(Object.keys(audio.clips).sort(),['en','ja','ru']);assert.deepEqual([...html.matchAll(/<option id="direction-[^"]+" value="([^"]+)"/g)].map(m=>m[1]),Object.keys(active));
  const E=require('../core/engine.js'),S=require('../core/course-selection.js');
+ assert.throws(()=>S.select(legacy,focused,'adults','en-ru'));assert.throws(()=>S.select(legacy,focused,'kids','en-ja'));assert.throws(()=>S.select(legacy,focused,'kids','lv-ru'));
+ const required={en:new Set(),ru:new Set(),ja:new Set()};
  for(const [direction,preset] of Object.entries(active)){
   const course=E.validateCourse(S.select(legacy,focused,preset,direction));const prompts=course.lessons.flatMap(l=>l.prompts);
   assert.equal(course.lessons.length,10);assert.equal(prompts.length,100);assert.equal(new Set(prompts.map(p=>p.phraseId)).size,100);
-  for(const p of prompts){assert.ok(audio.clips.en[p.phraseId]);for(const id of [p.phraseId,...p.distractorIds])assert.ok(audio.clips[direction.slice(-2)][id]);}
+  for(const p of prompts){required.en.add(p.phraseId);for(const id of [p.phraseId,...p.distractorIds])required[direction.slice(-2)].add(id);}
  }
+ for(const [language,ids] of Object.entries(required))assert.deepEqual(Object.keys(audio.clips[language]).sort(),[...ids].sort());
 });
 test('setup exposes exactly two owner-selected courses, dark on fresh load with no saved preference',{skip:!chromium||!fs.existsSync('/usr/bin/chromium')?'Optional Chromium unavailable':false},async()=>{
  const server=http.createServer((_req,res)=>{res.setHeader('Content-Type','text/html; charset=utf-8');res.end(fs.readFileSync('dist/language-learning-test.html'));});await new Promise(r=>server.listen(0,'127.0.0.1',r));

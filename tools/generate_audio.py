@@ -10,9 +10,13 @@ import hashlib
 import json
 from pathlib import Path
 from content_loader import load_content, read_module, require
+from focused_loader import load_focused_content
+from active_courses import project_active
 
 def generate(root, language, ident):
     course, _ = load_content(root)
+    _,_,required=project_active(course,load_focused_content(root,course))
+    require(ident in required.get(language,set()), 'inactive course clip is archived; no update authorized')
     manifest = read_module(root/'content', 'audio/manifest.json')
     require(language in course['languages'], 'unknown language')
     phrase = next((p for p in course['phrases'] if p['id'] == ident), None)

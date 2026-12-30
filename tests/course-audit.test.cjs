@@ -6,7 +6,7 @@ const engine = require('../core/engine.js');
 const {select} = require('../core/course-selection.js');
 const {course, html} = require('./runtime.cjs');
 const focused = JSON.parse(html.match(/id="focused-data">([\s\S]*?)<\/script>/)[1]);
-const audit = JSON.parse(execFileSync('python', ['tools/audit_courses.py', '--rows'], {
+const audit = JSON.parse(execFileSync('python', ['tools/audit_courses.py', '--rows', '--archive-review'], {
   cwd: path.resolve(__dirname, '..'), encoding: 'utf8', maxBuffer: 8 * 1024 * 1024,
 }));
 

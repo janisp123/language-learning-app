@@ -45,7 +45,7 @@ test('correct submissions play fully in every course/direction and wait one addi
   await page.evaluate(()=>{HTMLMediaElement.prototype.play=function(){return Promise.reject(new Error('Blocked'));};});
   await page.selectOption('#direction','en-ja');await page.click('#start');
   await page.evaluate(()=>{
-   const c=JSON.parse(document.getElementById('course-data').textContent);const id=c.lessons[0].prompts[0].phraseId;
+   const id=LanguageCourseSelection.select(JSON.parse(document.getElementById('course-data').textContent),JSON.parse(document.getElementById('focused-data').textContent),'adults','en-ja').lessons[0].prompts[0].phraseId;
    [...document.querySelectorAll('.choice')].find(b=>b.dataset.optionId===id).click();
   });
   await page.waitForFunction(()=>document.getElementById('progress').value===1);

@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
-const {html} = require('./runtime.cjs');
+const html=fs.readFileSync('dist/language-learning-test.html','utf8');
 const {shuffled, localVoice, withExtra} = require('../web/sentences.js');
 const packs = JSON.parse(html.match(/id="sentence-data">([\s\S]*?)<\/script>/)[1]);
 

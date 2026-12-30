@@ -79,7 +79,8 @@
       setup(); selectCourse(); localize();
       if (loadFailed) $('error').textContent = t('error');
     });
-    legacyCourse = E.validateCourse(JSON.parse($('course-data').textContent));
+    const bank=JSON.parse($('course-data').textContent);
+    legacyCourse = activeCourses ? bank : E.validateCourse(bank);
     course = legacyCourse;
     for (const locale of new Set(course.directions.map(direction => direction.split('-')[0]))) for (const lesson of course.lessons) {
       if (!locales[locale].lessons[lesson.id]) throw new Error('Missing lesson translation.');
@@ -89,7 +90,10 @@
       if (activeCourses) {
         $('focused-controls').hidden = true;
         $('course-selection').disabled = true;
-      } else $('course-selection').addEventListener('change',()=>{setup();selectCourse();localize();});
+      } else {
+        $('focused-controls').hidden=false;
+        $('course-selection').addEventListener('change',()=>{setup();selectCourse();localize();});
+      }
       selectCourse();
     } else if ($('focused-controls')) $('focused-controls').hidden = true;
     localize();

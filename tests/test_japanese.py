@@ -25,7 +25,7 @@ class JapaneseTests(unittest.TestCase):
   self.assertEqual(set(pack['clips']),{'lv','ru','en','ja'})
   for phrase in course['phrases']:self.assertEqual(pack['clips']['en'][phrase['id']]['text'],phrase['en'])
   with tempfile.TemporaryDirectory() as tmp:
-   html=build(ROOT,Path(tmp)/'app.html').read_text()
+   html=build(ROOT,Path(tmp)/'app.html',archive_review=True).read_text(encoding='utf-8')
    self.assertEqual(html.count('<option id="direction-'),7)
    for d in DIRECTIONS:self.assertIn(f'value="{d}"',html)
    for d in ['ja-en','ja-lv','ja-ru','lv-ja','ru-ja','ja-ja']:self.assertNotIn(f'value="{d}"',html)

@@ -30,7 +30,7 @@ test('flag/copy preserves exact item identity across presets, languages, navigat
   }
   // Snapshot stays pinned while the underlying correct-answer transition completes.
   await page.selectOption('#direction','en-ja');await page.click('#start');
-  const original=await page.locator('#question').innerText();const first=await page.evaluate(()=>JSON.parse(document.getElementById('course-data').textContent).lessons[0].prompts[0].phraseId);
+  const original=await page.locator('#question').innerText();const first=await page.evaluate(()=>LanguageCourseSelection.select(JSON.parse(document.getElementById('course-data').textContent),JSON.parse(document.getElementById('focused-data').textContent),'adults','en-ja').lessons[0].prompts[0].phraseId);
   await page.locator(`[data-option-id="${first}"]`).click();await page.click('#report-open');await page.fill('#report-proposal','Pinned correction');await page.waitForFunction(()=>document.getElementById('progress').value===1);assert.equal(await page.locator('#report-original').inputValue(),original);await page.click('#report-copy');await page.waitForFunction(()=>document.getElementById('report-status').textContent.length>0);assert.ok((await page.evaluate(()=>navigator.clipboard.readText())).includes('Question (en): '+original));
   // Denied clipboard exposes the same report as selectable text, never fake success.
   await page.evaluate(()=>{Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:()=>Promise.reject(new Error('denied'))}});});

@@ -1,5 +1,8 @@
 """Package only the public landing page and canonical browser test build."""
 import argparse
+import json
+import re
+from active_courses import ACTIVE_COURSES
 import shutil
 from pathlib import Path
 from build_browser import build
@@ -8,6 +11,9 @@ def build_site(root: Path, output: Path, tested_app: Path | None = None, *,
                on_demand_audio: bool = False) -> Path:
     if on_demand_audio and tested_app is not None:
         raise ValueError("on-demand audio and --tested-app cannot be combined")
+    if tested_app is not None:
+        match=re.search(r'id="active-courses">([^<]+)</script>',tested_app.read_text(encoding='utf-8'))
+        if not match or json.loads(match[1])!=ACTIVE_COURSES:raise ValueError('tested app is not the active course release')
     if output.exists():
         raise FileExistsError('Use a fresh output directory so no stale files enter publication.')
     output.mkdir(parents=True)

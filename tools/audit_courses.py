@@ -11,6 +11,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from build_browser import load_sentences
+from active_courses import ACTIVE_COURSES,project_active
 from content_loader import load_content, require, unique_object
 from focused_loader import load_focused_content
 
@@ -67,17 +68,20 @@ def indexes(rows):
     return by_key, usage, repeated, competing
 
 
-def check_audio(bank):
+def check_audio(bank,required=None):
     manifests = [read(ROOT/"content/audio/manifest.json"), read(ROOT/"content/focused/audio.json")]
     files = set()
-    for lang in ("lv", "ru", "en", "ja"):
+    for lang in required if required is not None else ("lv", "ru", "en", "ja"):
         clips = {i: c for m in manifests for i, c in m["clips"][lang].items()}
         require(sum(len(m["clips"][lang]) for m in manifests) == len(clips), f"{lang}: duplicate audio ID")
-        require(set(clips) == set(bank), f"{lang}: audio coverage")
-        for key, clip in clips.items():
+        ids=required[lang] if required is not None else set(bank)
+        require(ids<=set(clips), f"{lang}: audio coverage")
+        if required is None:require(set(clips)==ids,f"{lang}: archive coverage")
+        for key in ids:
+            clip=clips[key]
             require(clip["text"] == bank[key][lang], f"{lang}/{key}: audio text mismatch")
             files.add(clip["file"])
-    return {"textBindings": len(bank) * 4, "distinctPaths": len(files)}
+    return {"textBindings": sum(map(len,required.values())) if required is not None else len(bank)*4, "distinctPaths": len(files)}
 
 
 def compare_prior(prior, by_key, bank):
@@ -132,17 +136,23 @@ def compare_readings(readings, bank, usage):
     return result
 
 
-def audit(prior=None, readings=None, *, include_rows=False):
+def audit(prior=None, readings=None, *, include_rows=False, archive_review=False):
     course, _ = load_content(ROOT)
     focused = load_focused_content(ROOT, course)
     speaking = load_sentences(ROOT, focused)
     bank, rows = project(course, focused)
+    required=None
+    if not archive_review:
+        require(prior is None and readings is None,'historical comparison requires explicit --archive-review')
+        active,pack,required=project_active(course,focused)
+        bank={p['id']:p for p in active['phrases']+pack['extensions']}
+        rows=[row for row in rows if ACTIVE_COURSES.get(row[0])==row[1]]
     by_key, usage, repeated, competing = indexes(rows)
     summary = {
         "catalog": len(bank), "questions": len({k[2] for k in by_key}),
-        "directions": course["directions"], "presentations": len(rows),
+        "directions": course["directions"] if archive_review else list(ACTIVE_COURSES), "presentations": len(rows),
         "optionBindings": sum(sum(counter.values()) for counter in usage.values()),
-        "audio": check_audio(bank),
+        "audio": check_audio(bank,required),
         "unused": sorted(set(bank).difference(*usage.values())),
         "multipleAnswersAcrossQuestions": repeated, "competingInSameQuestion": competing,
         "speaking": {pair: {"preset": p["audience"], "units": len(p["units"]),
@@ -164,5 +174,6 @@ if __name__ == "__main__":
     parser.add_argument("--prior", type=Path, help="directory with the earlier seven direction CSVs and concepts.csv")
     parser.add_argument("--readings", type=Path, help="content/readings directory from the earlier guide review")
     parser.add_argument("--rows", action="store_true", help="include all course, question and choice bindings")
+    parser.add_argument('--archive-review',action='store_true',help='Explicit historical read-only regression; not ongoing maintenance')
     options = parser.parse_args()
-    print(json.dumps(audit(options.prior, options.readings, include_rows=options.rows), ensure_ascii=False))
+    print(json.dumps(audit(options.prior, options.readings, include_rows=options.rows,archive_review=options.archive_review), ensure_ascii=False))

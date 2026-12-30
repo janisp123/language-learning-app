@@ -20,6 +20,11 @@ class LocalEnglishTests(unittest.TestCase):
             self.assertGreater(path.stat().st_size,100)
             subprocess.run(['ffmpeg','-v','error','-i',str(path),'-f','null','-'],check=True,capture_output=True)
 
+    def test_archived_clip_cannot_enter_audio_authoring(self):
+        from generate_audio import generate
+        with self.assertRaisesRegex(ValueError,'inactive course clip'):
+            generate(ROOT,'lv','vocab-0001')
+
     def test_generator_module_exists(self):
         self.assertTrue((ROOT/'tools/local_english.py').exists(),'local English generator missing')
 
