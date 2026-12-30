@@ -19,13 +19,13 @@
     const extra = alternative.find(word => !answer.some(value => key(value) === key(word)));
     return extra ? [...answer, extra] : answer;
   }
-  function create(document) {
+  function create(document, {playTile, stopTile} = {}) {
     const $ = id => document.getElementById('speak-' + id);
     const dialog = $('dialog'), scene = $('scene'), picker = $('unit-list');
     const data = document.getElementById('sentence-data')?.textContent;
     if (!data || !dialog?.showModal) return null;
     const packs = JSON.parse(data);
-    let lang, units, unit, step, voiceLine;
+    let lang, units, unit, step, voiceLine, tileGeneration=0;
     const node = (tag, text, cls) => {
       const el = document.createElement(tag);
       if (text) el.textContent = text;
@@ -55,12 +55,21 @@
       return tip;
     }
     const stop = () => {
+      tileGeneration++;
+      stopTile?.();
       if (voiceLine) {
         voiceLine = null;
         root.speechSynthesis?.cancel();
       }
       $('status').textContent = '';
     };
+    function pronounceTile(value) {
+      if (!playTile) return;
+      stop();
+      const ticket=tileGeneration;
+      const unavailable=()=>{if(ticket===tileGeneration) $('status').textContent='Recording unavailable. You can still build the sentence.';};
+      Promise.resolve(playTile(lang,value,unavailable)).then(result=>{if(result===false) unavailable();},unavailable);
+    }
     function listen(line) {
       stop();
       const unavailable = () => {
@@ -173,11 +182,13 @@
       hint.setAttribute('role', 'status');
       const words = () => order.map(i => pool[i]);
       const undo = button('Undo', () => {
+        stop();
         const tile = tray.children[order.pop()];
         update();
         tile.focus();
       });
       const check = button('Compare', () => {
+        stop();
         board.remove();
         solution(item, join(words()));
       }, 'primary');
@@ -201,6 +212,7 @@
         const tile = button(value, () => {
           order.push(i);
           update();
+          pronounceTile(value);
           (tray.querySelector('button:enabled') || check).focus();
         }, 'quiet speech-tile');
         tile.lang = lang;
