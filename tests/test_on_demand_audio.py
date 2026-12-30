@@ -14,14 +14,17 @@ from build_site import build_site
 def audio_pack(path):
     html = path.read_text(encoding='utf-8')
     match = re.search(r'<script type="application/json" id="audio-data">(.*?)</script>', html)
-    return json.loads(match[1]), html[:match.start(1)] + html[match.end(1):]
+    course = json.loads(match[1])
+    html = html[:match.start(1)] + html[match.end(1):]
+    writing = re.search(r'<script type="application/json" id="writing-data">(.*?)</script>', html)
+    return course, json.loads(writing[1]), html[:writing.start(1)] + html[writing.end(1):]
 
 class OnDemandAudioTest(unittest.TestCase):
     def test_asset_parity_and_portable_fallback(self):
         with tempfile.TemporaryDirectory() as work:
             output = build_site(ROOT, Path(work) / 'site', on_demand_audio=True)
-            fast_pack, fast_shell = audio_pack(output / 'learn/index.html')
-            offline_pack, offline_shell = audio_pack(output / 'language-learning-test.html')
+            fast_pack, fast_writing, fast_shell = audio_pack(output / 'learn/index.html')
+            offline_pack, offline_writing, offline_shell = audio_pack(output / 'language-learning-test.html')
             self.assertEqual(fast_shell, offline_shell)
             self.assertIn('<audio id="audio-media" preload="none"></audio>', fast_shell)
             self.assertEqual(fast_pack.keys(), offline_pack.keys())
@@ -44,6 +47,19 @@ class OnDemandAudioTest(unittest.TestCase):
             self.assertEqual(set(offline_pack['clips']), {'en','ru','ja'})
             self.assertGreaterEqual(count, 300)
             self.assertLess(count, 600)
+            self.assertEqual(fast_writing['courses'].keys(), offline_writing['courses'].keys())
+            for direction, original_course in offline_writing['courses'].items():
+                fast_course = fast_writing['courses'][direction]
+                self.assertEqual({k:v for k,v in fast_course.items() if k != 'clips'},
+                                 {k:v for k,v in original_course.items() if k != 'clips'})
+                self.assertEqual(fast_course['clips'].keys(), original_course['clips'].keys())
+                for reading, original in original_course['clips'].items():
+                    self.assertTrue(original['src'].startswith('data:audio/mpeg;base64,'))
+                    data = base64.b64decode(original['src'].split(',', 1)[1], validate=True)
+                    name = hashlib.sha256(data).hexdigest() + '.mp3'
+                    self.assertEqual(fast_course['clips'][reading], {'src': './audio/' + name, 'text': reading})
+                    self.assertEqual((output / 'learn/audio' / name).read_bytes(), data)
+                    expected_files.add(name)
             self.assertEqual({p.name for p in (output / 'learn/audio').iterdir()}, expected_files)
 
     def test_archive_review_cannot_be_staged_as_a_public_release(self):

@@ -142,7 +142,7 @@
 
     function screen(id) {
       for (const name of ['setup','practice','finished']) $(name).hidden = name !== id;
-      if(id!=='practice'){writing?.hide();$('writing-panel').hidden=true;document.body.classList.remove('writing-active');}
+      if(id!=='practice'){writing?.hide();$('writing-panel').hidden=true;document.body?.classList?.remove('writing-active');}
     }
     function setup() {
       cancelAdvance();
@@ -163,7 +163,7 @@
       $('mode-listening').setAttribute('aria-pressed',String(!tracing));
       $('mode-writing').setAttribute('aria-pressed',String(tracing));
       $('writing-panel').hidden=!tracing;
-      document.body.classList.toggle('writing-active',tracing);
+      document.body?.classList?.toggle('writing-active',tracing);
       return tracing;
     }
     function finishTransition(result){
