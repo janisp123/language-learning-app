@@ -4,7 +4,7 @@
 
 Two focused courses: **English → Russian for kids** and **English → Japanese for adults**, each 100 words and short expressions (80 common basics + 20 school/play or shopping/travel). Other courses and the original 510-item bank remain disabled in source/history, excluded from current release data and routine maintenance. Free to try in a browser, with pronunciation and no account or installation.
 
-**Source review build 0.5.12.** Publication is verified separately. The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
+**Source review build 0.5.13.** Publication is verified separately. The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
 
 I'm Janis. I wanted a simple way to practise useful everyday words and phrases, and a chance to see how far an idea could go with AI assistance. I use ChatGPT and Codex to help turn requirements into code, tests and working applications. This is a hobby project: I enjoy experimenting, checking the results and learning as I build.
 
@@ -24,6 +24,7 @@ Each of the ten conversations gives you a model, two lines to assemble and two m
 - The former Full 510-item bank and other directions remain in source/history, not normal selection, publication or routine updates. Stable IDs and existing recordings are unchanged.
 - English prompts and interface for both courses, Russian or Japanese answers. Japanese answers use Japanese script.
 - Recorded pronunciation for every item and answer choice in both selected courses. The current prompt attempts playback automatically; its speaker replays it if autoplay is blocked. Each answer has its own speaker, which plays without submitting an answer.
+- Listening / Writing toggle for both active courses: trace one symbol at a time in the same lesson order, with the original full-word recording, contextual Japanese readings and Russian letter-name audio when available. No extra vocabulary or saved learning state.
 - A responsive browser interface with light/dark mode. The project website has EN/RU/LV reading controls; the learning interface follows the source language.
 - Offline practice after downloading the self-contained HTML. No accounts, ads or tracking in the app.
 

@@ -1,0 +1,36 @@
+/* Japanese-only writing workspace; other modes retain their existing layouts. */
+.writing-mode{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 0 8px}
+.writing-mode button{min-height:44px;padding:4px 8px;font-size:15px}
+.writing-mode button[aria-pressed=true]{background:#183f36;color:#fff;border-color:#183f36;font-weight:750}
+[data-theme=dark] .writing-mode button[aria-pressed=true]{background:#c3d88e;color:#14261f;border-color:#c3d88e}
+.writing-active .header{padding:7px 0;gap:6px}
+.writing-active main{width:min(480px,100% - 16px);min-height:0;padding:6px 0 8px}
+.writing-active #draft,.writing-active footer,.writing-active #practice>.unit-completion,.writing-active #practice>.lesson-top,.writing-active #lesson-title,.writing-active #practice>.progress-row,.writing-active #mistakes,.writing-active #practice>.question-card,.writing-active #feedback,.writing-active #correction-status,.writing-active #practice>.practice-actions,.writing-active #help{display:none!important}
+.writing-panel{max-width:480px;margin:auto;border:1px solid #b8c6b5;border-radius:14px;padding:8px;background:#fffefa}
+[data-theme=dark] .writing-panel{background:#1d3429;border-color:#526e5b;box-shadow:0 12px 30px #07150e55}
+.writing-top{display:flex;justify-content:space-between;align-items:center;font-size:12px;gap:6px}
+.writing-word-info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center;gap:8px;margin:3px 0}
+#writing-meaning{font-size:14px;font-weight:700;line-height:1.2;margin:0;overflow-wrap:anywhere}
+#writing-reading{font-size:12px;line-height:1.25;margin:2px 0 0;overflow-wrap:anywhere}
+.writing-whole{font:700 clamp(21px,6.6vw,32px)/1.28 "Noto Sans CJK JP","Noto Sans JP","Yu Gothic","Hiragino Kaku Gothic ProN",sans-serif;overflow-wrap:anywhere}
+.writing-whole span{display:inline-block;padding:0 1px}.writing-whole .active{color:#396e48;border-bottom:2px solid currentColor}.writing-whole .traced{color:#7a9381}
+[data-theme=dark] .writing-whole .active{color:#c3d88e}[data-theme=dark] .writing-whole .traced{color:#9cbe91}
+.writing-character{font-size:12px;line-height:1.25;margin:3px 0 5px}
+.writing-pad{position:relative;background:#f8fafc;border:2px solid #9db8d8;border-radius:12px;overflow:hidden;aspect-ratio:1/1;width:min(100%,max(160px,calc(100dvh - 315px - env(safe-area-inset-bottom) - env(safe-area-inset-top))));margin-inline:auto;isolation:isolate}
+.writing-guides{position:absolute;inset:0;pointer-events:none}.writing-guides svg{display:block;width:100%;height:100%}.writing-guides.hide .guide,.writing-guides.hide .start-dot{opacity:0}
+.writing-guides .guide{fill:none;stroke:#c3cfda;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.writing-guides .guide.current{stroke:#89a9cc}.writing-guides .guide.done{stroke:#b3c2d3}
+.writing-guides .fill{fill:none;stroke:#174e94;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.writing-guides .start-dot{fill:#4c85c4;opacity:.8}
+#writing-ink{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:crosshair}
+.writing-tools,.writing-navigation{display:grid;gap:6px;margin-top:6px}.writing-tools{grid-template-columns:repeat(3,minmax(0,1fr))}.writing-navigation{grid-template-columns:1fr 1.3fr}
+.writing-tools button,.writing-navigation button{min-height:44px;font-size:14px;padding:5px;border-radius:9px}
+.writing-hint{min-height:18px;font-size:12px;line-height:1.3;margin:4px 0 0;overflow-wrap:anywhere}.writing-hint.good{color:#396e48}.writing-hint.retry{color:#9a442c}[data-theme=dark] .writing-hint.good{color:#a4ca79}[data-theme=dark] .writing-hint.retry{color:#ffc6a5}
+.writing-credit{font-size:10px;line-height:1.3;margin:6px 0 0}
+
+/* Short phones: full-width phrase instead of a tall narrow text column. */
+@media (max-height:700px){
+ .writing-word-info{grid-template-columns:1fr;gap:2px}
+ .writing-whole{font-size:clamp(18px,5.4vw,25px);line-height:1.15}
+ .writing-pad{width:min(100%,max(160px,calc(100dvh - 365px - env(safe-area-inset-bottom) - env(safe-area-inset-top))))}
+ .writing-panel{padding:6px}
+ .writing-character{margin:2px 0 3px}
+}

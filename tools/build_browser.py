@@ -8,6 +8,7 @@ from audio_loader import load_audio, load_all_course_audio, load_active_course_a
 from focused_loader import load_focused_content
 
 from active_courses import ACTIVE_COURSES, project_active
+from writing_loader import load_writing
 
 def load_sentences(root: Path, focused):
     """Keep the speaking activities separate from scored questions and recording IDs."""
@@ -50,7 +51,8 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
     default_source = default_direction.split('-')[0]
     default_ui = locales[default_source]
     template = (root / 'web/index.html').read_text(encoding='utf-8')
-    css = (root / 'web/styles.css').read_text(encoding='utf-8')
+    css = (root / 'web/styles.css').read_text(encoding='utf-8') + '\n' + (root/'web/writing.css').read_text(encoding='utf-8')
+    writing = None if archive_review else load_writing(root,course,focused,source_for_clip=source_for_clip)
     engine = (root / 'core/engine.js').read_text(encoding='utf-8')
     app = (root / 'web/app.js').read_text(encoding='utf-8')
     data = json.dumps(course, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
@@ -86,6 +88,9 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
     html = html.replace('<!--AUDIO-MODULES-->', ''.join('<script>\n' + (root/'web'/name).read_text(encoding='utf-8').replace('</script', '<\\/script') + '\n</script>' for name in modules))
     html = html.replace('<!--ENGINE-->', '<script>\n' + (root/'core/course-selection.js').read_text(encoding='utf-8').replace('</script','<\\/script') + '\n</script>' + '<script>\n' + engine.replace('</script', '<\\/script') + '\n</script>')
     html = html.replace('<!--REPORT-MODULE-->', '<script>\n' + (root/'web/report-panel.js').read_text(encoding='utf-8').replace('</script','<\\/script') + '\n</script>')
+    writing_data=json.dumps(writing,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
+    html=html.replace('<!--WRITING-DATA-->',writing_data)
+    html=html.replace('<!--WRITING-MODULE-->', '<script>\n'+(root/'web/writing.js').read_text(encoding='utf-8').replace('</script','<\\/script')+'\n</script>')
     html = html.replace('<!--APP-->', '<script>\n' + app.replace('</script', '<\\/script') + '\n</script>')
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(html, encoding='utf-8')
