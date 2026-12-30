@@ -38,6 +38,17 @@
       <details class="course-outline"><summary id="outline-summary"><!--TEXT:outline-summary--></summary><ol id="lesson-list"></ol><p id="outline-note" class="small"><!--TEXT:outline-note--></p></details>
     </section>
     <section id="practice" aria-labelledby="lesson-title" hidden>
+      <div id="writing-mode" class="writing-mode" role="group" aria-label="Practice mode" hidden><button id="mode-listening" class="quiet" type="button" aria-pressed="true">Listening</button><button id="mode-writing" class="quiet" type="button" aria-pressed="false">Writing</button></div>
+      <section id="writing-panel" class="writing-panel" aria-label="Handwriting practice" hidden>
+        <div class="writing-top"><strong id="writing-step"></strong><small id="writing-progress"></small></div>
+        <div class="writing-word-info"><div><p id="writing-meaning"></p><p id="writing-reading"></p></div><div id="writing-whole" class="writing-whole"></div></div>
+        <p id="writing-character" class="writing-character" aria-live="polite"></p>
+        <div class="writing-pad"><div id="writing-guides" class="writing-guides" aria-hidden="true"></div><canvas id="writing-ink" aria-label="Stroke tracing pad"></canvas></div>
+        <div class="writing-tools"><button id="writing-clear" type="button" class="quiet">Clear</button><button id="writing-guide" type="button" class="quiet" aria-pressed="true">Hide guide</button><button id="writing-audio" type="button" class="quiet">🔊 Word</button></div>
+        <div class="writing-navigation"><button id="writing-prev" type="button" class="quiet">‹ Previous</button><button id="writing-next" type="button" class="primary">Next ›</button></div>
+        <p id="writing-status" class="writing-hint" role="status" aria-live="polite"></p>
+        <p class="writing-credit"><span id="writing-stroke-credit"></span> <span id="writing-audio-credit"></span></p>
+      </section>
       <div id="unit-completion" class="unit-completion" hidden>
         <span class="unit-completion-icon" aria-hidden="true">✓</span>
         <div><span id="unit-completion-text" role="status" aria-live="polite" aria-atomic="true"></span>
@@ -107,6 +118,8 @@
   <!--AUDIO-MODULES-->
   <!--REPORT-MODULE-->
   <!--SENTENCE-MODULE-->
+  <script type="application/json" id="writing-data"><!--WRITING-DATA--></script>
+  <!--WRITING-MODULE-->
   <!--APP-->
 </body>
 </html>

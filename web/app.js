@@ -6,7 +6,15 @@
   try {
     const E = globalThis.LanguageEngine;
     const locales = JSON.parse($('ui-data').textContent);
-    const audio = globalThis.LanguageAudioView?.create(document, JSON.parse($('audio-data').textContent));
+    const writingNode=$('writing-data'),writingData=writingNode?.textContent?JSON.parse(writingNode.textContent):null;
+    const audioPack=JSON.parse($('audio-data').textContent);
+    for(const [direction,pack] of Object.entries(writingData?.courses||{})){
+      const language=direction.split('-')[1];
+      for(const [reading,clip] of Object.entries(pack.clips||{})){
+        (audioPack.clips[language]??={})['writing:'+reading]=clip;
+      }
+    }
+    const audio = globalThis.LanguageAudioView?.create(document, audioPack);
     function renderTheme() {
       const dark = document.documentElement.dataset.theme === 'dark';
       $('learning-theme-toggle').textContent = dark ? '☀' : '☾';
@@ -30,6 +38,12 @@
     let pending = null;
     let advanceTimer = null;
     let generation = 0;
+    let mode='listening';
+    const writing=writingData&&globalThis.LanguageWriting?.create(document,writingData,{
+      playWord:question=>audio?.writingWord(question)??Promise.resolve(false),
+      playReading:(language,reading)=>audio?.writingReading(language,reading)??Promise.resolve(false),
+      stopAudio:()=>audio?.reset(),onComplete:completeWriting
+    });
 
     function t(key, values = {}) {
       return messages.messages[key].replace(/\{(\w+)\}/g, (_, name) => String(values[name]));
@@ -128,18 +142,53 @@
 
     function screen(id) {
       for (const name of ['setup','practice','finished']) $(name).hidden = name !== id;
+      if(id!=='practice'){writing?.hide();$('writing-panel').hidden=true;document.body.classList.remove('writing-active');}
     }
     function setup() {
       cancelAdvance();
-      state = null; shown = null; pending = null;
+      writing?.reset();mode='listening';state = null; shown = null; pending = null;
       screen('setup'); $('direction').focus();
     }
     function begin() {
-      cancelAdvance();
+      cancelAdvance();writing?.reset();mode='listening';
       selectCourse(); localize();
       state = E.start(course, $('direction').value);
       pending = null; screen('practice'); render();
     }
+    function renderMode(){
+      const available=Boolean(activeCourses&&writing?.available(state?.direction));
+      $('writing-mode').hidden=!available;
+      if(!available)mode='listening';
+      const tracing=mode==='writing'&&available;
+      $('mode-listening').setAttribute('aria-pressed',String(!tracing));
+      $('mode-writing').setAttribute('aria-pressed',String(tracing));
+      $('writing-panel').hidden=!tracing;
+      document.body.classList.toggle('writing-active',tracing);
+      return tracing;
+    }
+    function finishTransition(result){
+      const completedUnit=result.lessonChanged||result.completed,previousIndex=state.lessonIndex;
+      state=result.state;pending=null;
+      if(state.phase==='complete'){
+        writing?.hide();audio?.reset();
+        $('finished-intro').textContent=t('finishedSummary',{total:course.lessons.length});
+        screen('finished');$('finished-title').focus();
+      }else render(false);
+      if(speaking&&completedUnit)speaking.offer(previousIndex,state.phase==='complete');
+    }
+    function completeWriting(question){
+      if(mode!=='writing'||pending||!shown||question.revision!==shown.revision||question.promptId!==shown.promptId)return;
+      finishTransition(E.answer(course,state,shown,shown.correctId));
+    }
+    function changeMode(next){
+      if(next===mode||!state||state.phase!=='learning'||!writing?.available(state.direction))return;
+      // An already submitted listening answer retains its real transition; only
+      // the pending audio/timer is cancelled. Unsubmitted work stays on the same word.
+      const result=pending;cancelAdvance();writing.hide();mode=next;
+      if(result)finishTransition(result);else render();
+    }
+    $('mode-listening').addEventListener('click',()=>changeMode('listening'));
+    $('mode-writing').addEventListener('click',()=>changeMode('writing'));
     function render(clearFeedback = true) {
       const lesson = course.lessons[state.lessonIndex];
       shown = E.question(course, state);
@@ -148,7 +197,9 @@
       $('direction-label').textContent = `${messages.names[shown.source].label} → ${messages.names[shown.target].label}`;
       $('instruction').textContent = t('instruction', {language:messages.names[shown.target].target});
       $('question').textContent = shown.text; $('question').lang = shown.source;
-      audio?.question(shown);
+      const tracing=renderMode();
+      if(tracing){audio?.reset();if(!writing.show(shown,state)){mode='listening';render();}return;}
+      writing?.hide();audio?.question(shown);
       $('progress').value = state.consecutive;
       $('progress').textContent = t('progressValue', {n:state.consecutive});
       $('progress-label').textContent = t('progress', {n:state.consecutive});
@@ -171,7 +222,7 @@
       $('question').focus();
     }
     function select(id) {
-      if (pending) return;
+      if (pending||mode==='writing') return;
       clearUnitCompletion();
       pending = E.answer(course, state, shown, id);
       for (const row of $('choices').children) {
@@ -201,16 +252,7 @@
         if (ticket !== generation || !pending) return;
         advanceTimer = null;
         $('correction-status').textContent = '';
-        const completedUnit = pending.lessonChanged || pending.completed;
-        const previousIndex = state.lessonIndex;
-        state = pending.state; pending = null;
-        if (state.phase === 'complete') {
-          audio?.reset();
-          $('finished-intro').textContent = t('finishedSummary', {total:course.lessons.length});
-          screen('finished'); $('finished-title').focus();
-        }
-        else render(false);
-        if (speaking && completedUnit) speaking.offer(previousIndex, state.phase === 'complete');
+        finishTransition(pending);
       }
       if (pending.feedback.correct) {
         if (audio?.selected) {

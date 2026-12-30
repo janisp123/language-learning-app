@@ -85,8 +85,19 @@
         return play({id:answer.id, language:shown.target, text:answer.text});
       });
     }
+    // Writing uses the exact existing target clip, with the same cancellation player.
+    function writingWord(shown) {
+      const answer=shown?.options.find(item=>item.id===shown.correctId);
+      if(!answer||!pack.directions.includes(shown.direction))return Promise.resolve(false);
+      return player.playToEnd(answer.id,shown.target,answer.text);
+    }
+    function writingReading(language,reading) {
+      const clips=pack.clips[language]||{},generated='writing:'+reading;
+      const id=clips[generated]?.text===reading?generated:Object.keys(clips).find(key=>clips[key].text===reading);
+      return id?player.playToEnd(id,language,reading):Promise.resolve(false);
+    }
     $('question-replay').addEventListener('click', replay);
-    return {localize, question, option, selected, correct, reset};
+    return {localize, question, option, selected, correct, reset, writingWord, writingReading};
   }
   const api = {create};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
