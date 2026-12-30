@@ -820,356 +820,415 @@
       "focus-s07": {
         "text": "My name is Anna",
         "file": "audio/en/focus-s07.mp3",
-        "sha256": "67d07b96ee1e744504af0ba4010aa06c66d42d060aacf4aa33df9b3fcbcb8c9b",
-        "provider": "flite-slt"
+        "sha256": "3cfb6240a6140f35912d22f8cd77d767f84f2b3e77778fc34ae9369e868dd091",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s08": {
         "text": "What is your name?",
         "file": "audio/en/focus-s08.mp3",
-        "sha256": "a0ca7dac3d554f511d95634e7995e8d05adac5a4f0140e6ddbab669efe63b0c1",
-        "provider": "flite-slt"
+        "sha256": "28916d110f98685db7bfd633fbd8818d1ea6c323f2e5b6571bba80c55c0f3efc",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s09": {
         "text": "Where are you from?",
         "file": "audio/en/focus-s09.mp3",
-        "sha256": "6b080c6adac55dd431f3774b6d1dc7db037a727f86d566d7123029bea3acbe3e",
-        "provider": "flite-slt"
+        "sha256": "ad3afcced976a4273800c5354ced56227cbb9e606cd8a7de7762c24aaa732804",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s10": {
         "text": "I am from Latvia",
         "file": "audio/en/focus-s10.mp3",
-        "sha256": "874c63e15a6aafd05a8a8def5d26274a46fbda6504dfd095c6aadbab973dd1ec",
-        "provider": "flite-slt"
+        "sha256": "bf4cd98f7fbd88b47bd4f601677b14fdad8c5b8efe8567df55ba1a6c7477d00f",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s11": {
         "text": "How are you?",
         "file": "audio/en/focus-s11.mp3",
-        "sha256": "3e20ea5c87fe93f9a96d77291365801e95b42cfea51115b19950276ac78767cc",
-        "provider": "flite-slt"
+        "sha256": "d73478d15c80c6ca06264cbefd0ecfcee9eb1fa7a0f6f83d90d7d105cd419132",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s12": {
         "text": "I am fine",
         "file": "audio/en/focus-s12.mp3",
-        "sha256": "9c0fd1a67dbc000894908f231b8fe942b43cba84c286b98c1e239e9f5160bf9c",
-        "provider": "flite-slt"
+        "sha256": "05411f7d1af840224237aa07f58b5e089b48978dd87d59ab9d57c11828da4fae",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s14": {
         "text": "Please repeat that",
         "file": "audio/en/focus-s14.mp3",
-        "sha256": "97893ae0930c45db7c4f2fcfe5ea604ea826cd3e275ccdfae535fcd3ba3d6de4",
-        "provider": "flite-slt"
+        "sha256": "6dbb34e018a88de62bc63f96bd71de1629632ae163056d143ca8d054ad17dfd0",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s15": {
         "text": "Please speak more slowly",
         "file": "audio/en/focus-s15.mp3",
-        "sha256": "0e08c1bac9420ae8444d3c135d13b96d1c6244c1ac6b93faba0190bc56566691",
-        "provider": "flite-slt"
+        "sha256": "4abe2bab6c4c8b63de0363875378ad174a15bd818389a2de4efe0598110980b4",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s16": {
         "text": "What does this mean?",
         "file": "audio/en/focus-s16.mp3",
-        "sha256": "ec388e19045c4d1a02dfb44102d1f471a7b9a87796a3f4413b6316f21bd4a2ac",
-        "provider": "flite-slt"
+        "sha256": "53d211a860132407d8e19f5c25302829af0de64353c5ad4f7e503ea88db8f58f",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s17": {
         "text": "I don’t know",
         "file": "audio/en/focus-s17.mp3",
-        "sha256": "a39bd34e6b84dcb53e0e5480b4211103d6a51117aeded05c4a6b5667f5e83318",
-        "provider": "flite-slt"
+        "sha256": "37c77bcb04f816ca1b82e1c4cf48869b4876a25b743b170287af1636f3e5f58b",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s20": {
         "text": "Please show me",
         "file": "audio/en/focus-s20.mp3",
-        "sha256": "574dbfbfd670ede3321edd57ff5478aba9ab7d9df2b2791acdaaf20a43903eb0",
-        "provider": "flite-slt"
+        "sha256": "95a66ab1b437d65644fe3656995115acb67265e4770b13129b74b8395dddfbfc",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s21": {
         "text": "I want water",
         "file": "audio/en/focus-s21.mp3",
-        "sha256": "33928e4a1b9a5940ef7012dc3768ea2a96f074e8113acf810ef25bcee1517ac8",
-        "provider": "flite-slt"
+        "sha256": "25ec6b33a8ef878370de943a07572a4c34692935fff340abc34b43da4b55a10d",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s23": {
         "text": "I have a phone",
         "file": "audio/en/focus-s23.mp3",
-        "sha256": "a246fe87491fee41ec3444f95a5e5056a92c2da8b9f724e3340605c4bee00b3e",
-        "provider": "flite-slt"
+        "sha256": "e78627b9fb3c17b7a8f4ab666df7a601cd0f35cda69217ba9764b06a7be4765a",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s24": {
         "text": "I don’t have a phone",
         "file": "audio/en/focus-s24.mp3",
-        "sha256": "1f3021d643745acfe59a6abd0af1c30dde4a85e51c292840106f0076a4418b30",
-        "provider": "flite-slt"
+        "sha256": "3ba98e754ad84d1e76e1ae5f82cb113ee2b6c1aba2b51f3b7f90a116d9237c6e",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s25": {
         "text": "I like apples",
         "file": "audio/en/focus-s25.mp3",
-        "sha256": "ac8c69fc346803ebc678ade9527e2fe4fd37c0829e77c7976e3e25001c3ac905",
-        "provider": "flite-slt"
+        "sha256": "c0890592c0ccd53752c93c3a573f1ace800266962746f496a54e95f82548eb6a",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s26": {
         "text": "I don’t like milk",
         "file": "audio/en/focus-s26.mp3",
-        "sha256": "f6641108bc9653a329fa16e542ab23a90d2d6120a03526f5a0677d48ca06fa52",
-        "provider": "flite-slt"
+        "sha256": "bab3189202c524d5617989fb78d28a4fb2d0efac7ce6ca16b39024cc92521f27",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s27": {
         "text": "Can I sit here?",
         "file": "audio/en/focus-s27.mp3",
-        "sha256": "b0f40865a9094538ed5176485724fa11fddc8b86c5448521f50ede23a6b22837",
-        "provider": "flite-slt"
+        "sha256": "453d283a8bbdd8d95cb6612b00808fbbd9cd356e2c4662e23060ed9244515d54",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s28": {
         "text": "Can you help me?",
         "file": "audio/en/focus-s28.mp3",
-        "sha256": "974c3864c1776183648bed6c6c38c460c104b09f4456715b794c17c1feecd52b",
-        "provider": "flite-slt"
+        "sha256": "fdabf13f2b1bdabaf0350b9eb96c34f1ea2bda773198eb9b1d66c1ae7c5fd575",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s29": {
         "text": "This one",
         "file": "audio/en/focus-s29.mp3",
-        "sha256": "c501be4dbbb6ef6943d7f6c8e46721650ced822d5816430af72b86d8ca9e3d62",
-        "provider": "flite-slt"
+        "sha256": "011ed209367954061b0bd425126f375c90197d03f4874d499ac4778091e0c304",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s32": {
         "text": "Food",
         "file": "audio/en/focus-s32.mp3",
-        "sha256": "35ec781255db251310913982da73587134248fc0aec2667d83308aa0cbdcaeb9",
-        "provider": "flite-slt"
+        "sha256": "f52694a20ef1325167c87d1d55a393b5c034bffe61ea2a111664878f579dc8c5",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s37": {
         "text": "I am hungry",
         "file": "audio/en/focus-s37.mp3",
-        "sha256": "a5aa76dfb307f30bb6efade0ca59e0230524e571e9b4d146a9105ab14eb5e9d7",
-        "provider": "flite-slt"
+        "sha256": "a9a67234813cf8bcb40659792cc06a51c2c9bbc4d36b1b131583a0687fec66a4",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s38": {
         "text": "I am thirsty",
         "file": "audio/en/focus-s38.mp3",
-        "sha256": "a809999cd9ed7b692fc6e570a2647c75155a9fb6e76254a8a2ec3a81dc3eb0ae",
-        "provider": "flite-slt"
+        "sha256": "05f7f8b3c17a33e336d62947039b1c53c83c7ca5d451a15ad4b3f1e0f949167c",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s39": {
         "text": "More, please",
         "file": "audio/en/focus-s39.mp3",
-        "sha256": "2fd8e8ced2cd12ce818290cd04782e99f5b5a798e648d02b26c2c0ddff53871f",
-        "provider": "flite-slt"
+        "sha256": "82f7ff2080ee4ecf2752496d8b21a6db8e54772307dfc53c518e972f63f531aa",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s40": {
         "text": "Enough, thank you",
         "file": "audio/en/focus-s40.mp3",
-        "sha256": "a446ec0306af8989067e1e65256d801d5d41c4c82859cac96bf2fbe51b3a31fd",
-        "provider": "flite-slt"
+        "sha256": "0f115805c4448abd82ef2ac8b7de451b3d8732dd78c05f69ae73bba783c1a479",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s41": {
         "text": "Where is the toilet?",
         "file": "audio/en/focus-s41.mp3",
-        "sha256": "31ca05e3b8f8105a95d0aaec939272cbdb4b69ba0944fb5063f225cb29f3c953",
-        "provider": "flite-slt"
+        "sha256": "f06a9a0360cf11ecffcfadfdaba4261fc03afa4e48b5a675377f0a38c2aba35d",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s49": {
         "text": "Let’s go",
         "file": "audio/en/focus-s49.mp3",
-        "sha256": "0079c5e5a4fc17e3691ede913453dced76a7d53e0e142dd8253222e100c581fd",
-        "provider": "flite-slt"
+        "sha256": "2808ed19e71ae969fc936683671f539ecaac81d94c99483283fc45730df486fc",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s50": {
         "text": "Please wait",
         "file": "audio/en/focus-s50.mp3",
-        "sha256": "2ee396c5f38787a80135895f827b759e9b31c22f69c164c543640e6130101667",
-        "provider": "flite-slt"
+        "sha256": "b070dedb21bde67b6cabe54513d85b622f3e6344539dd2ec4f547082c257b43a",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s65": {
         "text": "What time is it?",
         "file": "audio/en/focus-s65.mp3",
-        "sha256": "2600473209e537670bc01fd4dbfeda8669ca3338480283c25c55df93cc0aedc9",
-        "provider": "flite-slt"
+        "sha256": "2844c207eb36e3a326a0080932566bf4143569b6224d772871661e4969e3ae60",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s66": {
         "text": "What time shall we meet?",
         "file": "audio/en/focus-s66.mp3",
-        "sha256": "80db8facdce15fce73dc0894ab04b3894cfe8a593e5e202765305602760b454d",
-        "provider": "flite-slt"
+        "sha256": "ee45d5d8b6fecbe971908acd8bc7a33f724f581b8889cc3a5e5370af1a5fd25d",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s71": {
         "text": "Help!",
         "file": "audio/en/focus-s71.mp3",
-        "sha256": "b9315bf3d3be05ab165fdbec1234e9b844a18b66d6fa728bf24906ef28c5abaf",
-        "provider": "flite-slt"
+        "sha256": "0f2c41c5576e76f72afd64d89b25f404a85265329b94dc2e7b634d30b22a9a32",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s72": {
         "text": "Stop!",
         "file": "audio/en/focus-s72.mp3",
-        "sha256": "2290c356e11854397bfbdca120a5d28838878fc7d277e6bc18dc080accc41145",
-        "provider": "flite-slt"
+        "sha256": "4fd4690d4901eb52807028cce7245754d4b34b4be2ca4301fca37a4d67950cfe",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s73": {
         "text": "I don’t want that",
         "file": "audio/en/focus-s73.mp3",
-        "sha256": "4615fb2904376ddb21140fb95f37089706c4ba968717db02074a6f6cbe72641b",
-        "provider": "flite-slt"
+        "sha256": "04fbfd27a4633e0f9a13d58970c07ccecac2521d4b158ebdae180c4f6fbb2971",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s74": {
         "text": "I am lost",
         "file": "audio/en/focus-s74.mp3",
-        "sha256": "a50e40a04960372ed024a3b71403e19009028aecdbaf3f78ef2d1115e79e5b8f",
-        "provider": "flite-slt"
+        "sha256": "5d64fefd17e157ea997573500fa9528d93dcc35b20e94c2ce8daffe2005da1a7",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s75": {
         "text": "I am hurt",
         "file": "audio/en/focus-s75.mp3",
-        "sha256": "d4e25e7185dd6f15ffc5d18383cac9167a0234b36d7ab03c13707e4693d96479",
-        "provider": "flite-slt"
+        "sha256": "4d9e5882b7227004d350f31bc1c922aaeddc8e14e837e20724d0e65503f3c50f",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s76": {
         "text": "I feel unwell",
         "file": "audio/en/focus-s76.mp3",
-        "sha256": "f33a2592d47e024afbad147ffa7561d3d9b6019306b953e25fa0e0d3db2695eb",
-        "provider": "flite-slt"
+        "sha256": "2e18dc047960da8f0c84492c3dc049152220327e83849fb17d437f76ff064517",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-k02": {
         "text": "Mum",
         "file": "audio/en/focus-k02.mp3",
-        "sha256": "4903320784bf098c56fff46a36827e47fd073baa424e3231db645fff511d8b69",
-        "provider": "flite-slt"
+        "sha256": "9891e5ae393d7b69c2ae37f3e207ad7730662c04f79e1ba5c598b8293d7173a5",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-k03": {
         "text": "Dad",
         "file": "audio/en/focus-k03.mp3",
-        "sha256": "c2c7e5ca7ded7168db51df33cafbb7ae011581a6d5d569dd430235ac416cff8d",
-        "provider": "flite-slt"
+        "sha256": "a836603dc15179e634a9035fc139e7cb4a36d639de6e19cbfe5dde8eaecb63d6",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-k11": {
         "text": "Can I play?",
         "file": "audio/en/focus-k11.mp3",
-        "sha256": "739de3481d4d3269bc314410dda4dd0d2a22dadf70085d08a23593dfb5328022",
-        "provider": "flite-slt"
+        "sha256": "2d44a5da3dd1df826aa73b0554c4fac8792eed48ddb45a9c3a1d1af4cb21df5d",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-k12": {
         "text": "Let’s play",
         "file": "audio/en/focus-k12.mp3",
-        "sha256": "ec9ba80c178669ccd1078c4b309e01b815c7d9a0d37d55d78e3992153b5e6801",
-        "provider": "flite-slt"
+        "sha256": "cbdf1f6d5979fe54089d3a6d0f767cac70b69680213a82e843359ea320e3192e",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-k13": {
         "text": "It is my turn",
         "file": "audio/en/focus-k13.mp3",
-        "sha256": "73f2f6a25fc9a3638e424956658d3d470f844d9321e7ab54c68176a2b5b0dee7",
-        "provider": "flite-slt"
+        "sha256": "6ca41b4a8ca77ce6b2f58eb1a34bb873a8d6864baa721e37821e5a4fffd2c9cf",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-k14": {
         "text": "It is your turn",
         "file": "audio/en/focus-k14.mp3",
-        "sha256": "97671a2ea4ecfffe1ae96a51194d1d04b05d782667bfe2a65d50027a4aa4060f",
-        "provider": "flite-slt"
+        "sha256": "0b71768144651a3fb756b9eb130a05d7895947369774f09a70a2da91ca647fe8",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-k15": {
         "text": "Can I join you?",
         "file": "audio/en/focus-k15.mp3",
-        "sha256": "8c513d2312815575c5814f6ebd6fd00ea700d32297c3675c72433f720623b861",
-        "provider": "flite-slt"
+        "sha256": "c884939faef03f8e430d9f41917194380b2003b6bdadf605236b24b46a0ad6f2",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-k16": {
         "text": "I need a break",
         "file": "audio/en/focus-k16.mp3",
-        "sha256": "1ccae35845bd4eb2f052db0957ff232876b1f79c9443c354594c4d04472fa122",
-        "provider": "flite-slt"
+        "sha256": "433c2eba9e052f4f26c15dffd6dac6558eb9a4cc1169f3e75602a1c51220b7f3",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-k17": {
         "text": "Wait for me",
         "file": "audio/en/focus-k17.mp3",
-        "sha256": "2a33a7dfa0a630fe2652db329cfad47d8147405379ef7e182b495af74275b5ae",
-        "provider": "flite-slt"
+        "sha256": "4fc04ad5ec4fd56bd0137325b46e10fc49fbb34474461aa6b14b3bc0e41f4bdf",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-k18": {
         "text": "Can I borrow a pen?",
         "file": "audio/en/focus-k18.mp3",
-        "sha256": "5f5b934f0ee8f68333c6078d22a8861236c5257d06cc4bbd34c6eb04463a62a8",
-        "provider": "flite-slt"
+        "sha256": "2c33d968890baaf0c2ba44d93d79115657e9adea26eaef6d3d46ca7965fb057f",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-k19": {
         "text": "How do I do this?",
         "file": "audio/en/focus-k19.mp3",
-        "sha256": "1edcac18dff333bc95619c3ca98e07fab22f06cd75f188829aeaef10fff230e1",
-        "provider": "flite-slt"
+        "sha256": "0dc89924f225e62be44f2b09da8433e5f1c66fa869ac5ea997f0de646282a5b2",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-k20": {
         "text": "I can’t find my schoolbag",
         "file": "audio/en/focus-k20.mp3",
-        "sha256": "b4274c2edcc60fd3bd41a3feae3ecb72e4d6617db7d3bc09605f8579cafe2166",
-        "provider": "flite-slt"
+        "sha256": "842f45383f393d3710d7563c7ce02b1cb005020f3515f0c0f32bdb7f93c6e96c",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-a03": {
         "text": "Payment card",
         "file": "audio/en/focus-a03.mp3",
-        "sha256": "e0e8208c8e83d0c71a292e3e93024ffb1f199fd22b701638cacf04d2e130ce7e",
-        "provider": "flite-slt"
+        "sha256": "559e22d5c8becc75fd5c1d68d0bf89e6046c7bcd6dda14f25996cd46c6fc2794",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-a04": {
         "text": "Cash",
         "file": "audio/en/focus-a04.mp3",
-        "sha256": "fe7650395f1de7885fd8b901fa2b2a2b505cde347f527dd186e27edbe2cc02dd",
-        "provider": "flite-slt"
+        "sha256": "217b13b3d85a4470e319823638397523f40aef780ce5f2a68957af5069938dc0",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-a11": {
         "text": "How much does this cost?",
         "file": "audio/en/focus-a11.mp3",
-        "sha256": "7a41d32b22afbe4a8bfb37804a3212c9a9df443bee6aadea8d90b4cec701ff3a",
-        "provider": "flite-slt"
+        "sha256": "732b4480e4aa6e317bc6f20f7834a3c4f1907016c01487ab7057e4065535ffc2",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-a12": {
         "text": "Can I try it?",
         "file": "audio/en/focus-a12.mp3",
-        "sha256": "fbeefad7b0b83e69c1ce79e54b8e11e626cf547e657d1319d54da2de68c6a6ac",
-        "provider": "flite-slt"
+        "sha256": "93eeec551afe189d63a105c74330923ab1f3a5a178e3ae59d4ba24915b46f3fd",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-a13": {
         "text": "Can I pay by card?",
         "file": "audio/en/focus-a13.mp3",
-        "sha256": "227dd4c0c4ddc0699716b60b8f0cd6fd3b404bf41d84f5b1c75cae7adab92660",
-        "provider": "flite-slt"
+        "sha256": "a4392439832ac8baeff7856ac0676519efe617d070069e360d0d4cb0295c9453",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-a14": {
         "text": "The bill, please",
         "file": "audio/en/focus-a14.mp3",
-        "sha256": "afb39e1c53650e4c300af6c9b3eb0dc730b8c11e6a25e202716b8acec61b61a9",
-        "provider": "flite-slt"
+        "sha256": "5b947252fe0151c5c08606c9d9eb93e01396f7fa50c5f2a65a9fef7e2cf22578",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-a15": {
         "text": "Where is the bus stop?",
         "file": "audio/en/focus-a15.mp3",
-        "sha256": "a7a6101a8b843f5bb6f28c0a754fb3707850d68683388e38c139a8d2149a1b74",
-        "provider": "flite-slt"
+        "sha256": "242d44df92285c3d1e8a351551ba482fb1f0d0292eed2e0661b5ffc90994ad73",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-a16": {
         "text": "One ticket to the centre, please",
         "file": "audio/en/focus-a16.mp3",
-        "sha256": "87a932c44c184a23691d7a9ab44b6bc84ead31e2544592e94d03533e9bc4732a",
-        "provider": "flite-slt"
+        "sha256": "f3816c7cab0ba72ceef7c70d38789d99ea0f4a552b18134478df55d8bfe8419b",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-a17": {
         "text": "Does this go to the centre?",
         "file": "audio/en/focus-a17.mp3",
-        "sha256": "c196ed60025b8dbda32353969a128bf976468fc419dfb686af6a4910c4aa1a57",
-        "provider": "flite-slt"
+        "sha256": "dcab0f6250e466dcb177a166e05ddc649c7b642d20719ec9f51eb3a6ccb3b247",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-a18": {
         "text": "What time does it leave?",
         "file": "audio/en/focus-a18.mp3",
-        "sha256": "3446766baadd4bd8b52f36949049768c04352277772f7c91589b3aa200eeed56",
-        "provider": "flite-slt"
+        "sha256": "f09e515242656ece40fe6ee7ddb4224a58e3b6bb708965e9553747963f26d75f",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-a19": {
         "text": "Where can I buy a ticket?",
         "file": "audio/en/focus-a19.mp3",
-        "sha256": "201562c49b2d80fe1d5760ea786975286c016d80cb541d3800fadf330c74c897",
-        "provider": "flite-slt"
+        "sha256": "2a8c9abc57459eaeab1aa53dbfa1642b0f0d10ed5dfe65beb036c1b4dddce161",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-a20": {
         "text": "I work in a shop",
         "file": "audio/en/focus-a20.mp3",
-        "sha256": "8ff6c1e324a64f3bbfb7f87648effc915a2893de72105f02cbea7011c985acfd",
-        "provider": "flite-slt"
+        "sha256": "d148b4c3ba16624e798d00bf64738fbacc2ef9caf7f325870eb69b3b54fe2992",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s18-lv": {
         "text": "I speak a little Latvian",
@@ -1186,8 +1245,9 @@
       "focus-s18-ru": {
         "text": "I speak a little Russian",
         "file": "audio/en/focus-s18-ru.mp3",
-        "sha256": "0b4fa4b201fa643a24095ef877358de217ae93732e4365cbafcb6d6a1bbbfe14",
-        "provider": "flite-slt"
+        "sha256": "602d247dce612caa36e483bf345fef7f95f5e3a1ea4b3bd6d2cd30147c0dfa8a",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s19-ru": {
         "text": "Do you speak Russian?",
@@ -1204,14 +1264,16 @@
       "focus-s19-en": {
         "text": "Do you speak English?",
         "file": "audio/en/focus-s19-en.mp3",
-        "sha256": "1de0b48c3f3b65e2cee0dea5b7f2e2c14b0057fc7f524f54c2052930ba3a3d21",
-        "provider": "flite-slt"
+        "sha256": "d8a4fe665b475314b847618e548f66e686288dbafab59e38075f624c5dfbaba6",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "focus-s18-ja": {
         "text": "I speak a little Japanese",
         "file": "audio/en/focus-s18-ja.mp3",
-        "sha256": "cb722acbab473da7796fea884e64304fea690677d3cf5414b6222789298232a4",
-        "provider": "flite-slt"
+        "sha256": "d5494afa60306d316c9af878d737117c7d2f3f82f7fce2d72f79a9196514debd",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       }
     },
     "ja": {

@@ -17,7 +17,7 @@
     "sources": {
       "lv": "Google Translate TTS via gTTS 2.5.4",
       "ru": "Google Translate TTS via gTTS 2.5.4",
-      "en": "Flite cmu_us_slt; offline synthesis",
+      "en": "Mixed: original archived English clips remain Flite cmu_us_slt; active English prompts individually updated to Google Translate/gTTS-compatible speech per owner selection (2026-12-30).",
       "ja": "Google Translate TTS via gTTS 2.5.4; Japanese target-answer pronunciation"
     }
   },
@@ -5152,16 +5152,16 @@
       "vocab-0001": {
         "text": "hello",
         "file": "audio/en/vocab-0001.mp3",
-        "sha256": "da94794d9347778624f09b9eaf1f9c80f04c5aaf859e3a354f5f186a9e197c12",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "ae6617dfeaf61a0147855272dd35ab6b7e4cc1a5e59434cb64bb9b45e788fc64",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0002": {
         "text": "goodbye",
         "file": "audio/en/vocab-0002.mp3",
-        "sha256": "f9bbe7e564503ca1fce26f3c48f9ce9b9e32998fb2e4457b9c13b737cf486e31",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "6794e94f2661dca2734fd8601d4a50854da34b80506607cb6f458b51c0de97fa",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0003": {
         "text": "please",
@@ -5173,30 +5173,30 @@
       "vocab-0004": {
         "text": "thank you",
         "file": "audio/en/vocab-0004.mp3",
-        "sha256": "7a36c15ed738fe3b8d2d1b4520400ddd2b1c7bf51631a7ec7eec5308ee54e6c6",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "859044928db845491895191e98bd6f7ae2138d1e6936e358f33241c871f3e265",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0005": {
         "text": "sorry",
         "file": "audio/en/vocab-0005.mp3",
-        "sha256": "438ca612d9adc4351532577b14a6a7513681bd21e792991d00ec035770537def",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "8c161dd460ae4a9bd0f5799bdea859b4d73f7299bae7ab5935af68ab14b021a8",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0006": {
         "text": "yes",
         "file": "audio/en/vocab-0006.mp3",
-        "sha256": "b9908590df647500c047d04acd463d1f248ecc180765e2645855c27ed2183a3f",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "8032cbd063e1a45a43ab5b3efb522dc13aba771c65c7baa8d0fab5be3e9bb767",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0007": {
         "text": "no",
         "file": "audio/en/vocab-0007.mp3",
-        "sha256": "c93f2489c7c6ca6d27b348d8dbf41cefd802f6bdb995e6a12bc9e166b129c87b",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "9d0e7db4e0c702c1ca0f6a4627bf4f0085a22d0cec5f5a533889913676d4f9d0",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0008": {
         "text": "good morning",
@@ -5250,9 +5250,9 @@
       "vocab-0015": {
         "text": "friend",
         "file": "audio/en/vocab-0015.mp3",
-        "sha256": "7bf983c062c99e32b35d586758f95c9c7c853111d645f6e88db7d7ed714e3f26",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "0b73047583b109355f75f84b72a9f2e4643a1cbbec5c4689dfb2ed46229c8d91",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0016": {
         "text": "family",
@@ -5292,72 +5292,72 @@
       "vocab-0021": {
         "text": "one",
         "file": "audio/en/vocab-0021.mp3",
-        "sha256": "49fd08e3699829a2fa9a8c6341ba9e0101390098f98877b6f2f55fe3a17e194b",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "e33900d2adbf684e32d6cff6e83c7bb6f5238751cbe27e9f51d59426f5d68b6d",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0022": {
         "text": "two",
         "file": "audio/en/vocab-0022.mp3",
-        "sha256": "d60ae62acd0d1f59f748b989d0cdee9d773c1e6f768c6545703eec4cb63eb7d2",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "52261b9955575883d9e561d335f8f65db30246c4a73254314fdc7ee9213cf1b6",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0023": {
         "text": "three",
         "file": "audio/en/vocab-0023.mp3",
-        "sha256": "aa5cbef39bb98bca02c3ad157c66f7de22413eb91b109064730fa9f04b964197",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "898aea73037ed82d22264dd2b2e6d209b445d38e2eb192897285374e881afac6",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0024": {
         "text": "four",
         "file": "audio/en/vocab-0024.mp3",
-        "sha256": "da1fe835ccb957f06273beffbaeb2f19a2f2d96dc602f62eb0a198891f4f4a1f",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "1bc16a263ee0612132a9160d1bf964bd253933c703e3c5476ea0cd3ab51ad012",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0025": {
         "text": "five",
         "file": "audio/en/vocab-0025.mp3",
-        "sha256": "781aa5361485169500cfba25f6ba8d49600bb3b6c7e9f75a809bc932ed981681",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "53a4b27d418854f2c3252928cc9a60b60707717f53ea4b1f06f8594f43cba6ba",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0026": {
         "text": "six",
         "file": "audio/en/vocab-0026.mp3",
-        "sha256": "0dc9caf40e47a45961d48b92b1e6cdae0aad08e80eb0c36394add4eaf115e29f",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "5011273dd9a0c75b26911181a701b38d763ff53383636b7b81c206eae22c2168",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0027": {
         "text": "seven",
         "file": "audio/en/vocab-0027.mp3",
-        "sha256": "7c66f0e70f9c00fb278c8b3912b0ee39fd7aa3309067aa41b88d5e5b371bedac",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "15b23f75f3c91c733032e62bbf83d505fdd7ced5a7d848bc71af3b36a3449b53",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0028": {
         "text": "eight",
         "file": "audio/en/vocab-0028.mp3",
-        "sha256": "26b955d32a213caa8681c1d19812ad943492ae0bb9e920a7d18c407973e4dd46",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "485b5b86b22e18bc97bebbfdb9da0da26dafad817a5aac8e23eb724689f0f85e",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0029": {
         "text": "nine",
         "file": "audio/en/vocab-0029.mp3",
-        "sha256": "6432ff7ce9c4b89bdcdfa2d2dd5ba59193d3ee0724234b81dfe6600fd25412e8",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "9340b07fbdf30419f56044ed8b8cf3e6341f822e3f3166763886d63d3adad0eb",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0030": {
         "text": "ten",
         "file": "audio/en/vocab-0030.mp3",
-        "sha256": "762b21cc0a1f8f9d36876b2bca32d82f62236a746a399e39e75bf21aa2a43c7e",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "757ce3c344a9f310d1b37e7ad662f66063d3dfe84492549c01124f0c1c491926",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0031": {
         "text": "help",
@@ -5376,30 +5376,30 @@
       "vocab-0033": {
         "text": "here",
         "file": "audio/en/vocab-0033.mp3",
-        "sha256": "98ed54b09f332807c481fe245757eb3c42d2479c8abd37d030e57bdc353743e7",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "f73f8e7db05236e6574c139cb76117ce8c6a73d829fbb166fac6b1bce3f3efd2",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0034": {
         "text": "there",
         "file": "audio/en/vocab-0034.mp3",
-        "sha256": "73df957ce232c70583d87baed78000c4c94ddf464471f203500f173661e13ba7",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "2102d36573314cd81b405f4595aa48a502c5e023d501fdab36cc0f7950cf2025",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0035": {
         "text": "now",
         "file": "audio/en/vocab-0035.mp3",
-        "sha256": "ef5f4794b363079e3897bfcb5fc99718b6f5ad60833b52ce44f413847baed46b",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "9ba0c33bb6f2ba74c2f21798514a6403407d0cd195cda5a2d66b4521bb3d288b",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0036": {
         "text": "later",
         "file": "audio/en/vocab-0036.mp3",
-        "sha256": "f6505dcf37acf356780169240695e7edc8bd82b953fa3c80a22fe3c1ef0c52df",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "e2c1c01793f9875f011ae600d116626cdf1b04bb477278b54712fac20dfabcd8",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0037": {
         "text": "together",
@@ -5432,37 +5432,37 @@
       "vocab-0041": {
         "text": "home",
         "file": "audio/en/vocab-0041.mp3",
-        "sha256": "092caca260254eed5c386f0f0f31d074dfd3bdc5d5c6971a48d2357e981914fe",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "1c17e19036775d259d0db88e2984743fef1687362671972d2e8bcdc02d61c0d1",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0042": {
         "text": "school",
         "file": "audio/en/vocab-0042.mp3",
-        "sha256": "053bf56c2527af46b291e048b1755ed40aa5ce07b885a22289dab84e14a32083",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "4edeb492dce2ca830fcb20d3e785235756752dce10c77d138f6d4daeef865548",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0043": {
         "text": "shop",
         "file": "audio/en/vocab-0043.mp3",
-        "sha256": "3f5627e7f231be964cace08ee660b159c93b605a2598155df530769f2cca08c9",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "186027ce9716ef07426ee152106be9556b470b2fa070a316965df7f6313d652d",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0044": {
         "text": "pharmacy",
         "file": "audio/en/vocab-0044.mp3",
-        "sha256": "d7bc8ceab11c6a3e5a60381443f9b35501ce7cc5d30332b9c5620530bf524b96",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "804fc3b6bfd9bdec745923fd0fa641bbb7c7d40b043539835c6ce957c6ec050b",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0045": {
         "text": "hospital",
         "file": "audio/en/vocab-0045.mp3",
-        "sha256": "efbadffa908a48b4e71f8089921f696dac1b9642bd4b8611ad044218a7c19844",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "fd19da9d949d3e81cdddc2bf4aa17a9a33f4803d5e7ad792ec9efa661584473f",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0046": {
         "text": "park",
@@ -5488,9 +5488,9 @@
       "vocab-0049": {
         "text": "toilet",
         "file": "audio/en/vocab-0049.mp3",
-        "sha256": "e183b8018efe74cbd5563dd97bd809049a06370ab2ebf4722d44230c45045533",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "8cc841814b27ac0aa9f96e33ec58c8667e22b1412dd91a48700c6415ac9807aa",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0050": {
         "text": "exit",
@@ -5502,37 +5502,37 @@
       "vocab-0051": {
         "text": "water",
         "file": "audio/en/vocab-0051.mp3",
-        "sha256": "d0344c665c5165465b17b7aa9331cde36b498647898634be453d444261106ac3",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "3a0079a43df72262edc74fd2dc031f05626065b851daee5b6dd12e27ef37d9e5",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0052": {
         "text": "bread",
         "file": "audio/en/vocab-0052.mp3",
-        "sha256": "ca34f2b4f2946aa993221d076493074f5f14421a2e36651ff66d74ea9073f2fc",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "424818637213877df20be7770d46ffbfe57fd59da5143efe810cfdafac6bcbf1",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0053": {
         "text": "milk",
         "file": "audio/en/vocab-0053.mp3",
-        "sha256": "e69999d4b75395eeab34e858b61d47eaf03c11d34a7e4734cc86a7c4b7cba5d1",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "fd6d822d69fb298cef371828ef51340bcd7eec0f2c3b042c7a80814384e753d2",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0054": {
         "text": "tea",
         "file": "audio/en/vocab-0054.mp3",
-        "sha256": "705e7a3ad2f4d8f32ec5aa9051d578abdb012069751ac3652a79ea9958ac816b",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "90dc20f905b86256a77fbcbf928466d66aa02fe3bb6f0a5d622165305853f826",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0055": {
         "text": "apple",
         "file": "audio/en/vocab-0055.mp3",
-        "sha256": "b189908db8b701331f451c5767d7c43a02c420853eadeeb48badd6aa7529f464",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "dd830194aa6a31a4f18c4d237d29b2bcb8e500d16b2dbe5bd0c525e334058121",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0056": {
         "text": "banana",
@@ -5572,9 +5572,9 @@
       "vocab-0061": {
         "text": "book",
         "file": "audio/en/vocab-0061.mp3",
-        "sha256": "f9431677618564545993da91eff800fa75d4b9a55fe38eb761b8c411fb20c9f1",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "2b28a01ec80618a0395e1ce2e27857fd26f4cfa5f592ee739ac581addd320e70",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0062": {
         "text": "notebook",
@@ -5586,9 +5586,9 @@
       "vocab-0063": {
         "text": "pen",
         "file": "audio/en/vocab-0063.mp3",
-        "sha256": "e604efd9e34f3971c5f60e47448dd138108830151329f7e09d88a54f11f8a9a8",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "c359331d827790b21bea7460e42ef6d8676ee7ae032e445a21c08fbe82b35218",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0064": {
         "text": "pencil",
@@ -5621,44 +5621,44 @@
       "vocab-0068": {
         "text": "teacher",
         "file": "audio/en/vocab-0068.mp3",
-        "sha256": "0b4882cb4d77873db2419e85c724918ec4be3e56625344f3b5c7d1931002f13e",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "618e48e620a59426b4036a32772ef6521cd1cffdd60ab1c9a3175cbe153db641",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0069": {
         "text": "lesson",
         "file": "audio/en/vocab-0069.mp3",
-        "sha256": "05a2face1aaeccfd034d79d75f28d55807450f1985f00207930adf597a0b65dd",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "1e1d187801ae2f1920aada686a402b142cee08c8eaeb903087dd9334a65ccde9",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0070": {
         "text": "break",
         "file": "audio/en/vocab-0070.mp3",
-        "sha256": "789f3c5ec6d358dcb0cb8df5b8c291b6a71503f25135ba95d41041c616b63a27",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "47af0bc785212d51791d8c895e43d546f358154e197698287a212024fc23d53b",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0071": {
         "text": "left",
         "file": "audio/en/vocab-0071.mp3",
-        "sha256": "1e5d5aa46f329f1f7f87b3f48e3831099b62bf6962ea7a25ac2b4435e7bb07b5",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "30459af1261e69cfa71295a8d1bdfe13e9cd5f7f2106b9cfb611e3d499f55219",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0072": {
         "text": "right",
         "file": "audio/en/vocab-0072.mp3",
-        "sha256": "3a516fba7b0591f99f22fcb497b7085d6c1bc9c784aef2d89ea8e43724355880",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "04fe448f0de0c9df8c41aa152e60280ad599642520609c5def52535233cd3b96",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0073": {
         "text": "straight",
         "file": "audio/en/vocab-0073.mp3",
-        "sha256": "1a74468f235eae35eefe754039533d359ea91fbc378587029c0cc52d4873bea5",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "64b392bca4ff77f6d1c386917803b96a72ebd86bde9e5747765517bdb0ee4fc5",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0074": {
         "text": "near",
@@ -6342,9 +6342,9 @@
       "vocab-0171": {
         "text": "phone",
         "file": "audio/en/vocab-0171.mp3",
-        "sha256": "0989695d1a4424bf418c59d25f7e222246f73ac094b85187d2c782e38fe45e94",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "f1f02a3718c4a33054956a487bc34dea2d5ab97f594997451c2f66040b7f0cfb",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0172": {
         "text": "computer",
@@ -7000,9 +7000,9 @@
       "vocab-0265": {
         "text": "no thank you",
         "file": "audio/en/vocab-0265.mp3",
-        "sha256": "78ce2a5175f61001b1c224e3ab0f3ef1b236c377155ce5404363d0a921ac3045",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "0eaae39194379b29aa18d8e5912a764b92b0f29d3ca060b8436e515379705321",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0266": {
         "text": "excuse me",
@@ -7042,9 +7042,9 @@
       "vocab-0271": {
         "text": "money",
         "file": "audio/en/vocab-0271.mp3",
-        "sha256": "40cdc8527f761a61501b11593f75b220f1a628bb55ae151524d2811d620ed733",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "9c69fdea21ce06df492af02888b68d93e70d0ea15630b9a167ea301abdbff949",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0272": {
         "text": "price",
@@ -7280,16 +7280,16 @@
       "vocab-0305": {
         "text": "today",
         "file": "audio/en/vocab-0305.mp3",
-        "sha256": "84133b563df0902bb6174cb168618e39ff559208c118bd080868c65cdb971920",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "bebab72e6fa5a57f59580fb890fe6613f849af5952c6353d8474d8050014c5e6",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0306": {
         "text": "tomorrow",
         "file": "audio/en/vocab-0306.mp3",
-        "sha256": "04512e1d560bcc3275f92f77410c81a1c10eff031ad3874446b987c3a0abbd2b",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "6690d8963a2079bb499b68d313d92ba27b8c9cb6e6fba349b11f8fd16fce393b",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0307": {
         "text": "yesterday",
@@ -7742,9 +7742,9 @@
       "vocab-0371": {
         "text": "bus",
         "file": "audio/en/vocab-0371.mp3",
-        "sha256": "c267fb8a1cc2964962de7165b9188fa2c798a9cc3d523ff80101c628d7151a00",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "f188ee7cafe619c8a08e3cfc67a55e40576bb5a601f03698605ec0774faa1299",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0372": {
         "text": "tram",
@@ -7763,9 +7763,9 @@
       "vocab-0374": {
         "text": "train",
         "file": "audio/en/vocab-0374.mp3",
-        "sha256": "702878d9aaf564967033dfe980e1ef603eb15cd049dd5abb071b0cd2f588cd61",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "63eee839925f52c080f71737264554d349157bc7300442e4b02996a404d99d58",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0375": {
         "text": "car",
@@ -7791,9 +7791,9 @@
       "vocab-0378": {
         "text": "station",
         "file": "audio/en/vocab-0378.mp3",
-        "sha256": "054b17e1fbb2e9f2a13cef8000b326a9c392c7d1dfb69cb24d19f28da34c560b",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "1b88d7cf1e3d8bc2d892f84db4d3e11fc71369c8bb972c56ad6ad220d14b1c0a",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0379": {
         "text": "airport",
@@ -7805,9 +7805,9 @@
       "vocab-0380": {
         "text": "ticket",
         "file": "audio/en/vocab-0380.mp3",
-        "sha256": "803db1f525f3de2de40a55bb53b446144669baf08b149ef35c4336bb22f7f091",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "131a176198914c4050f0354f057ebd8e045ff2eff38780642f891bf995956a55",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0381": {
         "text": "road",
@@ -7882,9 +7882,9 @@
       "vocab-0391": {
         "text": "schoolbag",
         "file": "audio/en/vocab-0391.mp3",
-        "sha256": "808078c68e6dafa8b3f02541df4850e6c68a543b74cd29321ade5d6dd16f54bf",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "2f3fbf380da63425e91fac50d2b34414c6b6e0e71550b36417c0ceee28b319a7",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0392": {
         "text": "ruler",
@@ -8302,16 +8302,16 @@
       "vocab-0451": {
         "text": "big",
         "file": "audio/en/vocab-0451.mp3",
-        "sha256": "b7202f05df6915a0091c03c36bb33b003dfa034b576ac9d585862e1d4711e3ac",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "f0cf2923ab598c80763538a2c1df73a42023b23adde3e9b22e2743f32ba1b2a0",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0452": {
         "text": "small",
         "file": "audio/en/vocab-0452.mp3",
-        "sha256": "ace9c190af7b9b00a15653503fc107c3617e68d196a61e1948710a867e7a97be",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "b31027a5fe65c2c1a58677d048aa5c8edd62f99f7115771cfe789eb8aea1a00a",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0453": {
         "text": "long",
@@ -8372,16 +8372,16 @@
       "vocab-0461": {
         "text": "good",
         "file": "audio/en/vocab-0461.mp3",
-        "sha256": "5ecd809219d4063c029e63f832aaff0cf0392b906418e53b6476c4ed4807ce19",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "68fef55907277d762a9adca00df1c46aed8ab683ad83006af981cf089a7cc808",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0462": {
         "text": "bad",
         "file": "audio/en/vocab-0462.mp3",
-        "sha256": "3ee5320111b0787f606865d47767fc20d02d8ad66ac33eef15828e8ca1f73c4f",
-        "source": "Flite cmu_us_slt; offline synthesis",
-        "provider": "flite-slt"
+        "sha256": "b7712cfad2b54334b1c11ef42e8b3c865f98b4328ed1875c075e3688ab434d9d",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
       },
       "vocab-0463": {
         "text": "new",
@@ -8652,9 +8652,9 @@
       "vocab-0501": {
         "text": "I need help",
         "file": "audio/en/vocab-0501.mp3",
-        "sha256": "efd9e1155a301afd0ab809db38a08f124684e408c6006cdce8d70c6ef5176c67",
-        "provider": "flite-slt",
-        "source": "Flite cmu_us_slt; offline synthesis"
+        "sha256": "2dfe01a1312f9a17dc01582440c43d2834b09bdeca43a3a460784e3eb14bc6a8",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "vocab-0502": {
         "text": "I need water",
@@ -8666,30 +8666,30 @@
       "vocab-0503": {
         "text": "I need a doctor",
         "file": "audio/en/vocab-0503.mp3",
-        "sha256": "7bebed08807358514c9601750a460165b5063cd009d2d0db292f4ca671866620",
-        "provider": "flite-slt",
-        "source": "Flite cmu_us_slt; offline synthesis"
+        "sha256": "a97c9c35a89531d719175343f28353db3c1153655225dbd212ee3b5126ef5887",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "vocab-0504": {
         "text": "I don't understand",
         "file": "audio/en/vocab-0504.mp3",
-        "sha256": "0d5927ebca29a670080ea1aa74350d53a97ae0fa77de5f7166fa8f1752034c91",
-        "provider": "flite-slt",
-        "source": "Flite cmu_us_slt; offline synthesis"
+        "sha256": "768596f3c1e96865102bd224e7352801c7346adb0bba17054777e51ffa0678df",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "vocab-0505": {
         "text": "please call an ambulance",
         "file": "audio/en/vocab-0505.mp3",
-        "sha256": "9eac815285ad2694f1dc78fa2a6b2f36dbd9c6e7ad4608e74d8424f84f982f2b",
-        "provider": "flite-slt",
-        "source": "Flite cmu_us_slt; offline synthesis"
+        "sha256": "6df06543a3aabb8d2da189842d34a20b1314360289f895cb329a99040f7e0487",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "vocab-0506": {
         "text": "please call the police",
         "file": "audio/en/vocab-0506.mp3",
-        "sha256": "86e647ea70cc058881f7a0f071696ed0f73a432a481b620abab0696b4cd40552",
-        "provider": "flite-slt",
-        "source": "Flite cmu_us_slt; offline synthesis"
+        "sha256": "82e721909be167d912b2918d784e53e183f8c75724950229fbb49ff88df22b55",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
       "vocab-0507": {
         "text": "allergy",
