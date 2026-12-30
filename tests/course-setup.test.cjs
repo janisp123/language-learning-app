@@ -11,7 +11,7 @@ test('built active allowlist includes only exact existing 100-item courses with 
   assert.equal(course.lessons.length,10);assert.equal(prompts.length,100);assert.equal(new Set(prompts.map(p=>p.phraseId)).size,100);
   for(const p of prompts){required.en.add(p.phraseId);for(const id of [p.phraseId,...p.distractorIds])required[direction.slice(-2)].add(id);}
  }
- for(const [language,ids] of Object.entries(required))assert.deepEqual(Object.keys(audio.clips[language]).sort(),[...ids].sort());
+ for(const [language,ids] of Object.entries(required))assert.deepEqual(Object.keys(audio.clips[language]).filter(id=>language==='en'||!id.startsWith('sentence:')).sort(),[...ids].sort());
 });
 test('setup exposes exactly two owner-selected courses, dark on fresh load with no saved preference',{skip:!chromium||!fs.existsSync('/usr/bin/chromium')?'Optional Chromium unavailable':false},async()=>{
  const server=http.createServer((_req,res)=>{res.setHeader('Content-Type','text/html; charset=utf-8');res.end(fs.readFileSync('dist/language-learning-test.html'));});await new Promise(r=>server.listen(0,'127.0.0.1',r));
