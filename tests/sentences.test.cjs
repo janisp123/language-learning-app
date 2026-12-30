@@ -4,11 +4,14 @@ const fs = require('node:fs');
 const html=fs.readFileSync('dist/language-learning-test.html','utf8');
 const {shuffled, localVoice, withExtra} = require('../web/sentences.js');
 const packs = JSON.parse(html.match(/id="sentence-data">([\s\S]*?)<\/script>/)[1]);
+const audio = JSON.parse(html.match(/id="audio-data">([\s\S]*?)<\/script>/)[1]);
 
 test('both Basic courses have ten dialogues with new prompts, meaningful choices and no missing readings', () => {
   assert.deepEqual(Object.keys(packs).sort(), ['en-ja', 'en-ru']);
   for (const [direction, {units, audience}] of Object.entries(packs)) {
     const japanese = direction === 'en-ja';
+    const clips = audio.clips[direction.split('-')[1]];
+    const used = new Set();
     assert.equal(audience, japanese ? 'adults' : 'kids');
     assert.equal(units.length, 10);
     assert.deepEqual(units, require('../content/sentences/' + direction + '.json'));
@@ -26,6 +29,11 @@ test('both Basic courses have ten dialogues with new prompts, meaningful choices
         const answer = items[i][1].split('|');
         const tiles = withExtra(answer, items[5 - i][1].split('|'));
         assert.equal(tiles.length, answer.length + 1);
+        for (const tile of tiles) {
+          used.add('sentence:'+tile);
+          assert.equal(clips['sentence:'+tile]?.text,tile);
+          assert.match(clips['sentence:'+tile].src,/^data:audio\/mpeg;base64,/);
+        }
         for (const value of [0, .3, .9, .999]) {
           const pool = shuffled(tiles, () => value);
           assert.notDeepEqual(pool.slice(0, answer.length), answer);
@@ -33,6 +41,7 @@ test('both Basic courses have ten dialogues with new prompts, meaningful choices
         }
       }
     }
+    assert.deepEqual(Object.keys(clips).filter(id=>id.startsWith('sentence:')).sort(),[...used].sort());
   }
 });
 

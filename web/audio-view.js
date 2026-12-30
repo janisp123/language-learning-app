@@ -96,8 +96,12 @@
       const id=clips[generated]?.text===reading?generated:Object.keys(clips).find(key=>clips[key].text===reading);
       return id?player.playToEnd(id,language,reading):Promise.resolve(false);
     }
+    function conversationTile(language,text,onError) {
+      return player.play('sentence:'+text,language,text,onError);
+    }
+    function stopConversation() { player.stop(); }
     $('question-replay').addEventListener('click', replay);
-    return {localize, question, option, selected, correct, reset, writingWord, writingReading};
+    return {localize, question, option, selected, correct, reset, writingWord, writingReading, conversationTile, stopConversation};
   }
   const api = {create};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

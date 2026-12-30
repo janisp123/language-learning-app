@@ -30,7 +30,10 @@
     const focusedData = focusedNode?.textContent ? JSON.parse(focusedNode.textContent) : null;
     const activeNode = $('active-courses');
     const activeCourses = activeNode?.textContent ? JSON.parse(activeNode.textContent) : null;
-    const speaking = focusedData && globalThis.LanguageSentences?.create(document);
+    const speaking = focusedData && globalThis.LanguageSentences?.create(document, activeCourses ? {
+      playTile:(language,text,onError)=>audio?.conversationTile?.(language,text,onError)??Promise.resolve(false),
+      stopTile:()=>audio?.stopConversation?.()
+    } : {});
     let legacyCourse = null;
     let course = null;
     let state = null;

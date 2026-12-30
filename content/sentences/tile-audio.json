@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "attribution": "Google Translate / gTTS-compatible recorded pronunciation, owner-selected for personal learning; existing exact recordings reused. No blanket redistribution rights claimed.",
+  "courses": {
+    "en-ja": {
+      "あるの？": {
+        "file": "audio/sentences/ja-c7e0035e9b9ad722.mp3",
+        "text": "あるの？",
+        "reading": "あるの？",
+        "reused": false,
+        "sha256": "55ee569541f6c8cc87eb1ee9201f7957a5f0cc55340ba0bbc2fd2edca52428a0"
+      },
+      "あるよ。": {
+        "file": "audio/sentences/ja-37707baf59e5d671.mp3",
+        "text": "あるよ。",
+        "reading": "あるよ。",
+        "reused": false,
+        "sha256": "7a3376040b900bd78456e6ad5875e36df5e043aac1b656defac16e6ab2703445"
+      },
+      "いるよ。": {
+        "file": "audio/sentences/ja-2e01bf99f0933f2c.mp3",
+        "text": "いるよ。",
+        "reading": "いるよ。",
+        "reused": false,
+        "sha256": "7d95247e6a3d296b7f9cc97d3ab6684ac7ff34280f8ab4cb43e510b99ff24b74"
+      },
+      "うん、": {
+        "file": "audio/sentences/ja-589994a3b6960972.mp3",
+        "text": "うん、",
+        "reading": "うん、",
+        "reused": false,
+        "sha256": "a76521e3ac95b0ebc1d1a87bd01fc4fcc99efdd948619e3dfbb36e4ae0a6600e"
+      },
+      "お茶、": {
+        "file": "audio/sentences/ja-ce5e5baedfe2fb16.mp3",
+        "text": "お茶、",
+        "reading": "おちゃ、",
+        "reused": false,
+        "sha256": "299b23d1b1b52ee3d88bd7296eac102380ceff5f60fa5c12dc8d8106be4061a0"
+      },
+      "かばん、": {
+        "file": "audio/sentences/ja-bbe04e5546cf8cd0.mp3",
+        "text": "かばん、",
+        "reading": "かばん、",
+        "reused": false,
+        "sha256": "7e7de41487a753a79d48ab3a53210bf5ed0a72cd98ad88883229512f071a2c5c"
+      },
+      "から": {
+        "file": "audio/sentences/ja-9985533827ce5bee.mp3",
+        "text": "から",
+        "reading": "から",
+        "reused": false,
+        "sha256": "b3859a443b324711309f75ef2f644dd1c2b493bd723293930d933eaea4ebeb85"
+      },
+      "が": {
+        "file": "audio/writing/ja-e3b21956ce958d25.mp3",
+        "sha256": "bcde3fd8356fd956e2834ed80045f51756c9b51ba4d6a98ca0f79e9554bb4ff9",
+        "text": "が",
+        "reading": "が",
+        "reused": true
+      },
+      "こっち": {
+        "file": "audio/sentences/ja-3ae725573dee80c5.mp3",
+        "text": "こっち",
+        "reading": "こっち",
+        "reused": false,
+        "sha256": "7cfe8e8956d7685abb397dcb133dbf43be530fe37ea4c0794f62853ba8ce8af2"
+      },
+      "これ、": {
+        "file": "audio/sentences/ja-8350d922e2abef4d.mp3",
+        "text": "これ、",
+        "reading": "これ、",
+        "reused": false,
+        "sha256": "db774ebb58669d8dca65d68700dbe03eff2da3c6a8a94c933d24e70fda8990ab"
+      },
+      "ちょっと": {
+        "file": "audio/sentences/ja-35c96e698019be4d.mp3",
+        "text": "ちょっと",
+        "reading": "ちょっと",
+        "reused": false,
+        "sha256": "0162c91f4cafc036c63bdba114bb1be681d5f826040ad2370fdda9b0653248ad"
+      },
+      "どこに": {
+        "file": "audio/sentences/ja-b438b09e29f95736.mp3",
+        "text": "どこに",
+        "reading": "どこに",
+        "reused": false,
+        "sha256": "c4240fa9a1fb76b0393b0ed3b20e492deb6b085a0d3dd00f4aa44011e42b8d1c"
+      },
+      "に": {
+        "file": "audio/writing/ja-5f945f18ef589732.mp3",
+        "sha256": "45c98108191886d067c3b9cdab6523e57e6d91e3edacd4c374f089949d81db99",
+        "text": "に",
+        "reading": "に",
+        "reused": true
+      },
+      "の？": {
+        "file": "audio/sentences/ja-11035265d69138ca.mp3",
+        "text": "の？",
+        "reading": "の？",
+        "reused": false,
+        "sha256": "55b10cb5a07be73bec1f57542bc50280650ee8cdd19d05901e47c2689bf63261"
+      },
+      "まだ": {
+        "file": "audio/sentences/ja-319df777c4a488b2.mp3",
+        "text": "まだ",
+        "reading": "まだ",
+        "reused": false,
+        "sha256": "5e65913276f58fce63a52f941cdb484929c415417dd3381fbd13aeb82a6ff23e"
+      },
+      "も": {
+        "file": "audio/writing/ja-06ccdf06d7529eb8.mp3",
+        "sha256": "54bb323f78ccd081395ae5c2c4dad33460dc25879e4d5ab56a8540b5a97a4540",
+        "text": "も",
+        "reading": "も",
+        "reused": true
+      },
+      "もう": {
+        "file": "audio/sentences/ja-325983163ae7cae7.mp3",
+        "text": "もう",
+        "reading": "もう",
+        "reused": false,
+        "sha256": "e2dc42f9acc18fdc9a52b013562e46234e5de28a76fd62912be5bcddde1f8326"
+      },
+      "ゆっくり": {
+        "file": "audio/ja/vocab-0039.mp3",
+        "sha256": "2b0a67aceebd4da5e84ade515992fa420f1759d99cb6f3f99eab33de9fb366f9",
+        "text": "ゆっくり",
+        "reading": "ゆっくり",
+        "reused": true
+      },
+      "一回": {
+        "file": "audio/sentences/ja-7a5f993474fd3fb2.mp3",
+        "text": "一回",
+        "reading": "いっかい",
+        "reused": false,
+        "sha256": "b2455d08f849546ee7aa4a9cc7590658d24a6a555804b8488576971869b69680"
+      },
+      "一緒に": {
+        "file": "audio/ja/vocab-0037.mp3",
+        "sha256": "b47cbdec2c53552ae82268dcb553d90c198b772ea18752c3a0d3d397b93ad56b",
+        "text": "一緒に",
+        "reading": "いっしょに",
+        "reused": true
+      },
+      "今": {
+        "file": "audio/ja/vocab-0035.mp3",
+        "sha256": "ee345bc49a2f42d09ed67a36fbe82b3c46782bb6d24616cf426e43f3c09e6f06",
+        "text": "今",
+        "reading": "いま",
+        "reused": true
+      },
+      "何": {
+        "file": "audio/sentences/ja-3265cdd08afe9532.mp3",
+        "text": "何",
+        "reading": "なに",
+        "reused": false,
+        "sha256": "d8c9063787686728de762f479220dd9252b056ff3be36fb4140966489894be3b"
+      },
+      "何か": {
+        "file": "audio/sentences/ja-fb27a6ad502af018.mp3",
+        "text": "何か",
+        "reading": "なにか",
+        "reused": false,
+        "sha256": "c1a5fcdcda79a909f4e6d9c0844a91d27999f22f33695669d2e8ff3e81ea97b2"
+      },
+      "助けて！": {
+        "file": "audio/sentences/ja-e47f741e6b99f7d5.mp3",
+        "text": "助けて！",
+        "reading": "たすけて！",
+        "reused": false,
+        "sha256": "f6ddd2c23e5631a61b11016036ec8fedb334ca1bbc017bbdfba03b37afce71ab"
+      },
+      "大丈夫だよ。": {
+        "file": "audio/sentences/ja-dab7a0d55ddb3b77.mp3",
+        "text": "大丈夫だよ。",
+        "reading": "だいじょうぶだよ。",
+        "reused": false,
+        "sha256": "bab665cb6e6f938c51bbd8a5d4e7374f94e1bbfc67daba53055a244207e5fb3d"
+      },
+      "大丈夫？": {
+        "file": "audio/sentences/ja-2cf4a3ea683ac6d6.mp3",
+        "text": "大丈夫？",
+        "reading": "だいじょうぶ？",
+        "reused": false,
+        "sha256": "358e96b1d0b63aa68c297c45dd25fecd5a2adb02e8baa89c25f43caa0a901ca3"
+      },
+      "学校": {
+        "file": "audio/ja/vocab-0042.mp3",
+        "sha256": "67a4c3132a57183042ef285a127dd7f0c7cc179d2e5778a5db0838ae203fa1e9",
+        "text": "学校",
+        "reading": "がっこう",
+        "reused": true
+      },
+      "帰るよ。": {
+        "file": "audio/sentences/ja-b4780949160dbb66.mp3",
+        "text": "帰るよ。",
+        "reading": "かえるよ。",
+        "reused": false,
+        "sha256": "a7ea147fff92ab6a37d6ffd6d7aa76e94a08df22096781c3f8eab6e38859cc6d"
+      },
+      "待って。": {
+        "file": "audio/sentences/ja-f9ec807607f49c28.mp3",
+        "text": "待って。",
+        "reading": "まって。",
+        "reused": false,
+        "sha256": "1dc23bc4b554d3781ff6a031207efefdd87a433e043c9d986df981e60f6323ea"
+      },
+      "本当に": {
+        "file": "audio/sentences/ja-9bcb3cc7459693e6.mp3",
+        "text": "本当に",
+        "reading": "ほんとうに",
+        "reused": false,
+        "sha256": "4addf2a9d4dc5d47690199589e29e2f0efb13fe9be1a1bc6667dd687b37b3987"
+      },
+      "来て。": {
+        "file": "audio/sentences/ja-a29fb96c3fe71757.mp3",
+        "text": "来て。",
+        "reading": "きて。",
+        "reused": false,
+        "sha256": "ad907950b6d2836499ce77b23a6e38d337ca7bbe672b40267d095c9da3b4fc5d"
+      },
+      "来ないで！": {
+        "file": "audio/sentences/ja-3b831228cdf0b3be.mp3",
+        "text": "来ないで！",
+        "reading": "こないで！",
+        "reused": false,
+        "sha256": "be42265c6b40882ddb2d4004f66eca207bc01fb85d6efe5ac8cbee8ad8d44005"
+      },
+      "水": {
+        "file": "audio/ja/vocab-0051.mp3",
+        "sha256": "12667ad48e8aa0900ebe9e58ae1decc5c9f5350037ee1a00bcef9c0fcf6a5d7d",
+        "text": "水",
+        "reading": "みず",
+        "reused": true
+      },
+      "私の": {
+        "file": "audio/sentences/ja-cefc4de4bd14adcb.mp3",
+        "text": "私の",
+        "reading": "わたしの",
+        "reused": false,
+        "sha256": "20bb188c190864be0f6410f000b8c1a709fa358ecb4bad1b265e61f338991430"
+      },
+      "行かない？": {
+        "file": "audio/sentences/ja-c2e56682702e2561.mp3",
+        "text": "行かない？",
+        "reading": "いかない？",
+        "reused": false,
+        "sha256": "dffa1892f13d2c714ea8148eb5f3b095b9ea051941d5a3e29f53420a053136f8"
+      },
+      "行こう。": {
+        "file": "audio/sentences/ja-5f901e005068c9be.mp3",
+        "text": "行こう。",
+        "reading": "いこう。",
+        "reused": false,
+        "sha256": "a0fa106cf725ee83fe8aa2d13605650f8fee897e621488fa50dd25f158858e81"
+      },
+      "見た": {
+        "file": "audio/sentences/ja-48bd8234d8083c7b.mp3",
+        "text": "見た",
+        "reading": "みた",
+        "reused": false,
+        "sha256": "f70441705abf08b035fbda0e5df3df1f81ef608a6f8b41839432bb4573cb5a75"
+      },
+      "見て。": {
+        "file": "audio/sentences/ja-826e74fdc503219d.mp3",
+        "text": "見て。",
+        "reading": "みて。",
+        "reused": false,
+        "sha256": "18442652e9caff09331a5693f71a7798f71ebefa2015f8a6ce3d109d7b9e8872"
+      },
+      "見なかった。": {
+        "file": "audio/sentences/ja-99c5dd69410a5e1d.mp3",
+        "text": "見なかった。",
+        "reading": "みなかった。",
+        "reused": false,
+        "sha256": "0b420f12a3a86cf3c62dbc4eea0b302a3907da6dcfa78d824cdde66d7cdd17a4"
+      },
+      "言って。": {
+        "file": "audio/sentences/ja-018ca1cac622a372.mp3",
+        "text": "言って。",
+        "reading": "いって。",
+        "reused": false,
+        "sha256": "4cfa0d1584c81b36cc383e51b740c84aedff9ab217a80fadfc4981223f768c86"
+      },
+      "誰か、": {
+        "file": "audio/sentences/ja-4be1aab754b716f9.mp3",
+        "text": "誰か、",
+        "reading": "だれか、",
+        "reused": false,
+        "sha256": "27835ec28e5e4d19cd98ebfb872c9ddac8d786e330bd439411cefc14607ba183"
+      },
+      "飲みたい。": {
+        "file": "audio/sentences/ja-93f2bf4d98bc9f3f.mp3",
+        "text": "飲みたい。",
+        "reading": "のみたい。",
+        "reused": false,
+        "sha256": "1da147e54dd219c652d6a16fd64e130b0bb67c0bc54c2d94ec6cb1eb11325c61"
+      },
+      "飲む？": {
+        "file": "audio/sentences/ja-2be9c650d7e35e5e.mp3",
+        "text": "飲む？",
+        "reading": "のむ？",
+        "reused": false,
+        "sha256": "e68d9b90380bed3eeec61c5dee70acbe9f45972e0b7ea3234d3584cfcd3e1b99"
+      },
+      "駅に": {
+        "file": "audio/sentences/ja-3dd1427d8f60c55a.mp3",
+        "text": "駅に",
+        "reading": "えきに",
+        "reused": false,
+        "sha256": "5ecb2d7d3286b7b5a9d84b724595eaa0a137be3620e48622bc3ee62a46b8ccd2"
+      }
+    },
+    "en-ru": {
+      "Встретимся": {
+        "file": "audio/sentences/ru-bdc299b5474e52bd.mp3",
+        "text": "Встретимся",
+        "reading": "Встретимся",
+        "reused": false,
+        "sha256": "dae38ad35060099278d55d1a85efa4b2da9898027b5a2defe8d1d96a6612f7e2"
+      },
+      "Где": {
+        "file": "audio/sentences/ru-4a7ac81df69a39d2.mp3",
+        "text": "Где",
+        "reading": "Где",
+        "reused": false,
+        "sha256": "60ad83ed21986cc64d2637da0fb25b19cac7643047e8bc5037c726c759c560c7"
+      },
+      "Говорите": {
+        "file": "audio/sentences/ru-eea270db1cc82501.mp3",
+        "text": "Говорите",
+        "reading": "Говорите",
+        "reused": false,
+        "sha256": "d7a900d5dbad18a8cb6a1534b3cf5f2b414804acc68e05ea9e7826f376dc555c"
+      },
+      "Давай": {
+        "file": "audio/sentences/ru-b4bcae558b09b6ba.mp3",
+        "text": "Давай",
+        "reading": "Давай",
+        "reused": false,
+        "sha256": "cb563d22ea9d4dec2fb6f757bcc7a9a8ab7b55f52f5e704ca366135024f27370"
+      },
+      "Здравствуйте!": {
+        "file": "audio/sentences/ru-92d6a4ecc0932cf0.mp3",
+        "text": "Здравствуйте!",
+        "reading": "Здравствуйте!",
+        "reused": false,
+        "sha256": "cabdd44c2f0adc436cac33e7220e8883b6a84f181b6dd95f2e3b08a5cf548096"
+      },
+      "Как": {
+        "file": "audio/sentences/ru-09d3fd9e7c1e5da3.mp3",
+        "text": "Как",
+        "reading": "Как",
+        "reused": false,
+        "sha256": "7a3c663b3144ff2a28266d2e89f6e26b8217ea97b386fcbcf0640f0326f89fe3"
+      },
+      "Макс.": {
+        "file": "audio/sentences/ru-5f546a78ff8184c0.mp3",
+        "text": "Макс.",
+        "reading": "Макс.",
+        "reused": false,
+        "sha256": "150381e59551aecdfd974e236a1ad00593253bbe9ae30793b901da5bdc8751ce"
+      },
+      "Меня": {
+        "file": "audio/sentences/ru-29915e7f6c90a936.mp3",
+        "text": "Меня",
+        "reading": "Меня",
+        "reused": false,
+        "sha256": "c3624779a0b427cee18b20d4b63c1133c475a8a4e3db5aabf9e798b6597438f2"
+      },
+      "Мне": {
+        "file": "audio/sentences/ru-e8b6c937005abc9c.mp3",
+        "text": "Мне",
+        "reading": "Мне",
+        "reused": false,
+        "sha256": "075eb71860d343d284a392211031b6f42e4b58a5be5b0e386914be393603b1d3"
+      },
+      "Можно": {
+        "file": "audio/sentences/ru-e32fa4a3a6c85ead.mp3",
+        "text": "Можно",
+        "reading": "Можно",
+        "reused": false,
+        "sha256": "56521cba0ee897f2d955d227f3fa38a8eb2be990184d8899ac946f1e749daaa1"
+      },
+      "Подожди": {
+        "file": "audio/sentences/ru-aa5542b305577c24.mp3",
+        "text": "Подожди",
+        "reading": "Подожди",
+        "reused": false,
+        "sha256": "3cf65c8931dbfd170ff6ee41e07913f7a78b9eebb4662e5edf185075fc5efb53"
+      },
+      "Помогите": {
+        "file": "audio/ru/focus-s71.mp3",
+        "sha256": "08c8c014631f7e22b112cac7c0ed6ff8df117ee0483ad79e07e637578fc92835",
+        "text": "Помогите",
+        "reading": "Помогите",
+        "reused": true
+      },
+      "Спасибо.": {
+        "file": "audio/sentences/ru-d34921bc56be01bb.mp3",
+        "text": "Спасибо.",
+        "reading": "Спасибо.",
+        "reused": false,
+        "sha256": "24f2ab1149bd10397a53028761a97a13aedecafd00c02b6707c5495786d9bc9a"
+      },
+      "Теперь": {
+        "file": "audio/sentences/ru-1368623371d59d01.mp3",
+        "text": "Теперь",
+        "reading": "Теперь",
+        "reused": false,
+        "sha256": "d8455735e9e2507882b36a20507dd523aa312f4692c72124c7873b1e58967a8d"
+      },
+      "У меня": {
+        "file": "audio/sentences/ru-68886c9d71de09e5.mp3",
+        "text": "У меня",
+        "reading": "У меня",
+        "reused": false,
+        "sha256": "a8fa8b000fcaa23b7cf31b1c8a43b8c06c96c2de1bfc2dcf1f2590b21592939f"
+      },
+      "Школа": {
+        "file": "audio/sentences/ru-14250cd1bef84549.mp3",
+        "text": "Школа",
+        "reading": "Школа",
+        "reused": false,
+        "sha256": "ae25d6c90c71758364d5eb5db77b9fac4bfc5796847b25f533320f79feab5d2c"
+      },
+      "Я": {
+        "file": "audio/sentences/ru-52b99c2a977b538a.mp3",
+        "text": "Я",
+        "reading": "Я",
+        "reused": false,
+        "sha256": "1178bff0aa7081d1d43742ca5611d2fe7d6161f186f461f29f7d41d64ffe2371"
+      },
+      "в четыре.": {
+        "file": "audio/sentences/ru-bee8a59c4ae6c7d6.mp3",
+        "text": "в четыре.",
+        "reading": "в четыре.",
+        "reused": false,
+        "sha256": "eb678a787758f9853f547c3897db2596e25610e9dd5a577099c486bc1c6c5a98"
+      },
+      "вас": {
+        "file": "audio/sentences/ru-39a80106a1b16e0b.mp3",
+        "text": "вас",
+        "reading": "вас",
+        "reused": false,
+        "sha256": "4b800bbaba01c24b094aba059b27b18f6ab80ab89abcce3a3db5b082de0a7195"
+      },
+      "завтра": {
+        "file": "audio/ru/vocab-0306.mp3",
+        "sha256": "dec9de0a094bc58939c48a1f1eecff6a8f96b1fd3e42b590f5407af11c1b8b39",
+        "text": "завтра",
+        "reading": "завтра",
+        "reused": true
+      },
+      "здесь": {
+        "file": "audio/ru/vocab-0033.mp3",
+        "sha256": "a20c9441cd499b001bb6aa4babea98f181702f06f0d7fb7424dfd096f5a6c625",
+        "text": "здесь",
+        "reading": "здесь",
+        "reused": true
+      },
+      "зовут": {
+        "file": "audio/sentences/ru-acaf7755e1b62743.mp3",
+        "text": "зовут",
+        "reading": "зовут",
+        "reused": false,
+        "sha256": "b1dcbf9406bd3aedf0b0a38cd270a5c3ca59b5e3cadb1db64202d15ad9a19335"
+      },
+      "зовут?": {
+        "file": "audio/sentences/ru-6fe9e4778e4d36b9.mp3",
+        "text": "зовут?",
+        "reading": "зовут?",
+        "reused": false,
+        "sha256": "50b5869dd89aa9bbf38cc45a080bfd119eb3e2de148c1b634e84dc011d93f3a8"
+      },
+      "и": {
+        "file": "audio/ru/vocab-0481.mp3",
+        "sha256": "26374ff36e85b21228e5f9c2c57a92e63f34459c67bd41036289be3ac0443fa9",
+        "text": "и",
+        "reading": "и",
+        "reused": true
+      },
+      "люблю": {
+        "file": "audio/sentences/ru-2884459f5d9ccb0a.mp3",
+        "text": "люблю",
+        "reading": "люблю",
+        "reused": false,
+        "sha256": "a4b3835818f633bdfcdd9ff2a18fb1fd49a1aa79a8df97ddcc2d5293c8d3188a"
+      },
+      "маме.": {
+        "file": "audio/sentences/ru-fa56b4f943ce3a1a.mp3",
+        "text": "маме.",
+        "reading": "маме.",
+        "reused": false,
+        "sha256": "1e591135b4cf284e2299c9964d90107d30b80abeb51ec32f359bf19d608165a7"
+      },
+      "медленнее,": {
+        "file": "audio/sentences/ru-017062d81b5bf1da.mp3",
+        "text": "медленнее,",
+        "reading": "медленнее,",
+        "reused": false,
+        "sha256": "d4f92c1b36936fcfda01471ec19f5b5651661beb7a7e03dbdfaf8d1eb5dc1bbc"
+      },
+      "меня,": {
+        "file": "audio/sentences/ru-ea1807997668063f.mp3",
+        "text": "меня,",
+        "reading": "меня,",
+        "reused": false,
+        "sha256": "7c63e84f14f52c716c780f559e9813f655f923224e011a426773497b1e5b3c15"
+      },
+      "мне": {
+        "file": "audio/sentences/ru-5d3be07a0aa9917d.mp3",
+        "text": "мне",
+        "reading": "мне",
+        "reused": false,
+        "sha256": "643a22eb7dd26126303d8cddac0d733730a1a61023aa8d74d5e63e81dc0238eb"
+      },
+      "мне,": {
+        "file": "audio/sentences/ru-5a847db94ebd439c.mp3",
+        "text": "мне,",
+        "reading": "мне,",
+        "reused": false,
+        "sha256": "4743bf0220d8f1e9aab8edc24d44b54c851bd38f3fa751cd13bb25fdb4842855"
+      },
+      "моя": {
+        "file": "audio/sentences/ru-7286b88cb3f9d90c.mp3",
+        "text": "моя",
+        "reading": "моя",
+        "reused": false,
+        "sha256": "069b1b77afa8e04cbd391989586d04da43cd6078651236fd445155aba889bc85"
+      },
+      "найти": {
+        "file": "audio/sentences/ru-be27dc4dc6b29d64.mp3",
+        "text": "найти",
+        "reading": "найти",
+        "reused": false,
+        "sha256": "c6acc1c09b24253f143f2d5fd27980058a5326289ccdaa240a0b5b5dd34ceb2c"
+      },
+      "не могу": {
+        "file": "audio/sentences/ru-442319eb6f131050.mp3",
+        "text": "не могу",
+        "reading": "не могу",
+        "reused": false,
+        "sha256": "79845f9e556aebcc6851e44bfbe8ef1dc9423976fb3078117f5d55eee28e03f9"
+      },
+      "нужен врач.": {
+        "file": "audio/sentences/ru-177bc169182d3446.mp3",
+        "text": "нужен врач.",
+        "reading": "нужен врач.",
+        "reused": false,
+        "sha256": "0b575842f71e131a0d5d7f4f303da401b4da0f9acf2299c766f16c1f771b45c8"
+      },
+      "нужно": {
+        "file": "audio/sentences/ru-e4e89e68d82e86eb.mp3",
+        "text": "нужно",
+        "reading": "нужно",
+        "reused": false,
+        "sha256": "b98229693f6b115714d21bc7302055f5750e4d83bc70da66901e6535f934d26d"
+      },
+      "одно": {
+        "file": "audio/sentences/ru-daea981c3ace6d30.mp3",
+        "text": "одно",
+        "reading": "одно",
+        "reused": false,
+        "sha256": "f1dddce12fec16b222420743088091a6cd0ac87a5fdf3dd6fbcbca03f12d8594"
+      },
+      "пожалуйста.": {
+        "file": "audio/sentences/ru-0828736abf18ec2d.mp3",
+        "text": "пожалуйста.",
+        "reading": "пожалуйста.",
+        "reused": false,
+        "sha256": "9ab641fc2420fee9fe2c60e25d2c45d901b33cdff45acf2ae9a9c77521bee8fd"
+      },
+      "позвонить": {
+        "file": "audio/sentences/ru-c977c956a1fef81a.mp3",
+        "text": "позвонить",
+        "reading": "позвонить",
+        "reused": false,
+        "sha256": "15b88df195d4d5d75713ac53892e13ac5e4118b68b6bf7059811076a6b0d7526"
+      },
+      "поиграем": {
+        "file": "audio/sentences/ru-6fce9ee5e46394a9.mp3",
+        "text": "поиграем",
+        "reading": "поиграем",
+        "reused": false,
+        "sha256": "7407bc85cadafabf43b4db399db39e6072b8be79f75c7dbcd74027d8faf459a3"
+      },
+      "понимаю.": {
+        "file": "audio/sentences/ru-d463313925829b36.mp3",
+        "text": "понимаю.",
+        "reading": "понимаю.",
+        "reused": false,
+        "sha256": "d1e65f4b9a7be9359f9c76a79f1db1c9cda159c57048516c54f7635f239386c7"
+      },
+      "после урока.": {
+        "file": "audio/sentences/ru-11f6bd2f9ca30ba6.mp3",
+        "text": "после урока.",
+        "reading": "после урока.",
+        "reused": false,
+        "sha256": "a8ea7d30eb858d7ba02ff2aa83e5ca91daf2dcf252089de3e903aa67553945b0"
+      },
+      "пять": {
+        "file": "audio/ru/vocab-0025.mp3",
+        "sha256": "7324f1b43578c5fab2240806c82c52ed09273bba32be9d6d488117f33d5b86a5",
+        "text": "пять",
+        "reading": "пять",
+        "reused": true
+      },
+      "ручка?": {
+        "file": "audio/sentences/ru-1b0525576b4a1984.mp3",
+        "text": "ручка?",
+        "reading": "ручка?",
+        "reused": false,
+        "sha256": "ea4189e1e7f62e54425d8aeee04b1c47819c74d52dcd9c4a8cafe59bb6eeacf7"
+      },
+      "свою книгу.": {
+        "file": "audio/sentences/ru-1c236497d4378eab.mp3",
+        "text": "свою книгу.",
+        "reading": "свою книгу.",
+        "reused": false,
+        "sha256": "115b2cea59eb949880deac80d68b4115e9a7704bb3c87da87780870e46c72e68"
+      },
+      "сегодня?": {
+        "file": "audio/sentences/ru-73fd34fa4708a7d7.mp3",
+        "text": "сегодня?",
+        "reading": "сегодня?",
+        "reused": false,
+        "sha256": "02296d3993596212e909a64246d0a1086466b49854786b6fe5f761fe9e93ca88"
+      },
+      "сесть?": {
+        "file": "audio/sentences/ru-e31e35f59cbd1a20.mp3",
+        "text": "сесть?",
+        "reading": "сесть?",
+        "reused": false,
+        "sha256": "5fd7db3e98ddf0b10d9a6155c81b35e802dee5e41ac63989c43d48434d1b8e54"
+      },
+      "справа.": {
+        "file": "audio/sentences/ru-5f067cb44cc46183.mp3",
+        "text": "справа.",
+        "reading": "справа.",
+        "reused": false,
+        "sha256": "7e70b9572e0ad2f575cb8ae409375c2e152bd4bab98d10a19008cc4a9e5f81ed"
+      },
+      "там,": {
+        "file": "audio/sentences/ru-88c8d49a22720187.mp3",
+        "text": "там,",
+        "reading": "там,",
+        "reused": false,
+        "sha256": "a44083cb721886a716d0a829351f5b6c93dd344fa1f6f77471990f43f40b5ef6"
+      },
+      "хлеб": {
+        "file": "audio/ru/vocab-0052.mp3",
+        "sha256": "5cf62b5583f78ad9a2f4b069d17771e09d293134373e3135ed6b34ed3d3be706",
+        "text": "хлеб",
+        "reading": "хлеб",
+        "reused": true
+      },
+      "хочу": {
+        "file": "audio/sentences/ru-ea6d22115cd083b3.mp3",
+        "text": "хочу",
+        "reading": "хочу",
+        "reused": false,
+        "sha256": "982dc829aee1ce2ae490ff958e796e0443ec4a2e22f714bebda96203d8f53cdf"
+      },
+      "школа?": {
+        "file": "audio/sentences/ru-1c0dba168a73ccac.mp3",
+        "text": "школа?",
+        "reading": "школа?",
+        "reused": false,
+        "sha256": "e64af89185c50b456a9bbd5e2bd3b24657e5930145e85d6d753eeef20495752c"
+      },
+      "я": {
+        "file": "audio/ru/vocab-0491.mp3",
+        "sha256": "f5ec46782a7477efac1c1d3b78fdbff062e1e1c793d18b158464361133dd6afa",
+        "text": "я",
+        "reading": "я",
+        "reused": true
+      },
+      "яблок.": {
+        "file": "audio/sentences/ru-db0c6bb951c992b7.mp3",
+        "text": "яблок.",
+        "reading": "яблок.",
+        "reused": false,
+        "sha256": "efd75f30512478608bb6d874c24970bad612fa9846dcb58ff03f715105f3af14"
+      },
+      "яблоки.": {
+        "file": "audio/sentences/ru-4720ef0032ca5c94.mp3",
+        "text": "яблоки.",
+        "reading": "яблоки.",
+        "reused": false,
+        "sha256": "7653e40c0dd553543b5f6f8fcbab85e1df10de78a162cbe4acd832ba34e25100"
+      },
+      "яблоко.": {
+        "file": "audio/sentences/ru-0262d1c3192c81ed.mp3",
+        "text": "яблоко.",
+        "reading": "яблоко.",
+        "reused": false,
+        "sha256": "01d0bc5827860ee50397abd2f98429f5b6e96855f5ce58539ab1fe477ae14414"
+      },
+      "яблоко?": {
+        "file": "audio/sentences/ru-a169ccc910983c68.mp3",
+        "text": "яблоко?",
+        "reading": "яблоко?",
+        "reused": false,
+        "sha256": "079a863795066414fd2f6847420c680c1a634fa1ad75884fbcbe1b2fef330a16"
+      }
+    }
+  }
+}
