@@ -19,7 +19,7 @@
     const extra = alternative.find(word => !answer.some(value => key(value) === key(word)));
     return extra ? [...answer, extra] : answer;
   }
-  function create(document, {playTile, stopTile} = {}) {
+  function create(document, {playTile, playLine, stopTile} = {}) {
     const $ = id => document.getElementById('speak-' + id);
     const dialog = $('dialog'), scene = $('scene'), picker = $('unit-list');
     const data = document.getElementById('sentence-data')?.textContent;
@@ -72,6 +72,12 @@
     }
     function listen(line) {
       stop();
+      if(playLine){
+        const ticket=tileGeneration;
+        const unavailable=()=>{if(ticket===tileGeneration){$('status').textContent='Recording unavailable. Tap Listen to retry.';$('status').scrollIntoView({block:'nearest'});}};
+        Promise.resolve(playLine(lang,line,unavailable)).then(result=>{if(result===false)unavailable();},unavailable);
+        return;
+      }
       const unavailable = () => {
         $('status').textContent = 'No local voice available for this language. You can still practise aloud.';
         $('status').scrollIntoView({block:'nearest'});

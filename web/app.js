@@ -32,6 +32,7 @@
     const activeCourses = activeNode?.textContent ? JSON.parse(activeNode.textContent) : null;
     const speaking = focusedData && globalThis.LanguageSentences?.create(document, activeCourses ? {
       playTile:(language,text,onError)=>audio?.conversationTile?.(language,text,onError)??Promise.resolve(false),
+      playLine:(language,text,onError)=>audio?.conversationLine?.(language,text,onError)??Promise.resolve(false),
       stopTile:()=>audio?.stopConversation?.()
     } : {});
     let legacyCourse = null;

@@ -1,0 +1,850 @@
+{
+  "schemaVersion": 1,
+  "attribution": "Google Translate / gTTS-compatible recorded pronunciation; owner-selected personal learning use. Exact existing Google recordings reused where available. No blanket redistribution rights claimed.",
+  "courses": {
+    "en-ru": {
+      "Во сколько встретимся завтра?": {
+        "text": "Во сколько встретимся завтра?",
+        "file": "audio/sentences/dialogue/ru/d43134c1b7437f82.mp3",
+        "sha256": "48dd7b916a2cfcdfe0fc6ac7d6590c1474e6de34e27fc6591f0b32634322b36e",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Во сколько встретимся сегодня?": {
+        "text": "Во сколько встретимся сегодня?",
+        "file": "audio/sentences/dialogue/ru/56e41835b8710b7a.mp3",
+        "sha256": "fc770611de592aabed8c4cf8b8caac050012bddca868cad525ff5395df053bc0",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Встретимся в три у школы.": {
+        "text": "Встретимся в три у школы.",
+        "file": "audio/sentences/dialogue/ru/582c3736de4e0cbe.mp3",
+        "sha256": "6fd79fe8df9dfbcc587d6c7047856c095087a9e78649dfe5efb1c90907fc2277",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Встретимся в четыре у школы.": {
+        "text": "Встретимся в четыре у школы.",
+        "file": "audio/sentences/dialogue/ru/712ded6062b6d8d3.mp3",
+        "sha256": "772689f8f3896b91c1795c46dce42666f9d21d94471739b4fa55afdf88fd184b",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Встретимся завтра в четыре.": {
+        "text": "Встретимся завтра в четыре.",
+        "file": "audio/sentences/dialogue/ru/692ce6e52e058708.mp3",
+        "sha256": "47d0713a65135d455332922411800396c4714ef40d3da39320e9adba3340197a",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Встретимся сегодня?": {
+        "text": "Встретимся сегодня?",
+        "file": "audio/sentences/dialogue/ru/07f334c918f9dad4.mp3",
+        "sha256": "9974c1925b441aebedb4478ab0e1c066ed9a4d0eb721434fda2b79f65b61e038",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Где мой рюкзак?": {
+        "text": "Где мой рюкзак?",
+        "file": "audio/sentences/dialogue/ru/89f3eba8061ddbed.mp3",
+        "sha256": "fdcd58a74f93684adb4e5c290a7368b8f3d6d5127eabc0ce165a2a4672f9bb6d",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Где моя книга?": {
+        "text": "Где моя книга?",
+        "file": "audio/sentences/dialogue/ru/4c73487c33b2bf22.mp3",
+        "sha256": "171faaab099aa2e66e71540041eca77c6403dc09efc1eec625de30695496e9cf",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Где моя ручка?": {
+        "text": "Где моя ручка?",
+        "file": "audio/sentences/dialogue/ru/172ca8732381a8fc.mp3",
+        "sha256": "17fe12a9e7187547f52534d59a0693904a2f1d5da8e74f52e1ca3f74121efcb4",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Где школа?": {
+        "text": "Где школа?",
+        "file": "audio/sentences/dialogue/ru/e31e5eb2052cb30f.mp3",
+        "sha256": "112a285e1c6bf99ee928c30600ffc132fa1f6ce4e5c6c77222e0d7a221983176",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Говорите медленнее, пожалуйста.": {
+        "text": "Говорите медленнее, пожалуйста.",
+        "file": "audio/sentences/dialogue/ru/778174bb06f2a665.mp3",
+        "sha256": "c3c199b3c35eef7792b89fedc47025c82b133f5f61a89457c358bd733a81dba8",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Да, конечно. Вот, пожалуйста.": {
+        "text": "Да, конечно. Вот, пожалуйста.",
+        "file": "audio/sentences/dialogue/ru/7c66b8bcae1bb0d7.mp3",
+        "sha256": "633e4d85b975399f2f7486f3616acf4e1320cb13b950bb7b21b8e9c19496fe0a",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Да, спасибо. Я люблю яблоки.": {
+        "text": "Да, спасибо. Я люблю яблоки.",
+        "file": "audio/sentences/dialogue/ru/5bd96ea684e46178.mp3",
+        "sha256": "b89dfa31ce0281c1c3ae315294d06d3d25a3a4148f6962b8334ba0b07121b366",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Давай поиграем после урока.": {
+        "text": "Давай поиграем после урока.",
+        "file": "audio/sentences/dialogue/ru/88489264e8669dd4.mp3",
+        "sha256": "0d659b3a6a133f0731d7461e6566a83ddab7fe7eee0ecbdf4f58335d9de9fad1",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Здравствуйте! Меня зовут Макс.": {
+        "text": "Здравствуйте! Меня зовут Макс.",
+        "file": "audio/sentences/dialogue/ru/9fcb6cbe834cdc26.mp3",
+        "sha256": "e946c9053d85b4e1a67b69027c2fdd260c63de14c8d22d7fc6a4a07de9f82573",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Иди прямо, потом налево.": {
+        "text": "Иди прямо, потом налево.",
+        "file": "audio/sentences/dialogue/ru/3b20c3d54170d1d3.mp3",
+        "sha256": "af2345975fbdf03bdf0e63a1944e276a8b3c81ac3887d245bb29850871750854",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Извините, где туалет?": {
+        "text": "Извините, где туалет?",
+        "file": "audio/sentences/dialogue/ru/3239815806cc0359.mp3",
+        "sha256": "d2ac995a5848b6396fdd112f0277a89eb512cce7e3bde4a2299d973c6b4160cb",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Извините, где школа?": {
+        "text": "Извините, где школа?",
+        "file": "audio/sentences/dialogue/ru/6bbbc66f056b1ac3.mp3",
+        "sha256": "43b2b06023537cc345774792a51d93cd7a002585ef74ac45be5188c6962561c0",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Как вас зовут?": {
+        "text": "Как вас зовут?",
+        "file": "audio/ru/focus-s08.mp3",
+        "sha256": "bab5621f444cedfa2df27e184c6a3a3b0fde3f8c4900cdf4bdbf7f0f86775ab7",
+        "provider": "gtts",
+        "reused": true
+      },
+      "Конечно. Твоя очередь.": {
+        "text": "Конечно. Твоя очередь.",
+        "file": "audio/sentences/dialogue/ru/ac3f0cf80f3dcf5a.mp3",
+        "sha256": "3d964eece296b98d29d4f9692a6edc730abaf946ed33fdf5f574d67362b64741",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Меня зовут Анна. Я из Латвии.": {
+        "text": "Меня зовут Анна. Я из Латвии.",
+        "file": "audio/sentences/dialogue/ru/9ea3e94170ac59bf.mp3",
+        "sha256": "02947227caf12009cda1ba16803ebd78e0252dcc141a5a4f5953cdaf8ce300fa",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Меня зовут Макс. Я из Латвии.": {
+        "text": "Меня зовут Макс. Я из Латвии.",
+        "file": "audio/sentences/dialogue/ru/1ecba6faf1fbd420.mp3",
+        "sha256": "06ebc2c91f503e780cbd1ab0afe2bfa3c1625975e97223c7a899f455856abe55",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Мне нужна помощь. Мне нужен врач.": {
+        "text": "Мне нужна помощь. Мне нужен врач.",
+        "file": "audio/sentences/dialogue/ru/ce33999030f3e7f3.mp3",
+        "sha256": "3024337b104922629ca8147fb1f0f799d74a9300a4ca54a404b5299155ca5c60",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Мне нужно позвонить маме.": {
+        "text": "Мне нужно позвонить маме.",
+        "file": "audio/sentences/dialogue/ru/4b0f50fe805c65fc.mp3",
+        "sha256": "d640c11455b97e459f4431146ccf87bfd52e69e9c21ea551d127155784997978",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Можно здесь сесть, пожалуйста?": {
+        "text": "Можно здесь сесть, пожалуйста?",
+        "file": "audio/sentences/dialogue/ru/4449c58e3405f228.mp3",
+        "sha256": "274722ad39120ec4be310a618b8612092aaa3ee1c28888b4c9f997653830380e",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Можно здесь сесть?": {
+        "text": "Можно здесь сесть?",
+        "file": "audio/ru/focus-s27.mp3",
+        "sha256": "d8ca0e9ac6fadcd2e3e9d6aec1fa9894e864518723a0092a4464c1e8d4f12419",
+        "provider": "gtts",
+        "reused": true
+      },
+      "Можно мне воды, пожалуйста?": {
+        "text": "Можно мне воды, пожалуйста?",
+        "file": "audio/sentences/dialogue/ru/7d4304ff2056bf53.mp3",
+        "sha256": "91350d9ced1d1754093e418d2a0437ac067778f37411a15979355983ed5cccc3",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Можно мне яблоко, пожалуйста?": {
+        "text": "Можно мне яблоко, пожалуйста?",
+        "file": "audio/sentences/dialogue/ru/d454512d6235da4c.mp3",
+        "sha256": "040f8a8dee2f50716f9accecb52435b8d65a2d40f7415719eba479be802dd434",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Можно мне яблоко?": {
+        "text": "Можно мне яблоко?",
+        "file": "audio/sentences/dialogue/ru/e462a84c952b8145.mp3",
+        "sha256": "49d43e372e9cc1debc271d8e4781e4923853c334e55c7b2bca425bd750d9a063",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Нет, спасибо. Я не люблю молоко.": {
+        "text": "Нет, спасибо. Я не люблю молоко.",
+        "file": "audio/sentences/dialogue/ru/2b0d441f25e9036a.mp3",
+        "sha256": "4228e5f8a4365f8f1d27af562e98c79d5d3f295d3f448db38bc32b32b47689d1",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Повторите медленнее, пожалуйста.": {
+        "text": "Повторите медленнее, пожалуйста.",
+        "file": "audio/sentences/dialogue/ru/e8cd896e710c06b0.mp3",
+        "sha256": "c58df0c38599b8d784389fb77e2763e736c81270c2dbe1a587fff01f4a821201",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Подожди меня, пожалуйста.": {
+        "text": "Подожди меня, пожалуйста.",
+        "file": "audio/sentences/dialogue/ru/63356b13a32326ee.mp3",
+        "sha256": "6893816d3b101344004e98398656e315e4ec19111891e97b8e3b0d49e3262395",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Подожди меня, пожалуйста. Я не могу найти свой рюкзак.": {
+        "text": "Подожди меня, пожалуйста. Я не могу найти свой рюкзак.",
+        "file": "audio/sentences/dialogue/ru/84e1e7d4fb1e8e98.mp3",
+        "sha256": "ba66311de6b77398c5bcd9c4c3a33fd8bbbf07c7b553175ce89ffec5a6941616",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Помогите мне, пожалуйста. Мне нужен врач.": {
+        "text": "Помогите мне, пожалуйста. Мне нужен врач.",
+        "file": "audio/sentences/dialogue/ru/e531add141e9fb15.mp3",
+        "sha256": "8abf9f71d771ae23c0b4401bd5fa04fe79e1b11ff3536ab04d2eb93c88d3111a",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Привет! Давай поиграем завтра в три.": {
+        "text": "Привет! Давай поиграем завтра в три.",
+        "file": "audio/sentences/dialogue/ru/4d3ae2f20ebceda5.mp3",
+        "sha256": "5e6dbcd09c6b86300672034d68fcf34e796810ffe90bb04be4747f3053beb4f5",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Привет! Как тебя зовут?": {
+        "text": "Привет! Как тебя зовут?",
+        "file": "audio/sentences/dialogue/ru/93e8aba0d6118009.mp3",
+        "sha256": "6c59ebf26a224877170ce5894d29aece1607c1777151c0e141aeb3bd3b5bb9b4",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Привет! Меня зовут Анна.": {
+        "text": "Привет! Меня зовут Анна.",
+        "file": "audio/sentences/dialogue/ru/7c74055eb72341c4.mp3",
+        "sha256": "c12197dae46b0e4388fbc6bfb521ecfa4660db316c471f19c60f24e710ab7f6c",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Привет! Можно с тобой поиграть?": {
+        "text": "Привет! Можно с тобой поиграть?",
+        "file": "audio/sentences/dialogue/ru/426526b72268431f.mp3",
+        "sha256": "b50ad3f767510ea7e5fbf4ccf7b71ae49e05855c56ed5425d3b14888ccc1f6d4",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Сколько у тебя яблок?": {
+        "text": "Сколько у тебя яблок?",
+        "file": "audio/sentences/dialogue/ru/d69aebd86676f48c.mp3",
+        "sha256": "d02035cb6e2623d4738825fe5269368dfbd4a1abee1e6044cc65f5cc526fefc3",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Спасибо. Теперь я понимаю.": {
+        "text": "Спасибо. Теперь я понимаю.",
+        "file": "audio/sentences/dialogue/ru/339cecb91e86e8a0.mp3",
+        "sha256": "cd5404cdd45e55ac545c596104cd9b0778a49dae44fcd7b34150e22e147deb85",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Твой рюкзак здесь, на стуле.": {
+        "text": "Твой рюкзак здесь, на стуле.",
+        "file": "audio/sentences/dialogue/ru/e4cc4b5ca9ccaf7c.mp3",
+        "sha256": "c55fb910a67408cce81b2093a911913668b99b4094ca45a9a5a29b8ea0919198",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Туалет там, справа.": {
+        "text": "Туалет там, справа.",
+        "file": "audio/sentences/dialogue/ru/d2da8f8a38561ca2.mp3",
+        "sha256": "67abbf9121a6f001375d9b8216d31da3dbb99ecb5e50bc15db4ff9b9e432f143",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Ты понимаешь?": {
+        "text": "Ты понимаешь?",
+        "file": "audio/sentences/dialogue/ru/66cd268eea7348b4.mp3",
+        "sha256": "0155ef4d9e92f1cb37dd9ff3ae4ee4324c814aba9f555edad8b7046a1749c6f3",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Ты хочешь молоко?": {
+        "text": "Ты хочешь молоко?",
+        "file": "audio/sentences/dialogue/ru/1251df776768cf9f.mp3",
+        "sha256": "53444190dcd1474b274f42640777a14461b6e459f5ffa79545c2f495afe990ee",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Ты хочешь яблоко?": {
+        "text": "Ты хочешь яблоко?",
+        "file": "audio/sentences/dialogue/ru/8af3cb4f34106763.mp3",
+        "sha256": "981c9ecd99e5f8b133bbecc998125094465e74d3a0d8483a34e9629615a45c07",
+        "provider": "gtts",
+        "reused": false
+      },
+      "У меня два яблока.": {
+        "text": "У меня два яблока.",
+        "file": "audio/sentences/dialogue/ru/68fc7dd97db6cdee.mp3",
+        "sha256": "7d215a83255983b571aef8e9860602a9137cc1494c1c97e0adfe621295d62dd6",
+        "provider": "gtts",
+        "reused": false
+      },
+      "У меня одно яблоко.": {
+        "text": "У меня одно яблоко.",
+        "file": "audio/sentences/dialogue/ru/def420bbe4d3d0a3.mp3",
+        "sha256": "861d62fb2b81b328765dd53a940f942d563a932e22434f6e8a823c75179730e6",
+        "provider": "gtts",
+        "reused": false
+      },
+      "У меня пять яблок.": {
+        "text": "У меня пять яблок.",
+        "file": "audio/sentences/dialogue/ru/2ba5ab5e398ff6c4.mp3",
+        "sha256": "483fb88e7c616299eca0dc4d8e603a538fc9869ae0022b4a07f768e3931c6b8c",
+        "provider": "gtts",
+        "reused": false
+      },
+      "У меня три яблока.": {
+        "text": "У меня три яблока.",
+        "file": "audio/sentences/dialogue/ru/786a59521786b2af.mp3",
+        "sha256": "7b6610fa598211873d6ea920af47eb5b934e75d71df2a5c26a0b3d2d7cdc3af1",
+        "provider": "gtts",
+        "reused": false
+      },
+      "У меня шесть яблок.": {
+        "text": "У меня шесть яблок.",
+        "file": "audio/sentences/dialogue/ru/989c4b9cfd27c60c.mp3",
+        "sha256": "a29d0e7966efbe79530000a9c1e6f6453153736d16ca4e27315ad7714f2d145e",
+        "provider": "gtts",
+        "reused": false
+      },
+      "У тебя всё хорошо?": {
+        "text": "У тебя всё хорошо?",
+        "file": "audio/sentences/dialogue/ru/494fa06592a6a577.mp3",
+        "sha256": "7a41ecb0ddd9181b206c9a72378b8fadf836a5ec32d3db71b74e0f6b2d5c39ac",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Школа там, справа.": {
+        "text": "Школа там, справа.",
+        "file": "audio/sentences/dialogue/ru/b04fc134c2d97901.mp3",
+        "sha256": "452797d7048d4c5b7861166e19c78720b3dfb848e92ebbdde27a5d00f39e91b3",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Я люблю яблоки.": {
+        "text": "Я люблю яблоки.",
+        "file": "audio/sentences/dialogue/ru/fefe69f9775e66ff.mp3",
+        "sha256": "2310b76aecff0e1f757c0901533df46f5bbc55084b6bd7fdefe276d198903ffd",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Я не могу найти свою книгу.": {
+        "text": "Я не могу найти свою книгу.",
+        "file": "audio/sentences/dialogue/ru/5b80e43a97252c67.mp3",
+        "sha256": "e09a1bf5bc68a0e702b0777038855cb520484eca5071fe8a97a175d77e224b89",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Я не могу найти свою ручку.": {
+        "text": "Я не могу найти свою ручку.",
+        "file": "audio/sentences/dialogue/ru/101b6c6680212fa7.mp3",
+        "sha256": "bf8041f85946b60eac94d649c0d813ed303f1545e391c835bc1bfcb4e206b861",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Я не понимаю. Говорите медленнее, пожалуйста.": {
+        "text": "Я не понимаю. Говорите медленнее, пожалуйста.",
+        "file": "audio/sentences/dialogue/ru/6ce67e4a5b526ed3.mp3",
+        "sha256": "10f47f3ef178ac348ff2c5d425464c221bff53c88b14380642f5743bdb7c5ab3",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Я не понимаю. Повторите, пожалуйста.": {
+        "text": "Я не понимаю. Повторите, пожалуйста.",
+        "file": "audio/sentences/dialogue/ru/408ad42475ae9b64.mp3",
+        "sha256": "8db6704e6e3d2a29c56b7ddc0d88dc34418901ee3309eddb5e0e8c6367232352",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Я плохо себя чувствую. Мне нужна помощь.": {
+        "text": "Я плохо себя чувствую. Мне нужна помощь.",
+        "file": "audio/sentences/dialogue/ru/b4e4d2cd57ca63ec.mp3",
+        "sha256": "b0d83de5d1f4455d81a3d7e7d65d5341b8a0db2a4ae0c5a494b324847b40d7ab",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Я плохо себя чувствую. Мне нужно позвонить маме.": {
+        "text": "Я плохо себя чувствую. Мне нужно позвонить маме.",
+        "file": "audio/sentences/dialogue/ru/962f36b2c5a62d60.mp3",
+        "sha256": "267f764daf480cc2433f60ec889d684ed123c189b33fbb711c71bedcf87f06bb",
+        "provider": "gtts",
+        "reused": false
+      },
+      "Я хочу хлеб и яблоко.": {
+        "text": "Я хочу хлеб и яблоко.",
+        "file": "audio/sentences/dialogue/ru/fba290fabf6733ec.mp3",
+        "sha256": "f96dc508e36ec8a8487b6d5ebf5b52e0cb42aab748db426f32fd1098d0b02757",
+        "provider": "gtts",
+        "reused": false
+      }
+    },
+    "en-ja": {
+      "ううん、何でもないよ。": {
+        "text": "ううん、何でもないよ。",
+        "file": "audio/sentences/dialogue/ja/1af40c6ae605a62d.mp3",
+        "sha256": "54c8642398b74de27ac98cc5facf03e99dab684e085571dd65333997a36170f1",
+        "provider": "gtts",
+        "reused": false
+      },
+      "ううん、駅で友達と会うよ。": {
+        "text": "ううん、駅で友達と会うよ。",
+        "file": "audio/sentences/dialogue/ja/15c9770b1d875526.mp3",
+        "sha256": "754d5f3f8b56a0c5fb2ba58e81f0184c3e7600b18c30c40e516dbee62163140e",
+        "provider": "gtts",
+        "reused": false
+      },
+      "うん、ここで待つよ。": {
+        "text": "うん、ここで待つよ。",
+        "file": "audio/sentences/dialogue/ja/80e26fa8692acaa1.mp3",
+        "sha256": "b156dd948e360820f91510d28d093ee7a2083d31cbb1b655b4ec32e4616fbb99",
+        "provider": "gtts",
+        "reused": false
+      },
+      "うん、もう大丈夫だよ。": {
+        "text": "うん、もう大丈夫だよ。",
+        "file": "audio/sentences/dialogue/ja/1282572b13e8875e.mp3",
+        "sha256": "eaaf9e235a3b8ea9dfbdefa3de5c8570a6c5ec6b90d237d194219a13ea622b13",
+        "provider": "gtts",
+        "reused": false
+      },
+      "うん、大丈夫だよ。": {
+        "text": "うん、大丈夫だよ。",
+        "file": "audio/sentences/dialogue/ja/c9717a09bf297303.mp3",
+        "sha256": "5ef44a652f78d7668d88b07742899b423ce431fed47d192e6ee5734a03ad5017",
+        "provider": "gtts",
+        "reused": false
+      },
+      "お茶、飲む？": {
+        "text": "お茶、飲む？",
+        "file": "audio/sentences/dialogue/ja/4503f107cf2a01b6.mp3",
+        "sha256": "af337e8c5645af35a932e7d37c6a1141cc3d2183d5e09fdd3e1ae1eabd901cc0",
+        "provider": "gtts",
+        "reused": false
+      },
+      "ここで待ってください。": {
+        "text": "ここで待ってください。",
+        "file": "audio/sentences/dialogue/ja/3ea95e0606625143.mp3",
+        "sha256": "86bee6e7158578beff421d912a5337c2063ebcf5f4a0c9be98618e3eac9aa023",
+        "provider": "gtts",
+        "reused": false
+      },
+      "こっちにあるよ。": {
+        "text": "こっちにあるよ。",
+        "file": "audio/sentences/dialogue/ja/185eded753f80103.mp3",
+        "sha256": "a1e56f9d6b93e26cb08e94b67288b19d57785c41720a9b21ae9669d1f0c74e53",
+        "provider": "gtts",
+        "reused": false
+      },
+      "こっちに来て。": {
+        "text": "こっちに来て。",
+        "file": "audio/sentences/dialogue/ja/65b460ebd32125be.mp3",
+        "sha256": "e2f3321f44c15898f86bd53065897dd3f73e880558a3bab551416739fb69538b",
+        "provider": "gtts",
+        "reused": false
+      },
+      "こっちに来ないで！": {
+        "text": "こっちに来ないで！",
+        "file": "audio/sentences/dialogue/ja/5e730401d0bd0d57.mp3",
+        "sha256": "9318d3dd356d67be4c2d4d694fd1c558dbe73702eb89a9124450a14e152a1185",
+        "provider": "gtts",
+        "reused": false
+      },
+      "これ、見て。": {
+        "text": "これ、見て。",
+        "file": "audio/sentences/dialogue/ja/6cd16f2bdde74e57.mp3",
+        "sha256": "5960cc4d734c044ee13854c963a278a2d2d5d7edfaa212ebef0c13cb73405ffa",
+        "provider": "gtts",
+        "reused": false
+      },
+      "ちょっと待って。水が飲みたい。": {
+        "text": "ちょっと待って。水が飲みたい。",
+        "file": "audio/sentences/dialogue/ja/4d2ce03673759a82.mp3",
+        "sha256": "aae726b33fa16fff0b9ab228e200cbc806213dc4773dd5873b3c49b3999df782",
+        "provider": "gtts",
+        "reused": false
+      },
+      "ちょっと待って！": {
+        "text": "ちょっと待って！",
+        "file": "audio/sentences/dialogue/ja/917f705d8853aa32.mp3",
+        "sha256": "ce2c3972c1aca3c4189b8359b82307873fdd6eef8dd67ea74debcfc15f5697d8",
+        "provider": "gtts",
+        "reused": false
+      },
+      "どうしたの？何かあった？": {
+        "text": "どうしたの？何かあった？",
+        "file": "audio/sentences/dialogue/ja/d37a9a3e82515d73.mp3",
+        "sha256": "db601c077369c8d400e7c0a1ddd1d2d9d7ee5c5d800982f52e2c498265414e70",
+        "provider": "gtts",
+        "reused": false
+      },
+      "どこに行くの？": {
+        "text": "どこに行くの？",
+        "file": "audio/sentences/dialogue/ja/0d4570958b706daf.mp3",
+        "sha256": "00ca7f950c8da17d172b872004286479f8bcb5570b2581fe622f93c26e9d3e29",
+        "provider": "gtts",
+        "reused": false
+      },
+      "まだ学校にいるよ。": {
+        "text": "まだ学校にいるよ。",
+        "file": "audio/sentences/dialogue/ja/18effb08ca47417c.mp3",
+        "sha256": "f1541eb6a88dfec46108a9cd6a89877221f2f2e303bbc2cee2f0770f404a7eef",
+        "provider": "gtts",
+        "reused": false
+      },
+      "まだ学校にいるよ。駅で待って。": {
+        "text": "まだ学校にいるよ。駅で待って。",
+        "file": "audio/sentences/dialogue/ja/6dfd7f2a9fd1329f.mp3",
+        "sha256": "ec3ccc8594f85c65ec12220cc168343e296350658f753a2a77aaca3ccc03f08b",
+        "provider": "gtts",
+        "reused": false
+      },
+      "まだ駅にいるの？": {
+        "text": "まだ駅にいるの？",
+        "file": "audio/sentences/dialogue/ja/95cc65173d6c8106.mp3",
+        "sha256": "0f72f86c457475100ce8e100ed77810ed701fb9f3b729e13a3996883acefd5e0",
+        "provider": "gtts",
+        "reused": false
+      },
+      "もう一回ゆっくり言って。": {
+        "text": "もう一回ゆっくり言って。",
+        "file": "audio/sentences/dialogue/ja/be4b417f77272c19.mp3",
+        "sha256": "2711e540b2252f13505b84ec60408ff75491180b151e0000be163ee77cdb6488",
+        "provider": "gtts",
+        "reused": false
+      },
+      "もう一回言って。": {
+        "text": "もう一回言って。",
+        "file": "audio/sentences/dialogue/ja/6bf3cdc1abde8a76.mp3",
+        "sha256": "fc536c3da991087476dec77a5128ae0fa4796018005815095e6369d2037ac49c",
+        "provider": "gtts",
+        "reused": false
+      },
+      "もう大丈夫？": {
+        "text": "もう大丈夫？",
+        "file": "audio/sentences/dialogue/ja/c31026219e1bbfe6.mp3",
+        "sha256": "74256dc48c9548f6365c264dde743496ec7f943c6eb8e7e5d224310c36facf04",
+        "provider": "gtts",
+        "reused": false
+      },
+      "もう帰るの？": {
+        "text": "もう帰るの？",
+        "file": "audio/sentences/dialogue/ja/a4cc9b7f359020e8.mp3",
+        "sha256": "c32874c3e4d3079e8a574136e7586a3c9d8b2d8de15d3489dde20f74dd91a388",
+        "provider": "gtts",
+        "reused": false
+      },
+      "ゆっくり言って。": {
+        "text": "ゆっくり言って。",
+        "file": "audio/sentences/dialogue/ja/b6f316239a6487c7.mp3",
+        "sha256": "6487aa17ae02aae36b128cf8b6e1781740d9a40e7979a15005f055187a023dbb",
+        "provider": "gtts",
+        "reused": false
+      },
+      "パンが食べたい。": {
+        "text": "パンが食べたい。",
+        "file": "audio/sentences/dialogue/ja/e38a25c301d31716.mp3",
+        "sha256": "1d7b2666684d342470ca79526a5f032a499d34db43ddd0e3b54a7fde1b780a82",
+        "provider": "gtts",
+        "reused": false
+      },
+      "一人で行かないで。": {
+        "text": "一人で行かないで。",
+        "file": "audio/sentences/dialogue/ja/0c61f32d3c02f88f.mp3",
+        "sha256": "a5562771e364e8f4ea8f82fcc1e6967b91f082be3d084b6ba145262d92596930",
+        "provider": "gtts",
+        "reused": false
+      },
+      "一緒に学校に行こう。": {
+        "text": "一緒に学校に行こう。",
+        "file": "audio/sentences/dialogue/ja/593f1bcf114cdc11.mp3",
+        "sha256": "56ddccfbed72803ef89309cd001d3f6bce022f16bd71f34462ab6f246c435835",
+        "provider": "gtts",
+        "reused": false
+      },
+      "一緒に帰ろう。": {
+        "text": "一緒に帰ろう。",
+        "file": "audio/sentences/dialogue/ja/ff2e593e375104e7.mp3",
+        "sha256": "6e89c1f9b714994ed6bcf2dcb057d9090c72d9547fa7d641bb84003fb983aaf1",
+        "provider": "gtts",
+        "reused": false
+      },
+      "一緒に行かない？": {
+        "text": "一緒に行かない？",
+        "file": "audio/sentences/dialogue/ja/4d80eeeeb4d0fd06.mp3",
+        "sha256": "9aa1311a5d94bb35da74950285c131256ac5fa92f898f314e557c3f196d541bb",
+        "provider": "gtts",
+        "reused": false
+      },
+      "一緒に行こう。": {
+        "text": "一緒に行こう。",
+        "file": "audio/sentences/dialogue/ja/5c72021a899ae4ae.mp3",
+        "sha256": "0545bfda9d1eb55afdd8a3f154b2f26d6c6971d12ad890d6f7ea7f2fcde3ae37",
+        "provider": "gtts",
+        "reused": false
+      },
+      "一緒に食べない？": {
+        "text": "一緒に食べない？",
+        "file": "audio/sentences/dialogue/ja/35b476d2884f5482.mp3",
+        "sha256": "251c4b091af77dd230f264e0ba9317accc30c342acff3125df8751efab072a7e",
+        "provider": "gtts",
+        "reused": false
+      },
+      "一緒に駅に行かない？": {
+        "text": "一緒に駅に行かない？",
+        "file": "audio/sentences/dialogue/ja/f468c5755b1ad4c7.mp3",
+        "sha256": "f3c7d331452d9a90d05256eb42a8e679204434568291f3ad708d65ef69ad494a",
+        "provider": "gtts",
+        "reused": false
+      },
+      "三時に会おう。": {
+        "text": "三時に会おう。",
+        "file": "audio/sentences/dialogue/ja/4a0a01886c58faa2.mp3",
+        "sha256": "c2ed7b32c0032551370acbc28c99f66c95810de161203fef93c96512f72ec0fa",
+        "provider": "gtts",
+        "reused": false
+      },
+      "今、どこにいるの？": {
+        "text": "今、どこにいるの？",
+        "file": "audio/sentences/dialogue/ja/97be97c4dbfebc91.mp3",
+        "sha256": "c9ed434711ec2b532d84e94a52b78ffa85970b4b5f85d7a238bda771382f021e",
+        "provider": "gtts",
+        "reused": false
+      },
+      "今、何て言ったの？": {
+        "text": "今、何て言ったの？",
+        "file": "audio/sentences/dialogue/ja/aa501f76e3d4b9a4.mp3",
+        "sha256": "490941251656cb7d0a8a247b3ffddc33f580324f0dfc3423c933877f59797f8a",
+        "provider": "gtts",
+        "reused": false
+      },
+      "今、学校にいるの？": {
+        "text": "今、学校にいるの？",
+        "file": "audio/sentences/dialogue/ja/ce72f99fefd2ddc9.mp3",
+        "sha256": "e541d1c162c176672934096aeaa7b401046ded3cd272fc566d4175fdca931306",
+        "provider": "gtts",
+        "reused": false
+      },
+      "今から学校に行くの？": {
+        "text": "今から学校に行くの？",
+        "file": "audio/sentences/dialogue/ja/d342faca034b29fa.mp3",
+        "sha256": "eb6a9c524491f5cd2ec94e94803dd9019ef83ca7a44987a97921abe6254e3d50",
+        "provider": "gtts",
+        "reused": false
+      },
+      "今から帰るよ。": {
+        "text": "今から帰るよ。",
+        "file": "audio/sentences/dialogue/ja/d74260465b3fc055.mp3",
+        "sha256": "9368a72b8bcc13718ff02642c0adac50c46e9dc4d902d0faeaee00b6da1e141c",
+        "provider": "gtts",
+        "reused": false
+      },
+      "何か見たの？": {
+        "text": "何か見たの？",
+        "file": "audio/sentences/dialogue/ja/e07c30c74ae52629.mp3",
+        "sha256": "3bdb2795178033b3900aae8704ca742f139da82c096d38848bc3a29ee3c131a5",
+        "provider": "gtts",
+        "reused": false
+      },
+      "何が食べたい？": {
+        "text": "何が食べたい？",
+        "file": "audio/sentences/dialogue/ja/256d234b1dda7a1f.mp3",
+        "sha256": "e6296c3716184eeebd399fab06acb1594e092c9358d2adecd92d5f66373773f1",
+        "provider": "gtts",
+        "reused": false
+      },
+      "何が飲みたい？": {
+        "text": "何が飲みたい？",
+        "file": "audio/sentences/dialogue/ja/b9da5669ad8e628c.mp3",
+        "sha256": "fd1f0c53d2419714396913b67e7cd01efcc788f766c046c421b653a0ff4a384c",
+        "provider": "gtts",
+        "reused": false
+      },
+      "何もなかったよ。": {
+        "text": "何もなかったよ。",
+        "file": "audio/sentences/dialogue/ja/d7a0b1adb92d5eb2.mp3",
+        "sha256": "a87cd7ff57f3d71d5ca1699dde4c86836029511521994be05a20b3bf09654598",
+        "provider": "gtts",
+        "reused": false
+      },
+      "何も見なかった。": {
+        "text": "何も見なかった。",
+        "file": "audio/sentences/dialogue/ja/a1754bc0a2d12c6a.mp3",
+        "sha256": "dc2b61446880d1c9f4d187131209600af6de08bb0ffe83d5249ec56695720d45",
+        "provider": "gtts",
+        "reused": false
+      },
+      "何を言ってるの？": {
+        "text": "何を言ってるの？",
+        "file": "audio/sentences/dialogue/ja/a67eefa0d8357955.mp3",
+        "sha256": "1f198a743e5326ee8c7fffd88d23712d8640e6b6f2172eb2a23aa31767a937ac",
+        "provider": "gtts",
+        "reused": false
+      },
+      "危ない！行かないで！": {
+        "text": "危ない！行かないで！",
+        "file": "audio/sentences/dialogue/ja/43477eee713eb5ce.mp3",
+        "sha256": "c18d8313482a6f559f6f990137611f874f972268094315608356dcf00beb0935",
+        "provider": "gtts",
+        "reused": false
+      },
+      "大丈夫。行かないよ。": {
+        "text": "大丈夫。行かないよ。",
+        "file": "audio/sentences/dialogue/ja/865e54c9eafe325b.mp3",
+        "sha256": "75d38c24515b2c9c4703dd3d4efda61d3b839a803ec13ee62ecc2201dacf873a",
+        "provider": "gtts",
+        "reused": false
+      },
+      "大丈夫だって言ったの。": {
+        "text": "大丈夫だって言ったの。",
+        "file": "audio/sentences/dialogue/ja/614828f0f56166c5.mp3",
+        "sha256": "f53129083ef8c49d410c3cae5e4141e2934708089802fdb8d4793b1a0f55e7e5",
+        "provider": "gtts",
+        "reused": false
+      },
+      "大丈夫ですか？": {
+        "text": "大丈夫ですか？",
+        "file": "audio/sentences/dialogue/ja/4bfc48a77291ee72.mp3",
+        "sha256": "5b23f7b323b16ab5a9abfd7beebca539f9436a86535b4f4acb723a95ec868707",
+        "provider": "gtts",
+        "reused": false
+      },
+      "学校に行くよ。": {
+        "text": "学校に行くよ。",
+        "file": "audio/sentences/dialogue/ja/85ff24dc79652c31.mp3",
+        "sha256": "44239d9a95dbf0154ebaf397710088c30551351a194e661d65b7659275b29b85",
+        "provider": "gtts",
+        "reused": false
+      },
+      "明日、三時に駅で会おう。": {
+        "text": "明日、三時に駅で会おう。",
+        "file": "audio/sentences/dialogue/ja/a4c6b162ed6d14bf.mp3",
+        "sha256": "7cde753892606ecb1247587ac14e0d3b8b5cbfaa59808fb841205b35d73cfff3",
+        "provider": "gtts",
+        "reused": false
+      },
+      "明日、何時に会う？": {
+        "text": "明日、何時に会う？",
+        "file": "audio/sentences/dialogue/ja/8fe8a708ed2a6057.mp3",
+        "sha256": "1d27d399c45f36e1abd1cc7cd41085f84d75458e9ac6ff0ccb52c749414c3679",
+        "provider": "gtts",
+        "reused": false
+      },
+      "明日、駅で会おう。": {
+        "text": "明日、駅で会おう。",
+        "file": "audio/sentences/dialogue/ja/38f08936e4f721f9.mp3",
+        "sha256": "66d831a5364ba56b3ffd011678ab851dd3bcd370c4287007115dd34db5f4e367",
+        "provider": "gtts",
+        "reused": false
+      },
+      "本当に大丈夫だよ。": {
+        "text": "本当に大丈夫だよ。",
+        "file": "audio/sentences/dialogue/ja/92d53c9f138bf546.mp3",
+        "sha256": "951847aeed0370edeaf688f10d3f82702f87d1cc94cd7c25dd5597d930e53278",
+        "provider": "gtts",
+        "reused": false
+      },
+      "本当に大丈夫？": {
+        "text": "本当に大丈夫？",
+        "file": "audio/sentences/dialogue/ja/0fd4c3957a9e439c.mp3",
+        "sha256": "ec0baed3148ca7928a41bb60f0d3b44135603de98e237d9cccd8eba7c56ad055",
+        "provider": "gtts",
+        "reused": false
+      },
+      "本当に見たの？": {
+        "text": "本当に見たの？",
+        "file": "audio/sentences/dialogue/ja/1e9040e1e47b2e3e.mp3",
+        "sha256": "115a91698dc830e303868d12c80bc7d35d6e9188861a37e852bf18b361f7c3cb",
+        "provider": "gtts",
+        "reused": false
+      },
+      "水が飲みたい。": {
+        "text": "水が飲みたい。",
+        "file": "audio/sentences/dialogue/ja/506b46924b7a8c00.mp3",
+        "sha256": "ff0d3ef9154b82067a1442f120dae11000969a60c8d649311711749d10ab9339",
+        "provider": "gtts",
+        "reused": false
+      },
+      "私のかばん、どこにあるの？": {
+        "text": "私のかばん、どこにあるの？",
+        "file": "audio/sentences/dialogue/ja/e8055e45cbd87ffb.mp3",
+        "sha256": "a3b962ff92c5f43a99a31d743dcc66844d048a0290fa39d45b58ecc2c607663c",
+        "provider": "gtts",
+        "reused": false
+      },
+      "私のかばんは駅にあるよ。": {
+        "text": "私のかばんは駅にあるよ。",
+        "file": "audio/sentences/dialogue/ja/60c9e22c02264e93.mp3",
+        "sha256": "034b3915dc012d53444c87435d6f9c84d34738a42cf54d8de9ea2510de4fa7ca",
+        "provider": "gtts",
+        "reused": false
+      },
+      "誰か、助けて！": {
+        "text": "誰か、助けて！",
+        "file": "audio/sentences/dialogue/ja/c788d390a3507caf.mp3",
+        "sha256": "bf7c10d38ae64dda9f753fcba380524ab7fdab94b2cecf2c77a89b237c98865c",
+        "provider": "gtts",
+        "reused": false
+      },
+      "駅で待って。": {
+        "text": "駅で待って。",
+        "file": "audio/sentences/dialogue/ja/66254d594f9df394.mp3",
+        "sha256": "d7da670fa21dfe81e865034466e09575484d131d40211ec81f48dc1a3e7dd4cc",
+        "provider": "gtts",
+        "reused": false
+      },
+      "駅にいるよ。": {
+        "text": "駅にいるよ。",
+        "file": "audio/sentences/dialogue/ja/7290c7d79e24cd38.mp3",
+        "sha256": "ee8485a9ea61f3ca6e12145abdb8319bb62addb02509081168dbbfc86791f6f9",
+        "provider": "gtts",
+        "reused": false
+      }
+    }
+  }
+}

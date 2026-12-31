@@ -99,9 +99,12 @@
     function conversationTile(language,text,onError) {
       return player.play('sentence:'+text,language,text,onError);
     }
+    function conversationLine(language,text,onError) {
+      return player.playToEnd('dialogue:'+text,language,text,onError);
+    }
     function stopConversation() { player.stop(); }
     $('question-replay').addEventListener('click', replay);
-    return {localize, question, option, selected, correct, reset, writingWord, writingReading, conversationTile, stopConversation};
+    return {localize, question, option, selected, correct, reset, writingWord, writingReading, conversationTile, conversationLine, stopConversation};
   }
   const api = {create};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

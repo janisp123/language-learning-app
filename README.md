@@ -16,7 +16,7 @@ Choose **English → Russian · Basic 100**, then **Build Russian sentences**. A
 
 Choose **English → Japanese · Basic 100**, then **Practise anime dialogue**. Practise everyday exchanges between friends. Listen for short forms, missing particles and changes of tone. The examples distinguish a casual request from one addressed to a stranger.
 
-Each of the ten conversations gives you a model, two lines to assemble and two more to say from memory. Say your answer before revealing the example. There can be several good ways to say the same thing. Try answering the other speaker, then switch roles. The app does not record you. New lines can play if a local voice is available for that language. The original quizzes keep their recorded audio.
+Each of the ten conversations gives you a model, two lines to assemble and two more to say from memory. Say your answer before revealing the example. There can be several good ways to say the same thing. Try answering the other speaker, then switch roles. The app does not record you. Every model and example line has its own recorded Google pronunciation; no local voice is required for the active conversations. The original quizzes keep their recorded audio.
 
 ## What works today
 
