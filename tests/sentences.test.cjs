@@ -11,7 +11,7 @@ test('both Basic courses have ten dialogues with new prompts, meaningful choices
   for (const [direction, {units, audience}] of Object.entries(packs)) {
     const japanese = direction === 'en-ja';
     const clips = audio.clips[direction.split('-')[1]];
-    const used = new Set();
+    const used = new Set(), full = new Set();
     assert.equal(audience, 'basic');
     assert.equal(units.length, 10);
     assert.deepEqual(units, require('../content/sentences/' + direction + '.json'));
@@ -19,6 +19,9 @@ test('both Basic courses have ten dialogues with new prompts, meaningful choices
       assert.equal(items.length, 6);
       assert.equal(new Set(items.map(item => item[1].replaceAll('|', ''))).size, 6);
       for (const item of items) {
+        const line=item[1].split('|').join(japanese?'':' ');full.add('dialogue:'+line);
+        assert.equal(clips['dialogue:'+line]?.text,line);
+        assert.match(clips['dialogue:'+line].src,/^data:audio\/mpeg;base64,/);
         assert.match(item[1], japanese ? /[ぁ-んァ-ヺ一-龯]/u : /[а-яё]/iu);
         if (japanese) {
           assert.doesNotMatch(item[1], /[a-z]/i);
@@ -42,6 +45,7 @@ test('both Basic courses have ten dialogues with new prompts, meaningful choices
       }
     }
     assert.deepEqual(Object.keys(clips).filter(id=>id.startsWith('sentence:')).sort(),[...used].sort());
+    assert.equal(full.size,60);assert.deepEqual(Object.keys(clips).filter(id=>id.startsWith('dialogue:')).sort(),[...full].sort());
   }
 });
 
@@ -84,9 +88,10 @@ test('a learner can build, recall and return to the exact quiz in both courses',
       assert.equal(await page.locator('#course-selection').inputValue(),audience);
       await page.click('#speak-start');
       await page.click('.speech-model button');
-      assert.deepEqual(await page.evaluate(() => window.spoken),
-        pair === 'en-ru' ? [units[0].items[0][1].replaceAll('|', ' ')] : []);
-      if (pair === 'en-ja') assert.match(await page.textContent('#speak-status'), /No local voice/);
+      const first=units[0].items[0][1].split('|').join(pair==='en-ja'?'':' ');
+      assert.deepEqual(await page.evaluate(() => window.spoken), []);
+      assert.equal(await page.locator('#audio-media').getAttribute('src'),audio.clips[pair.split('-')[1]]['dialogue:'+first].src);
+      assert.match(await page.textContent('#speak-status'), /Recording unavailable/);
       const scenes = await page.evaluate(({units, pair}) => {
         const $ = sel => document.querySelector(sel);
         const check = (v, label) => { if (!v) throw new Error(label); };

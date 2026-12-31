@@ -9,7 +9,7 @@ from focused_loader import load_focused_content
 
 from active_courses import ACTIVE_COURSES, project_active
 from writing_loader import load_writing
-from sentence_audio import add_sentence_audio
+from sentence_audio import add_sentence_audio, add_dialogue_audio
 
 def load_sentences(root: Path, focused):
     """Keep the speaking activities separate from scored questions and recording IDs."""
@@ -92,6 +92,7 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
         for pack in sentence_packs.values():pack["audience"]="basic"
     if not archive_review:
         add_sentence_audio(root, sentence_packs, audio, source_for_clip=source_for_clip)
+        add_dialogue_audio(root, sentence_packs, audio, source_for_clip=source_for_clip)
     practice = json.dumps(sentence_packs, ensure_ascii=False, separators=(',', ':'))
     html = html.replace('<!--SENTENCES-->', practice.replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026'))
     module = (root/'web/sentences.js').read_text(encoding='utf-8')
