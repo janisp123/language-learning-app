@@ -6,9 +6,9 @@ ACTIVE_COURSES = {d:'basic' for d in ('en-ru','en-ja','lv-en','lv-ru','ru-lv','r
 LANGUAGES=('en','lv','ru','ja')
 ROOT=Path(__file__).resolve().parents[1]
 
-def project_active(legacy, focused):
+def project_active(legacy, focused, *, root=ROOT):
     require(focused is not None, 'active focused archive missing')
-    data=read_module(ROOT/'content','basic100.json');require(data.get('schemaVersion')==1,'unsupported Basic curriculum schema');rows=data['rows']
+    data=read_module(root/'content','basic100.json');require(data.get('schemaVersion')==1,'unsupported Basic curriculum schema');rows=data['rows']
     require(len(rows)==100 and len({p['id'] for p in rows})==100,'Basic 100 requires exactly 100 unique concepts')
     archive={p['id']:p for p in legacy['phrases']+focused['extensions']}
     for row in rows:
