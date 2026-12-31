@@ -6,7 +6,9 @@ test('built active allowlist includes only exact existing 100-item courses with 
  const E=require('../core/engine.js'),S=require('../core/course-selection.js');
  assert.throws(()=>S.select(legacy,focused,'adults','en-ru'));assert.throws(()=>S.select(legacy,focused,'kids','en-ja'));for(const disabled of ['en-lv','lv-en','lv-ru','ru-en','ru-lv'])assert.throws(()=>S.select(legacy,focused,'basic',disabled));
  assert.deepEqual(Object.keys(data('writing-data').targets).sort(),['ja','ru']);assert.ok(legacy.phrases.every(p=>!Object.hasOwn(p,'lv')));
- const required={en:new Set(),ru:new Set(),ja:new Set()};const canonical=require('../content/basic100.json').rows.map(p=>p.id);
+ const required={en:new Set(),ru:new Set(),ja:new Set()};const rows=require('../content/basic100.json').rows, canonical=rows.map(p=>p.id);
+ const first=rows.slice(0,12);assert.deepEqual(first.map(p=>p.en),['yes','no','here','there','I','you','mom','dad','son','brother (older)','school','teacher']);
+ const writing=data('writing-data');for(const lang of ['ru','ja'])for(const row of first){assert.equal(writing.targets[lang].entries[row.id].text,row[lang]);assert.equal(audio.clips[lang][row.id].text,row[lang]);}for(const row of first)assert.equal(audio.clips.en[row.id].text,row.en);
  for(const [direction,preset] of Object.entries(active)){
   const course=E.validateCourse(S.select(legacy,focused,preset,direction));const prompts=course.lessons.flatMap(l=>l.prompts);
   assert.equal(course.lessons.length,10);assert.equal(prompts.length,100);assert.equal(new Set(prompts.map(p=>p.phraseId)).size,100);assert.deepEqual(prompts.map(p=>p.phraseId),canonical);

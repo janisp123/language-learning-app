@@ -51,9 +51,9 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
         audio=load_active_course_audio(root,course,focused,required,source_for_clip=source_for_clip)
         active=ACTIVE_COURSES;default_direction=next(iter(active))
         locales={'en':locales['en']}
-        titles=['Getting started','Questions & time','Directions','Useful instructions','Needs','Everyday things','Greetings','Understanding','Numbers','Essentials']
+        titles=['Family & basics','People & school','Questions & actions','Instructions','Needs','Everyday things','Greetings','Questions & directions','Time & numbers','More essentials']
         locales['en']['static']['course-basic']='Basic 100'
-        locales['en']['static']['badge']='Basic 100 · 0.6.0'
+        locales['en']['static']['badge']='Basic 100 · 0.6.1'
         locales['en']['focusedLessons'].update({f'basic100-{i+1:02d}':title for i,title in enumerate(titles)})
     default_source = default_direction.split('-')[0]
     default_ui = locales[default_source]

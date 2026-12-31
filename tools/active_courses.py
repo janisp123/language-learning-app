@@ -21,5 +21,5 @@ def project_active(legacy, focused, *, root=ROOT):
         group=rows[offset:offset+10];blocks.append({'id':f'basic100-{offset//10+1:02d}','prompts':[{'id':f'basic100-prompt-{offset+i+1:03d}','conceptId':row['id'],'distractorIds':[group[(i+j)%10]['id'] for j in (1,3,5)]} for i,row in enumerate(group)]})
     ids={p['id'] for p in rows};required={l:ids.copy() for l in LANGUAGES}
     source={**legacy,'languages':list(LANGUAGES),'directions':list(ACTIVE_COURSES),'defaultDirection':next(iter(ACTIVE_COURSES)),'phrases':[{k:p[k] for k in ('id',*LANGUAGES)} for p in rows],'lessons':[]}
-    pack={**focused,'contentVersion':'basic100-2026-12-31','defaultAudience':'basic','courses':{'basic':{'id':'basic','audience':'basic','blocks':blocks}},'extensions':[],'activeDirections':ACTIVE_COURSES}
+    pack={**focused,'contentVersion':'basic100-2026-12-31-family','defaultAudience':'basic','courses':{'basic':{'id':'basic','audience':'basic','blocks':blocks}},'extensions':[],'activeDirections':ACTIVE_COURSES}
     return source,pack,required

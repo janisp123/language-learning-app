@@ -4,7 +4,7 @@
 
 Two active directions share one practical Basic 100 curriculum: English to Russian or Japanese. The same 100 concepts and order apply to both. Older course definitions and recordings remain archived. Free to try in a browser, with pronunciation and no account or installation.
 
-**Source review build 0.6.0.** Publication is verified separately. The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
+**Source review build 0.6.1.** Publication is verified separately. The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
 
 I'm Janis. I wanted a simple way to practise useful everyday words and phrases, and a chance to see how far an idea could go with AI assistance. I use ChatGPT and Codex to help turn requirements into code, tests and working applications. This is a hobby project: I enjoy experimenting, checking the results and learning as I build.
 
@@ -20,7 +20,7 @@ Each of the ten conversations gives you a model, two lines to assemble and two m
 
 ## What works today
 
-- Two selectable learning directions share 100 items in ten short lessons, beginning with yes, no, here and there.
+- Two selectable learning directions share 100 items in ten short lessons, beginning with yes, no, here, there, I, you, mom, dad, son, brother (older), school and teacher.
 - The former Full 510-item bank and the superseded curriculum remains in source/history, not normal selection, publication or routine updates. Stable IDs and existing recordings are unchanged.
 - Prompts and interface follow the course source language. Japanese answers use standard Japanese script.
 - Recorded pronunciation for every item and answer choice in both directions. The current prompt attempts playback automatically; its speaker replays it if autoplay is blocked. Each answer has its own speaker, which plays without submitting an answer.

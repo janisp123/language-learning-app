@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "basic100-2026-12-31",
+  "contentVersion": "basic100-2026-12-31-family",
   "provenance": "Existing project Google Translate TTS (gTTS-compatible personal learning workflow); exact text clips shared across routes. Original audio archive retained. No blanket redistribution rights claimed.",
   "clips": {
     "en": {
@@ -78,13 +78,6 @@
         "text": "Stop!",
         "file": "audio/en/focus-s72.mp3",
         "sha256": "4fd4690d4901eb52807028cce7245754d4b34b4be2ca4301fca37a4d67950cfe",
-        "provider": "gtts",
-        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
-      },
-      "focus-s20": {
-        "text": "Please show me",
-        "file": "audio/en/focus-s20.mp3",
-        "sha256": "95a66ab1b437d65644fe3656995115acb67265e4770b13129b74b8395dddfbfc",
         "provider": "gtts",
         "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
@@ -389,13 +382,6 @@
         "provider": "gtts",
         "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
       },
-      "focus-s40": {
-        "text": "Enough, thank you",
-        "file": "audio/en/focus-s40.mp3",
-        "sha256": "0f115805c4448abd82ef2ac8b7de451b3d8732dd78c05f69ae73bba783c1a479",
-        "provider": "gtts",
-        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
-      },
       "focus-s73": {
         "text": "I don’t want that",
         "file": "audio/en/focus-s73.mp3",
@@ -570,24 +556,6 @@
         "sha256": "ae3602ce239462f7b0467e44146d0ec5da69f9ff5ee809f7143ebde23784065c",
         "provider": "gtts"
       },
-      "basic100-035": {
-        "text": "Follow me",
-        "file": "audio/basic100/en/basic100-035.mp3",
-        "sha256": "2fa7aafab0462a93c9fe72f4fd2146315ab263759b4eaadc8cdbbd0e9efa4221",
-        "provider": "gtts"
-      },
-      "basic100-037": {
-        "text": "Call me",
-        "file": "audio/basic100/en/basic100-037.mp3",
-        "sha256": "475cfecd1f7044528934198f458d09d4718b457882c03b2c703ab3de1be60500",
-        "provider": "gtts"
-      },
-      "basic100-040": {
-        "text": "Write it down, please",
-        "file": "audio/basic100/en/basic100-040.mp3",
-        "sha256": "90a5b959f4fbfa7e7bd2a516c4bc2027f2d17fe5188a64e6b22c50738e15bc6a",
-        "provider": "gtts"
-      },
       "basic100-041": {
         "text": "I need to go",
         "file": "audio/basic100/en/basic100-041.mp3",
@@ -665,6 +633,41 @@
         "file": "audio/basic100/en/basic100-094.mp3",
         "sha256": "35b9ea9dc597a1cfbc9d89640b6a9ba61f9363009ef62a48a35720ac0e97b8e0",
         "provider": "gtts"
+      },
+      "vocab-0042": {
+        "text": "school",
+        "file": "audio/en/vocab-0042.mp3",
+        "sha256": "4edeb492dce2ca830fcb20d3e785235756752dce10c77d138f6d4daeef865548",
+        "provider": "gtts",
+        "source": "Reused exact existing Google Translate recording."
+      },
+      "basic100-family-mom": {
+        "text": "mom",
+        "file": "audio/basic100/en/basic100-family-mom.mp3",
+        "sha256": "571ee4ee3db67e3b451b0d1a79d9aa54c32f6824dd7b6e39bb8dcde2f06e6a5f",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+      },
+      "basic100-family-dad": {
+        "text": "dad",
+        "file": "audio/basic100/en/basic100-family-dad.mp3",
+        "sha256": "1a8f0221a9ad2607da78bfa79634ccd68c7427cfc6ec15c10f68261495ba0e2e",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+      },
+      "basic100-family-son": {
+        "text": "son",
+        "file": "audio/basic100/en/basic100-family-son.mp3",
+        "sha256": "8e118441f5da461043a3642c24d3d272209e9246cbf5a6fa797c7ae0b9b4fdfa",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+      },
+      "basic100-family-brother": {
+        "text": "brother (older)",
+        "file": "audio/basic100/en/basic100-family-brother.mp3",
+        "sha256": "0715dbee4be069ae8c90371c8d9656beeee94b9ae4ff2f97fbd0995691c32188",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
       }
     },
     "lv": {
@@ -1402,12 +1405,6 @@
         "sha256": "44a45f44200f7177304eb2085de4e94cca9e28cedab78f0b2188a3da909b68d8",
         "provider": "gtts"
       },
-      "focus-s20": {
-        "text": "Покажите мне, пожалуйста",
-        "file": "audio/ru/focus-s20.mp3",
-        "sha256": "35c6f356fb384adfcb3919490837b9b35b522a656142a18a2b715580510c8739",
-        "provider": "gtts"
-      },
       "focus-s49": {
         "text": "Пойдём",
         "file": "audio/ru/focus-s49.mp3",
@@ -1708,12 +1705,6 @@
         "sha256": "6e3ff2161e70b3b510a7e7c2cb9d818794847b89abb4eaa129d081b4f361d16c",
         "provider": "gtts"
       },
-      "focus-s40": {
-        "text": "Хватит, спасибо",
-        "file": "audio/ru/focus-s40.mp3",
-        "sha256": "1c08236dbda139568881862824bae1df01071c50fb8f485f102b379feff0f3fe",
-        "provider": "gtts"
-      },
       "focus-s73": {
         "text": "Я этого не хочу",
         "file": "audio/ru/focus-s73.mp3",
@@ -1816,24 +1807,6 @@
         "sha256": "c4daa4c26dcc421269142f49132f216c70aae1a17a8b0386e5683df429f436e8",
         "provider": "gtts"
       },
-      "basic100-035": {
-        "text": "Идите за мной",
-        "file": "audio/basic100/ru/basic100-035.mp3",
-        "sha256": "bb2d312a52e1c444d05945240b8ff307a8efc0a831fffb56539c5d02eee2d363",
-        "provider": "gtts"
-      },
-      "basic100-037": {
-        "text": "Позвоните мне",
-        "file": "audio/basic100/ru/basic100-037.mp3",
-        "sha256": "249f8a37199b418dcf7f2ee81dc7137ed68b3964015da5b5392cbf42e645296b",
-        "provider": "gtts"
-      },
-      "basic100-040": {
-        "text": "Напишите это, пожалуйста",
-        "file": "audio/basic100/ru/basic100-040.mp3",
-        "sha256": "2f892cfa7f37a67957fd3a16e7e4136a4cebb4a4885cff07f2f18a86aa1bb2a1",
-        "provider": "gtts"
-      },
       "basic100-041": {
         "text": "Мне нужно идти",
         "file": "audio/basic100/ru/basic100-041.mp3",
@@ -1869,6 +1842,41 @@
         "file": "audio/basic100/ru/basic100-094.mp3",
         "sha256": "daba15dd51e1343a9e0b9d89708b7ba28314c3505a3146c0d2f92ca4ae5c973b",
         "provider": "gtts"
+      },
+      "basic100-family-brother": {
+        "text": "брат",
+        "file": "audio/ru/vocab-0020.mp3",
+        "sha256": "06b690bd2aedbaafef77341837ebf1507e538f1ae0ebe38a67b2ace54d72b456",
+        "provider": "gtts",
+        "source": "Reused exact existing Google Translate recording."
+      },
+      "vocab-0042": {
+        "text": "школа",
+        "file": "audio/ru/vocab-0042.mp3",
+        "sha256": "f98e6ba75cf2b3d546dc12859f6f73e7d3c08971493cd5d2a07c1e12336b8089",
+        "provider": "gtts",
+        "source": "Reused exact existing Google Translate recording."
+      },
+      "basic100-family-mom": {
+        "text": "мама",
+        "file": "audio/basic100/ru/basic100-family-mom.mp3",
+        "sha256": "a8bdfe2fd4dc1dafab2ed30fc196366e76a3d01d4b7999ef1bb0a7310beafe64",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+      },
+      "basic100-family-dad": {
+        "text": "папа",
+        "file": "audio/basic100/ru/basic100-family-dad.mp3",
+        "sha256": "09b7e42b506d49a45146f030c5a1065eda6341bb7c35d9774d12d7fa8e7ba1dc",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+      },
+      "basic100-family-son": {
+        "text": "сын",
+        "file": "audio/basic100/ru/basic100-family-son.mp3",
+        "sha256": "74896705a60ef6f85597daf46f21bbfedfdc6a439417887b0c35df3c2b59a09f",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
       }
     },
     "ja": {
@@ -2002,12 +2010,6 @@
         "text": "やめてください",
         "file": "audio/ja/focus-s72.mp3",
         "sha256": "39526b560cbe90ecb3035f076b6385419852e7dc2529b4f92d9e6cb1cdbe1a42",
-        "provider": "gtts"
-      },
-      "focus-s20": {
-        "text": "見せてください",
-        "file": "audio/ja/focus-s20.mp3",
-        "sha256": "ac92867c87010e04f5c210c29b9e2cd7e62468a8f9695163985644ea40fd6dda",
         "provider": "gtts"
       },
       "focus-s49": {
@@ -2292,12 +2294,6 @@
         "sha256": "f5cec7dc289b47e2d5e8f232318224abd5f620a3b3d69721ed5d8193b0d29e65",
         "provider": "gtts"
       },
-      "focus-s40": {
-        "text": "もう十分です",
-        "file": "audio/ja/focus-s40.mp3",
-        "sha256": "b2e524ac86bba063858460df9de35c735f589191d5e63a5462a6f98f99064529",
-        "provider": "gtts"
-      },
       "focus-s73": {
         "text": "それは欲しくないです",
         "file": "audio/ja/focus-s73.mp3",
@@ -2400,24 +2396,6 @@
         "sha256": "003c90f81f541e6a4c5657d77c49bd0c1467dbd902a94116fe27833a066959ce",
         "provider": "gtts"
       },
-      "basic100-035": {
-        "text": "ついて来てください",
-        "file": "audio/basic100/ja/basic100-035.mp3",
-        "sha256": "72e426bfac5a5c68782667721c7c2996d2d711fc132e175844d36e3e0d101c7e",
-        "provider": "gtts"
-      },
-      "basic100-037": {
-        "text": "電話してください",
-        "file": "audio/basic100/ja/basic100-037.mp3",
-        "sha256": "d1310d219c1448b77f40e7725ed464b858c8364f6ec3570d45e89d0805919f0f",
-        "provider": "gtts"
-      },
-      "basic100-040": {
-        "text": "書いてください",
-        "file": "audio/basic100/ja/basic100-040.mp3",
-        "sha256": "7b7630b7232526203fdc84d60de830949b987601d9f4b8ab3ce402d0f999972f",
-        "provider": "gtts"
-      },
       "basic100-041": {
         "text": "もう行かないといけません",
         "file": "audio/basic100/ja/basic100-041.mp3",
@@ -2471,6 +2449,41 @@
         "file": "audio/basic100/ja/basic100-094.mp3",
         "sha256": "cd792d8b729c995ec22881ec084b6f2c2d432f6a1661005220bc6fa226c942d5",
         "provider": "gtts"
+      },
+      "basic100-family-mom": {
+        "text": "お母さん",
+        "file": "audio/ja/focus-k02.mp3",
+        "sha256": "94b30ed65fdd030f882af511a5c83e4101e7e32d71128c0394efc57b09d87d81",
+        "provider": "gtts",
+        "source": "Reused exact existing Google Translate recording."
+      },
+      "basic100-family-dad": {
+        "text": "お父さん",
+        "file": "audio/ja/focus-k03.mp3",
+        "sha256": "6f2b6af9b09fbf074e674cff1a05bf1ebeb05d1f97efcc93f13914ec7c54e248",
+        "provider": "gtts",
+        "source": "Reused exact existing Google Translate recording."
+      },
+      "vocab-0042": {
+        "text": "学校",
+        "file": "audio/ja/vocab-0042.mp3",
+        "sha256": "67a4c3132a57183042ef285a127dd7f0c7cc179d2e5778a5db0838ae203fa1e9",
+        "provider": "gtts",
+        "source": "Reused exact existing Google Translate recording."
+      },
+      "basic100-family-son": {
+        "text": "息子",
+        "file": "audio/basic100/ja/basic100-family-son.mp3",
+        "sha256": "44c9c62ffa829284f4a57bbb30a4fb39a47331059feadf7f55e7c0e8336d681b",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+      },
+      "basic100-family-brother": {
+        "text": "兄",
+        "file": "audio/basic100/ja/basic100-family-brother.mp3",
+        "sha256": "aaa74eb516dfa2ed304b5079a6a23dff09b04e1733d01bf82955bf3f5544b193",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
       }
     }
   }

@@ -50,6 +50,49 @@
       "reading": "あなた"
     },
     {
+      "id": "basic100-family-mom",
+      "en": "mom",
+      "ru": "мама",
+      "ja": "お母さん",
+      "reading": "おかあさん"
+    },
+    {
+      "id": "basic100-family-dad",
+      "en": "dad",
+      "ru": "папа",
+      "ja": "お父さん",
+      "reading": "おとうさん"
+    },
+    {
+      "id": "basic100-family-son",
+      "en": "son",
+      "ru": "сын",
+      "ja": "息子",
+      "reading": "むすこ"
+    },
+    {
+      "id": "basic100-family-brother",
+      "en": "brother (older)",
+      "ru": "брат",
+      "ja": "兄",
+      "reading": "あに"
+    },
+    {
+      "id": "vocab-0042",
+      "en": "school",
+      "ru": "школа",
+      "ja": "学校",
+      "reading": "がっこう"
+    },
+    {
+      "id": "vocab-0068",
+      "en": "teacher",
+      "lv": "skolotājs",
+      "ru": "учитель",
+      "ja": "先生",
+      "reading": "せんせい"
+    },
+    {
       "id": "vocab-0112",
       "en": "man",
       "lv": "vīrietis",
@@ -72,14 +115,6 @@
       "ru": "Меня зовут Анна",
       "ja": "アンナです",
       "reading": "あんなです"
-    },
-    {
-      "id": "vocab-0068",
-      "en": "teacher",
-      "lv": "skolotājs",
-      "ru": "учитель",
-      "ja": "先生",
-      "reading": "せんせい"
     },
     {
       "id": "vocab-0086",
@@ -250,14 +285,6 @@
       "reading": "これおください"
     },
     {
-      "id": "focus-s20",
-      "en": "Please show me",
-      "lv": "Lūdzu, parādiet man",
-      "ru": "Покажите мне, пожалуйста",
-      "ja": "見せてください",
-      "reading": "みせてください"
-    },
-    {
       "id": "basic100-033",
       "en": "Open this",
       "lv": "Atveriet šo",
@@ -274,28 +301,12 @@
       "reading": "これおしめてください"
     },
     {
-      "id": "basic100-035",
-      "en": "Follow me",
-      "lv": "Sekojiet man",
-      "ru": "Идите за мной",
-      "ja": "ついて来てください",
-      "reading": "ついてきてください"
-    },
-    {
       "id": "focus-s49",
       "en": "Let’s go",
       "lv": "Ejam",
       "ru": "Пойдём",
       "ja": "行きましょう",
       "reading": "いきましょう"
-    },
-    {
-      "id": "basic100-037",
-      "en": "Call me",
-      "lv": "Piezvaniet man",
-      "ru": "Позвоните мне",
-      "ja": "電話してください",
-      "reading": "でんわしてください"
     },
     {
       "id": "focus-s15",
@@ -312,14 +323,6 @@
       "ru": "Повторите, пожалуйста",
       "ja": "もう一度お願いします",
       "reading": "もういちどおねがいします"
-    },
-    {
-      "id": "basic100-040",
-      "en": "Write it down, please",
-      "lv": "Lūdzu, pierakstiet to",
-      "ru": "Напишите это, пожалуйста",
-      "ja": "書いてください",
-      "reading": "かいてください"
     },
     {
       "id": "basic100-041",
@@ -736,14 +739,6 @@
       "ru": "Ещё, пожалуйста",
       "ja": "もう少しお願いします",
       "reading": "もうすこしおねがいします"
-    },
-    {
-      "id": "focus-s40",
-      "en": "Enough, thank you",
-      "lv": "Pietiek, paldies",
-      "ru": "Хватит, спасибо",
-      "ja": "もう十分です",
-      "reading": "もうじゅうぶんです"
     },
     {
       "id": "basic100-094",
