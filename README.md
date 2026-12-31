@@ -2,9 +2,9 @@
 
 **[Try the app](https://janisp123.github.io/language-learning-app/learn/)** · [Project website](https://janisp123.github.io/language-learning-app/)
 
-Two focused courses: **English → Russian for kids** and **English → Japanese for adults**, each 100 words and short expressions (80 common basics + 20 school/play or shopping/travel). Other courses and the original 510-item bank remain disabled in source/history, excluded from current release data and routine maintenance. Free to try in a browser, with pronunciation and no account or installation.
+Six active directions share one practical Basic 100 curriculum: English to Russian or Japanese, Latvian to English or Russian, and Russian to Latvian or English. The same 100 concepts and order apply to all six. Older course definitions and recordings remain archived. Free to try in a browser, with pronunciation and no account or installation.
 
-**Source review build 0.5.14.** Publication is verified separately. The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
+**Source review build 0.6.0.** Publication is verified separately. The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
 
 I'm Janis. I wanted a simple way to practise useful everyday words and phrases, and a chance to see how far an idea could go with AI assistance. I use ChatGPT and Codex to help turn requirements into code, tests and working applications. This is a hobby project: I enjoy experimenting, checking the results and learning as I build.
 
@@ -12,19 +12,19 @@ I'm Janis. I wanted a simple way to practise useful everyday words and phrases, 
 
 ## Try a conversation
 
-Choose **English → Russian · Basic Kids**, then **Build Russian sentences**. Ask for something, speak to a teacher, find your schoolbag or join a game. Change one detail each time. For example, try counting one apple, then two, then five.
+Choose **English → Russian · Basic 100**, then **Build Russian sentences**. Ask for something, speak to a teacher, find your schoolbag or join a game. Change one detail each time. For example, try counting one apple, then two, then five.
 
-Choose **English → Japanese · Basic Adults**, then **Practise anime dialogue**. Practise everyday exchanges between friends. Listen for short forms, missing particles and changes of tone. The examples distinguish a casual request from one addressed to a stranger.
+Choose **English → Japanese · Basic 100**, then **Practise anime dialogue**. Practise everyday exchanges between friends. Listen for short forms, missing particles and changes of tone. The examples distinguish a casual request from one addressed to a stranger.
 
 Each of the ten conversations gives you a model, two lines to assemble and two more to say from memory. Say your answer before revealing the example. There can be several good ways to say the same thing. Try answering the other speaker, then switch roles. The app does not record you. New lines can play if a local voice is available for that language. The original quizzes keep their recorded audio.
 
 ## What works today
 
-- Two selectable learning courses: English → Russian Basic Kids and English → Japanese Basic Adults, each 100 items in 10 ten-question lessons with practical phrases from lesson 1.
-- The former Full 510-item bank and other directions remain in source/history, not normal selection, publication or routine updates. Stable IDs and existing recordings are unchanged.
-- English prompts and interface for both courses, Russian or Japanese answers. Japanese answers use Japanese script.
-- Recorded pronunciation for every item and answer choice in both selected courses. The current prompt attempts playback automatically; its speaker replays it if autoplay is blocked. Each answer has its own speaker, which plays without submitting an answer.
-- Listening / Writing toggle for both active courses: trace one symbol at a time in the same lesson order, with the original full-word recording, contextual Japanese readings and Russian letter-name audio when available. No extra vocabulary or saved learning state.
+- Six selectable learning directions share 100 items in ten short lessons, beginning with yes, no, here and there.
+- The former Full 510-item bank and the superseded curriculum remains in source/history, not normal selection, publication or routine updates. Stable IDs and existing recordings are unchanged.
+- Prompts and interface follow the course source language. Japanese answers use standard Japanese script.
+- Recorded pronunciation for every item and answer choice in all six directions. The current prompt attempts playback automatically; its speaker replays it if autoplay is blocked. Each answer has its own speaker, which plays without submitting an answer.
+- Listening / Writing toggle for all six active directions: trace one symbol at a time in the same lesson order, with recorded whole-word audio, contextual Japanese readings and English, Latvian and Russian letter names. A separate Learn alphabet mode practises the full English, Latvian or Russian alphabet in upper/lowercase, or basic Japanese hiragana and katakana. It does not change quiz scoring or progress. No saved learning state.
 - A responsive browser interface with light/dark mode. The project website has EN/RU/LV reading controls; the learning interface follows the source language.
 - Offline practice after downloading the self-contained HTML. No accounts, ads or tracking in the app.
 
@@ -34,7 +34,7 @@ Each of the ten conversations gives you a model, two lines to assemble and two m
 
 ## How practice works
 
-Choose either English → Russian Basic Kids (100 items) or English → Japanese Basic Adults (100 items), and start. Select answer text to submit it, or tap any speaker just to listen. Use the flag beside a question to propose a question/answer correction and copy its exact text, course/direction and stable IDs for review. Nothing is submitted automatically or saved; clipboard failure offers selectable text. Choices reshuffle each time a prompt appears. Feedback is immediate. Correct selections play their pronunciation fully, then wait one more second before advancing. Playback timing follows the actual recording, so longer phrases get enough time. After a mistake, the current question and correct answer play in sequence three times before the app automatically steps back; no retry button is needed. If playback fails, the correct text/error is shown and navigation recovers automatically.
+Choose any of the six Basic 100 directions and start. Select answer text to submit it, or tap any speaker just to listen. Use the flag beside a question to propose a question/answer correction and copy its exact text, course/direction and stable IDs for review. Nothing is submitted automatically or saved; clipboard failure offers selectable text. Choices reshuffle each time a prompt appears. Feedback is immediate. Correct selections play their pronunciation fully, then wait one more second before advancing. Playback timing follows the actual recording, so longer phrases get enough time. After a mistake, the current question and correct answer play in sequence three times before the app automatically steps back; no retry button is needed. If playback fails, the correct text/error is shown and navigation recovers automatically.
 
 Ten consecutive correct answers complete a lesson. A wrong answer steps back one prompt and resets the consecutive run. The third mistake within the same lesson restarts at lesson 1 after the three correction pairs, even if correct answers came between mistakes. Completing a lesson or restarting clears that lesson's mistake counter.
 

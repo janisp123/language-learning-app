@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "attribution": "Google Translate TTS (gTTS-compatible personal learning workflow); no blanket redistribution rights claimed.",
+  "clips": {
+    "A": {
+      "text": "A",
+      "file": "audio/writing/basic100/en/559aead08264d579.mp3",
+      "sha256": "a239b159f5ef717b78fddc5e9294397f2fedc727f1c28e24308b5ab544f502af",
+      "provider": "gtts"
+    },
+    "B": {
+      "text": "B",
+      "file": "audio/writing/basic100/en/df7e70e5021544f4.mp3",
+      "sha256": "4a889ccce32e138c163de891a20393327bc83c9fc3d37c92bdc7471267af336e",
+      "provider": "gtts"
+    },
+    "C": {
+      "text": "C",
+      "file": "audio/writing/basic100/en/6b23c0d5f35d1b11.mp3",
+      "sha256": "85d4da2c9748f255427e41d7a3357a78a1a73b841a6ecc6ee3c0d4d7b20959fd",
+      "provider": "gtts"
+    },
+    "D": {
+      "text": "D",
+      "file": "audio/writing/basic100/en/3f39d5c348e5b79d.mp3",
+      "sha256": "07460bb6f50311db6e427f8efefaf8e6fded4558a15ed29b9e8cf113c280f241",
+      "provider": "gtts"
+    },
+    "E": {
+      "text": "E",
+      "file": "audio/writing/basic100/en/a9f51566bd6705f7.mp3",
+      "sha256": "6b88c8db54e712db68607ad0a1399b3f95edf0e4b15ce6f5d9ac8fc2a6874744",
+      "provider": "gtts"
+    },
+    "F": {
+      "text": "F",
+      "file": "audio/writing/basic100/en/f67ab10ad4e4c531.mp3",
+      "sha256": "f3223ff23a0aaac5f83b9fc4f2184208d3fc0cc4b80ecc8132c917d8ef3b8902",
+      "provider": "gtts"
+    },
+    "G": {
+      "text": "G",
+      "file": "audio/writing/basic100/en/333e0a1e27815d0c.mp3",
+      "sha256": "3e3dc9920d76aa1057e9552e818725bd38bc79ae4321c84fe13fc73da1fb1737",
+      "provider": "gtts"
+    },
+    "H": {
+      "text": "H",
+      "file": "audio/writing/basic100/en/44bd7ae60f478fae.mp3",
+      "sha256": "5681b6c1ff82c1531a0edb847aae513ebbb15800ed430b8edece13e014d32a52",
+      "provider": "gtts"
+    },
+    "I": {
+      "text": "I",
+      "file": "audio/writing/basic100/en/a83dd0ccbffe39d0.mp3",
+      "sha256": "1e35816e9e0773340de9b07645a393a1160179038ea0eaaf0014eb4dc48ecfae",
+      "provider": "gtts"
+    },
+    "J": {
+      "text": "J",
+      "file": "audio/writing/basic100/en/6da43b944e494e88.mp3",
+      "sha256": "864e4630c6d7869e82feda950c529e17c5a57fd0822db110030b3a6bcf4b5679",
+      "provider": "gtts"
+    },
+    "K": {
+      "text": "K",
+      "file": "audio/writing/basic100/en/86be9a55762d316a.mp3",
+      "sha256": "6bca57a6c6286200ed26c040cdeee4057b251c5b0835e8b1ab9e85cc5cb0ed8c",
+      "provider": "gtts"
+    },
+    "L": {
+      "text": "L",
+      "file": "audio/writing/basic100/en/72dfcfb0c470ac25.mp3",
+      "sha256": "b80bb3702237799284562c49f6d78ffa2c3856b1999aac408f3894649518bd93",
+      "provider": "gtts"
+    },
+    "M": {
+      "text": "M",
+      "file": "audio/writing/basic100/en/08f271887ce94707.mp3",
+      "sha256": "2b56b20bad05eb24dd2b211527eac8131de3e836993b9ad6d43a28d97d6ab40d",
+      "provider": "gtts"
+    },
+    "N": {
+      "text": "N",
+      "file": "audio/writing/basic100/en/8ce86a6ae65d3692.mp3",
+      "sha256": "b6edaf61db093c600ef2069692707c12c123cb8fb43c0e270d0ceccdd89a7821",
+      "provider": "gtts"
+    },
+    "O": {
+      "text": "O",
+      "file": "audio/writing/basic100/en/c4694f2e93d5c4e7.mp3",
+      "sha256": "2512feef5c31bdac07fc074bf5c5f431fed2bc6a2cfaf606e3ecde9b026da0e2",
+      "provider": "gtts"
+    },
+    "P": {
+      "text": "P",
+      "file": "audio/writing/basic100/en/5c62e091b8c0565f.mp3",
+      "sha256": "c32c6b72686e7d1de256b54ed2913a216e9640d051ee897a204808f293882726",
+      "provider": "gtts"
+    },
+    "Q": {
+      "text": "Q",
+      "file": "audio/writing/basic100/en/4ae81572f06e1b88.mp3",
+      "sha256": "bcf8548c9ff0e79a3ba0c7b085122095c8035990922f5ac011d7ce71a9065ae4",
+      "provider": "gtts"
+    },
+    "R": {
+      "text": "R",
+      "file": "audio/writing/basic100/en/8c2574892063f995.mp3",
+      "sha256": "f0c8cfd7b4d6f689cf0a15c938ca9b4a7095c233bad54a92040995666618befb",
+      "provider": "gtts"
+    },
+    "S": {
+      "text": "S",
+      "file": "audio/writing/basic100/en/8de0b3c47f112c59.mp3",
+      "sha256": "24beff591a8de875f2ba8031f0e7fb53cac91a962077b6e8040c9f06a1c07e11",
+      "provider": "gtts"
+    },
+    "T": {
+      "text": "T",
+      "file": "audio/writing/basic100/en/e632b7095b0bf32c.mp3",
+      "sha256": "8239ee3458662169476ee92caf730daa54316ea102237513052afb24ba931dc6",
+      "provider": "gtts"
+    },
+    "U": {
+      "text": "U",
+      "file": "audio/writing/basic100/en/a25513c7e0f6eaa8.mp3",
+      "sha256": "fcccab052e21df1bc9abe040bb514ce39e37da5996418b833284909755876b43",
+      "provider": "gtts"
+    },
+    "V": {
+      "text": "V",
+      "file": "audio/writing/basic100/en/de5a6f78116eca62.mp3",
+      "sha256": "fb6318788e3530f17814b683e0baeeb32419b69182f89408176577c746f1e5c4",
+      "provider": "gtts"
+    },
+    "W": {
+      "text": "W",
+      "file": "audio/writing/basic100/en/fcb5f40df9be6bae.mp3",
+      "sha256": "7e87646e87a6f1121173af062d2587513871029c2f88129d40dc282685751d2a",
+      "provider": "gtts"
+    },
+    "X": {
+      "text": "X",
+      "file": "audio/writing/basic100/en/4b68ab3847feda7d.mp3",
+      "sha256": "47818151b6354c7fa5127c148ecab335622e632e872242443ef9bf652a58b6de",
+      "provider": "gtts"
+    },
+    "Y": {
+      "text": "Y",
+      "file": "audio/writing/basic100/en/18f5384d58bcb1bb.mp3",
+      "sha256": "02a85fdeced5101d0bd1468667d2372d02002680c25dd007f6b87b04be40f6bb",
+      "provider": "gtts"
+    },
+    "Z": {
+      "text": "Z",
+      "file": "audio/writing/basic100/en/bbeebd879e1dff69.mp3",
+      "sha256": "d5ebdff45dca6ee26a4c55388daf827bf52a8bd3bd7399d7eedc4f4121af003f",
+      "provider": "gtts"
+    }
+  }
+}

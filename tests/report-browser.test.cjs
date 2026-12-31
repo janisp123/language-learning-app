@@ -7,13 +7,13 @@ test('flag/copy preserves exact item identity across presets, languages, navigat
  try{
   const context=await browser.newContext({viewport:{width:390,height:900},permissions:['clipboard-read','clipboard-write']});const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(String(e)));
   await page.goto('http://127.0.0.1:'+server.address().port);
-  const directions=await page.locator('#direction option').evaluateAll(es=>es.map(o=>o.value));assert.deepEqual(directions,['en-ru','en-ja']);
+  const directions=await page.locator('#direction option').evaluateAll(es=>es.map(o=>o.value));assert.deepEqual(directions,['en-ru','en-ja','lv-en','lv-ru','ru-lv','ru-en']);
   for(const direction of directions){
-   const preset=direction==='en-ru'?'kids':'adults';await page.selectOption('#direction',direction);await page.click('#start');
+   const preset='basic';await page.selectOption('#direction',direction);await page.click('#start');
    const question=await page.locator('#question').innerText();const options=await page.locator('.choice').evaluateAll(es=>es.map(e=>({id:e.dataset.optionId,text:e.textContent})));
    await page.evaluate(()=>navigator.clipboard.writeText('report test baseline'));
    await page.click('#report-open');assert.equal(await page.locator('#report-dialog').evaluate(d=>d.open),true);assert.equal(await page.locator('#report-copy').isDisabled(),true);assert.equal(await page.locator('#report-email').getAttribute('href'),'mailto:janis@paegle.dev');
-   if(direction===directions[0]&&preset==='kids'){await page.keyboard.press('Shift+Tab');assert.equal(await page.evaluate(()=>document.activeElement.id),'report-close');await page.keyboard.press('Shift+Tab');if(await page.evaluate(()=>document.activeElement===document.body))await page.keyboard.press('Shift+Tab');assert.equal(await page.locator('#report-dialog').evaluate(d=>d.contains(document.activeElement)),true);assert.equal(await page.evaluate(()=>{document.getElementById('question').focus();return document.getElementById('report-dialog').contains(document.activeElement);}),true,'modal keeps underlying question inert');}
+   if(direction===directions[0]&&preset==='basic'){await page.keyboard.press('Shift+Tab');assert.equal(await page.evaluate(()=>document.activeElement.id),'report-close');await page.keyboard.press('Shift+Tab');if(await page.evaluate(()=>document.activeElement===document.body))await page.keyboard.press('Shift+Tab');assert.equal(await page.locator('#report-dialog').evaluate(d=>d.contains(document.activeElement)),true);assert.equal(await page.evaluate(()=>{document.getElementById('question').focus();return document.getElementById('report-dialog').contains(document.activeElement);}),true,'modal keeps underlying question inert');}
    const source=direction.split('-')[0],target=direction.split('-')[1];
    const expectedTitle=await page.evaluate(source=>JSON.parse(document.getElementById('ui-data').textContent)[source].static['report-title'],source);assert.equal(await page.locator('#report-title').innerText(),expectedTitle);const detailPrefix=await page.evaluate(source=>JSON.parse(document.getElementById('ui-data').textContent)[source].messages.reportDetails.split('{')[0],source);assert.ok((await page.locator('#report-context').textContent()).startsWith(detailPrefix),'visible details follow source language');
    await page.selectOption('#report-type','answer');assert.equal(await page.locator('#report-answer option').count(),4);
@@ -30,7 +30,7 @@ test('flag/copy preserves exact item identity across presets, languages, navigat
   }
   // Snapshot stays pinned while the underlying correct-answer transition completes.
   await page.selectOption('#direction','en-ja');await page.click('#start');
-  const original=await page.locator('#question').innerText();const first=await page.evaluate(()=>LanguageCourseSelection.select(JSON.parse(document.getElementById('course-data').textContent),JSON.parse(document.getElementById('focused-data').textContent),'adults','en-ja').lessons[0].prompts[0].phraseId);
+  const original=await page.locator('#question').innerText();const first=await page.evaluate(()=>LanguageCourseSelection.select(JSON.parse(document.getElementById('course-data').textContent),JSON.parse(document.getElementById('focused-data').textContent),'basic','en-ja').lessons[0].prompts[0].phraseId);
   await page.locator(`[data-option-id="${first}"]`).click();await page.click('#report-open');await page.fill('#report-proposal','Pinned correction');await page.waitForFunction(()=>document.getElementById('progress').value===1);assert.equal(await page.locator('#report-original').inputValue(),original);await page.click('#report-copy');await page.waitForFunction(()=>document.getElementById('report-status').textContent.length>0);assert.ok((await page.evaluate(()=>navigator.clipboard.readText())).includes('Question (en): '+original));
   // Denied clipboard exposes the same report as selectable text, never fake success.
   await page.evaluate(()=>{Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:()=>Promise.reject(new Error('denied'))}});});

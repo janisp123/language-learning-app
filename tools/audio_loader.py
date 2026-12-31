@@ -68,15 +68,8 @@ def load_all_course_audio(root:Path, legacy_course:dict, focused_data:dict, *, s
 
 
 def load_active_course_audio(root, course, focused, required, *, source_for_clip=None):
-    original=read_module(root/'content','audio/manifest.json')
-    extra=read_module(root/'content/focused','audio.json')
-    require(original.get('contentVersion')==course['contentVersion'],'stale legacy audio content revision')
-    require(extra.get('schemaVersion')==1 and extra.get('contentVersion')==focused['contentVersion'],'stale focused audio revision')
-    clips={}
-    for language, ids in required.items():
-        old=original['clips'][language];new=extra['clips'][language]
-        require(ids <= set(old)|set(new) and not ids&set(old)&set(new),'missing or duplicate active audio')
-        clips[language]={ident:(old[ident] if ident in old else new[ident]) for ident in sorted(ids)}
-    bank={**course,'phrases':course['phrases']+focused['extensions'],'contentVersion':focused['contentVersion']}
-    manifest={'schemaVersion':1,'contentVersion':focused['contentVersion'],'directions':course['directions'],'clips':clips}
-    return load_audio(root,bank,manifest,source_for_clip=source_for_clip)
+    manifest=read_module(root/'content','basic100/audio.json')
+    require(manifest.get('contentVersion')==focused['contentVersion'],'stale Basic audio revision')
+    require(set(manifest['clips'])==set(required) and all(set(manifest['clips'][l])==ids for l,ids in required.items()),'Basic audio coverage differs')
+    bank={**course,'contentVersion':focused['contentVersion']}
+    return load_audio(root,bank,{**manifest,'directions':course['directions']},source_for_clip=source_for_clip)

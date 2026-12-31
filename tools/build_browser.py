@@ -41,6 +41,7 @@ def load_sentences(root: Path, focused):
 def build(root: Path, output: Path, *, source_for_clip=None, archive_review=False) -> Path:
     course, locales = load_content(root)
     focused=load_focused_content(root, course) if (root/'content/focused/catalog.json').exists() else None
+    archive_focused=focused
     if archive_review:
         audio = (load_all_course_audio(root, course, focused, source_for_clip=source_for_clip)
                  if focused else load_audio(root, course, source_for_clip=source_for_clip))
@@ -49,6 +50,10 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
         course,focused,required=project_active(course,focused)
         audio=load_active_course_audio(root,course,focused,required,source_for_clip=source_for_clip)
         active=ACTIVE_COURSES;default_direction=next(iter(active))
+        for lang,titles in {'en':['Getting started','Questions & time','Directions','Useful instructions','Needs','Everyday things','Greetings','Understanding','Numbers','Essentials'], 'lv':['Sākums','Jautājumi un laiks','Norādījumi','Noderīgi norādījumi','Vajadzības','Ikdienas lietas','Sveicieni','Saprašana','Skaitļi','Svarīgākais'], 'ru':['Начало','Вопросы и время','Указания','Полезные указания','Потребности','Повседневные вещи','Приветствия','Понимание','Числа','Самое важное']}.items():
+            locales[lang]['static']['course-basic']='Basic 100'
+            locales[lang]['static']['badge']='Basic 100 · 0.6.0'
+            locales[lang]['focusedLessons'].update({f'basic100-{i+1:02d}':title for i,title in enumerate(titles)})
     default_source = default_direction.split('-')[0]
     default_ui = locales[default_source]
     template = (root / 'web/index.html').read_text(encoding='utf-8')
@@ -57,7 +62,7 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
     engine = (root / 'core/engine.js').read_text(encoding='utf-8')
     app = (root / 'web/app.js').read_text(encoding='utf-8')
     data = json.dumps(course, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
-    html = template.replace('<!--STYLE-->', '<style>\n' + css + '\n</style>')
+    html = template.replace('<!--BASIC-OPTION-->', '<option id="course-basic" value="basic">Basic 100</option>' if active else '').replace('<!--STYLE-->', '<style>\n' + css + '\n</style>')
     for key, value in default_ui['static'].items():
         html = html.replace('<!--TEXT:' + key + '-->', escape(value))
     html = html.replace('<!--APP-VERSION-->', escape(json.loads((root/'package.json').read_text())['version']))
@@ -77,7 +82,9 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
     html = html.replace('<!--NOSCRIPT-->', noscript)
     ui_data = json.dumps(locales, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
     html = html.replace('<!--UI-->', ui_data)
-    sentence_packs = load_sentences(root, focused)
+    sentence_packs = load_sentences(root, archive_focused)
+    if not archive_review:
+        for pack in sentence_packs.values():pack["audience"]="basic"
     if not archive_review:
         add_sentence_audio(root, sentence_packs, audio, source_for_clip=source_for_clip)
     practice = json.dumps(sentence_packs, ensure_ascii=False, separators=(',', ':'))

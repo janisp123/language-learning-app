@@ -2,35 +2,35 @@ const {test}=require('node:test');const assert=require('node:assert/strict');con
 test('built active allowlist includes only exact existing 100-item courses with complete audio',()=>{
  const html=fs.readFileSync('dist/language-learning-test.html','utf8');const data=id=>JSON.parse(html.match(new RegExp('id="'+id+'">([\\s\\S]*?)<\\/script>'))[1]);
  const active=data('active-courses'),legacy=data('course-data'),focused=data('focused-data'),audio=data('audio-data');
- assert.deepEqual(active,{'en-ru':'kids','en-ja':'adults'});assert.deepEqual(legacy.lessons,[]);assert.deepEqual(audio.directions,Object.keys(active));assert.deepEqual(Object.keys(audio.clips).sort(),['en','ja','ru']);assert.deepEqual([...html.matchAll(/<option id="direction-[^"]+" value="([^"]+)"/g)].map(m=>m[1]),Object.keys(active));
+ assert.deepEqual(active,Object.fromEntries(['en-ru','en-ja','lv-en','lv-ru','ru-lv','ru-en'].map(d=>[d,'basic'])));assert.deepEqual(legacy.lessons,[]);assert.deepEqual(audio.directions,Object.keys(active));assert.deepEqual(Object.keys(audio.clips).sort(),['en','ja','lv','ru']);assert.deepEqual([...html.matchAll(/<option id="direction-[^"]+" value="([^"]+)"/g)].map(m=>m[1]),Object.keys(active));
  const E=require('../core/engine.js'),S=require('../core/course-selection.js');
- assert.throws(()=>S.select(legacy,focused,'adults','en-ru'));assert.throws(()=>S.select(legacy,focused,'kids','en-ja'));assert.throws(()=>S.select(legacy,focused,'kids','lv-ru'));
- const required={en:new Set(),ru:new Set(),ja:new Set()};
+ assert.throws(()=>S.select(legacy,focused,'adults','en-ru'));assert.throws(()=>S.select(legacy,focused,'kids','en-ja'));assert.throws(()=>S.select(legacy,focused,'basic','en-lv'));
+ const required={en:new Set(),ru:new Set(),ja:new Set(),lv:new Set()};const canonical=require('../content/basic100.json').rows.map(p=>p.id);
  for(const [direction,preset] of Object.entries(active)){
   const course=E.validateCourse(S.select(legacy,focused,preset,direction));const prompts=course.lessons.flatMap(l=>l.prompts);
-  assert.equal(course.lessons.length,10);assert.equal(prompts.length,100);assert.equal(new Set(prompts.map(p=>p.phraseId)).size,100);
-  for(const p of prompts){required.en.add(p.phraseId);for(const id of [p.phraseId,...p.distractorIds])required[direction.slice(-2)].add(id);}
+  assert.equal(course.lessons.length,10);assert.equal(prompts.length,100);assert.equal(new Set(prompts.map(p=>p.phraseId)).size,100);assert.deepEqual(prompts.map(p=>p.phraseId),canonical);
+  for(const p of prompts){required[direction.slice(0,2)].add(p.phraseId);for(const id of [p.phraseId,...p.distractorIds])required[direction.slice(-2)].add(id);}
  }
  for(const [language,ids] of Object.entries(required))assert.deepEqual(Object.keys(audio.clips[language]).filter(id=>language==='en'||!id.startsWith('sentence:')).sort(),[...ids].sort());
 });
-test('setup exposes exactly two owner-selected courses, dark on fresh load with no saved preference',{skip:!chromium||!fs.existsSync('/usr/bin/chromium')?'Optional Chromium unavailable':false},async()=>{
+test('setup exposes exactly six owner-selected courses, dark on fresh load with no saved preference',{skip:!chromium||!fs.existsSync('/usr/bin/chromium')?'Optional Chromium unavailable':false},async()=>{
  const server=http.createServer((_req,res)=>{res.setHeader('Content-Type','text/html; charset=utf-8');res.end(fs.readFileSync('dist/language-learning-test.html'));});await new Promise(r=>server.listen(0,'127.0.0.1',r));
  const browser=await chromium.launch({executablePath:'/usr/bin/chromium',headless:true,args:['--no-sandbox']});
  try{
  const page=await browser.newPage({viewport:{width:320,height:900}});const errors=[];page.on('pageerror',e=>errors.push(String(e)));await page.goto('http://127.0.0.1:'+server.address().port);
  assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
  assert.equal(await page.locator('#course-selection').isVisible(),false);assert.equal(await page.locator('#course-selection').isDisabled(),true);
- assert.deepEqual(await page.locator('#course-selection option').evaluateAll(es=>es.map(e=>e.value)),['kids','adults','full']);
+ assert.deepEqual(await page.locator('#course-selection option').evaluateAll(es=>es.map(e=>e.value)),['basic','kids','adults','full']);
  assert.equal(await page.locator('#original-course').count(),0);assert.equal(await page.locator('#learner-audience').count(),0);
  assert.ok(await page.evaluate(()=>!!(document.getElementById('direction').compareDocumentPosition(document.getElementById('course-selection'))&Node.DOCUMENT_POSITION_FOLLOWING)));
- const directions=await page.locator('#direction option').evaluateAll(es=>es.map(e=>e.value));assert.deepEqual(directions,['en-ru','en-ja']);
+ const directions=await page.locator('#direction option').evaluateAll(es=>es.map(e=>e.value));assert.deepEqual(directions,['en-ru','en-ja','lv-en','lv-ru','ru-lv','ru-en']);
  for(const direction of directions){
-  await page.selectOption('#direction',direction);const choice=direction==='en-ru'?'kids':'adults';assert.equal(await page.locator('#course-selection').inputValue(),choice);await page.click('#start');
+  await page.selectOption('#direction',direction);const choice='basic';assert.equal(await page.locator('#course-selection').inputValue(),choice);await page.click('#start');
   assert.match(await page.locator('#lesson-label').textContent(),/10/);assert.equal(await page.locator('.choice').count(),4);
   assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');await page.click('#change');
  }
  await page.click('#learning-theme-toggle');assert.equal(await page.locator('html').getAttribute('data-theme'),'light');await page.reload();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
- assert.equal(await page.locator('#course-selection').inputValue(),'kids');
+ assert.equal(await page.locator('#course-selection').inputValue(),'basic');
  assert.deepEqual(await page.evaluate(()=>[localStorage.length,sessionStorage.length,document.cookie]),[0,0,'']);
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));assert.deepEqual(errors,[]);
  }finally{await browser.close();server.close();}

@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 1,
+  "rows": [
+    {
+      "id": "vocab-0006",
+      "en": "yes",
+      "lv": "jā",
+      "ru": "да",
+      "ja": "はい",
+      "reading": "はい"
+    },
+    {
+      "id": "vocab-0007",
+      "en": "no",
+      "lv": "nē",
+      "ru": "нет",
+      "ja": "いいえ",
+      "reading": "いいえ"
+    },
+    {
+      "id": "vocab-0033",
+      "en": "here",
+      "lv": "šeit",
+      "ru": "здесь",
+      "ja": "ここ",
+      "reading": "ここ"
+    },
+    {
+      "id": "vocab-0034",
+      "en": "there",
+      "lv": "tur",
+      "ru": "там",
+      "ja": "そこ",
+      "reading": "そこ"
+    },
+    {
+      "id": "vocab-0491",
+      "en": "I",
+      "lv": "es",
+      "ru": "я",
+      "ja": "私",
+      "reading": "わたし"
+    },
+    {
+      "id": "vocab-0492",
+      "en": "you",
+      "lv": "tu",
+      "ru": "ты",
+      "ja": "あなた",
+      "reading": "あなた"
+    },
+    {
+      "id": "vocab-0112",
+      "en": "man",
+      "lv": "vīrietis",
+      "ru": "мужчина",
+      "ja": "男性",
+      "reading": "だんせい"
+    },
+    {
+      "id": "vocab-0111",
+      "en": "woman",
+      "lv": "sieviete",
+      "ru": "женщина",
+      "ja": "女性",
+      "reading": "じょせい"
+    },
+    {
+      "id": "focus-s07",
+      "en": "My name is Anna",
+      "lv": "Mani sauc Anna",
+      "ru": "Меня зовут Анна",
+      "ja": "アンナです",
+      "reading": "あんなです"
+    },
+    {
+      "id": "vocab-0068",
+      "en": "teacher",
+      "lv": "skolotājs",
+      "ru": "учитель",
+      "ja": "先生",
+      "reading": "せんせい"
+    },
+    {
+      "id": "vocab-0086",
+      "en": "doctor",
+      "lv": "ārsts",
+      "ru": "врач",
+      "ja": "医者",
+      "reading": "いしゃ"
+    },
+    {
+      "id": "focus-s29",
+      "en": "This one",
+      "lv": "Šis",
+      "ru": "Вот этот",
+      "ja": "これ",
+      "reading": "これ"
+    },
+    {
+      "id": "vocab-0498",
+      "en": "that",
+      "lv": "tas",
+      "ru": "тот",
+      "ja": "それ",
+      "reading": "それ"
+    },
+    {
+      "id": "vocab-0092",
+      "en": "what",
+      "lv": "kas",
+      "ru": "что",
+      "ja": "何",
+      "reading": "なに"
+    },
+    {
+      "id": "vocab-0093",
+      "en": "where",
+      "lv": "kur",
+      "ru": "где",
+      "ja": "どこ",
+      "reading": "どこ"
+    },
+    {
+      "id": "vocab-0091",
+      "en": "who",
+      "lv": "kurš",
+      "ru": "кто",
+      "ja": "誰",
+      "reading": "だれ"
+    },
+    {
+      "id": "vocab-0094",
+      "en": "when",
+      "lv": "kad",
+      "ru": "когда",
+      "ja": "いつ",
+      "reading": "いつ"
+    },
+    {
+      "id": "vocab-0096",
+      "en": "how",
+      "lv": "kā",
+      "ru": "как",
+      "ja": "どうやって",
+      "reading": "どうやって"
+    },
+    {
+      "id": "vocab-0035",
+      "en": "now",
+      "lv": "tagad",
+      "ru": "сейчас",
+      "ja": "今",
+      "reading": "いま"
+    },
+    {
+      "id": "vocab-0036",
+      "en": "later",
+      "lv": "vēlāk",
+      "ru": "позже",
+      "ja": "後で",
+      "reading": "あとで"
+    },
+    {
+      "id": "basic100-021",
+      "en": "Come here",
+      "lv": "Nāciet šurp",
+      "ru": "Подойдите сюда",
+      "ja": "こっちに来てください",
+      "reading": "こっちにきてください"
+    },
+    {
+      "id": "basic100-022",
+      "en": "Go there",
+      "lv": "Ejiet turp",
+      "ru": "Идите туда",
+      "ja": "そこに行ってください",
+      "reading": "そこにいってください"
+    },
+    {
+      "id": "basic100-023",
+      "en": "Take this",
+      "lv": "Paņemiet šo",
+      "ru": "Возьмите это",
+      "ja": "これを取ってください",
+      "reading": "これおとってください"
+    },
+    {
+      "id": "basic100-024",
+      "en": "Put it there",
+      "lv": "Nolieciet to tur",
+      "ru": "Положите это туда",
+      "ja": "そこに置いてください",
+      "reading": "そこにおいてください"
+    },
+    {
+      "id": "basic100-025",
+      "en": "Sit down",
+      "lv": "Apsēdieties",
+      "ru": "Садитесь",
+      "ja": "座ってください",
+      "reading": "すわってください"
+    },
+    {
+      "id": "basic100-026",
+      "en": "Stand up",
+      "lv": "Piecelieties",
+      "ru": "Встаньте",
+      "ja": "立ってください",
+      "reading": "たってください"
+    },
+    {
+      "id": "focus-s50",
+      "en": "Please wait",
+      "lv": "Lūdzu, uzgaidiet",
+      "ru": "Подождите, пожалуйста",
+      "ja": "少し待ってください",
+      "reading": "すこしまってください"
+    },
+    {
+      "id": "focus-s72",
+      "en": "Stop!",
+      "lv": "Pārtrauciet",
+      "ru": "Прекратите",
+      "ja": "やめてください",
+      "reading": "やめてください"
+    },
+    {
+      "id": "basic100-029",
+      "en": "Look",
+      "lv": "Paskatieties",
+      "ru": "Посмотрите",
+      "ja": "見てください",
+      "reading": "みてください"
+    },
+    {
+      "id": "basic100-030",
+      "en": "Listen",
+      "lv": "Paklausieties",
+      "ru": "Послушайте",
+      "ja": "聞いてください",
+      "reading": "きいてください"
+    },
+    {
+      "id": "basic100-031",
+      "en": "Give me this",
+      "lv": "Iedodiet man šo",
+      "ru": "Дайте мне это",
+      "ja": "これをください",
+      "reading": "これおください"
+    },
+    {
+      "id": "focus-s20",
+      "en": "Please show me",
+      "lv": "Lūdzu, parādiet man",
+      "ru": "Покажите мне, пожалуйста",
+      "ja": "見せてください",
+      "reading": "みせてください"
+    },
+    {
+      "id": "basic100-033",
+      "en": "Open this",
+      "lv": "Atveriet šo",
+      "ru": "Откройте это",
+      "ja": "これを開けてください",
+      "reading": "これおあけてください"
+    },
+    {
+      "id": "basic100-034",
+      "en": "Close this",
+      "lv": "Aizveriet šo",
+      "ru": "Закройте это",
+      "ja": "これを閉めてください",
+      "reading": "これおしめてください"
+    },
+    {
+      "id": "basic100-035",
+      "en": "Follow me",
+      "lv": "Sekojiet man",
+      "ru": "Идите за мной",
+      "ja": "ついて来てください",
+      "reading": "ついてきてください"
+    },
+    {
+      "id": "focus-s49",
+      "en": "Let’s go",
+      "lv": "Ejam",
+      "ru": "Пойдём",
+      "ja": "行きましょう",
+      "reading": "いきましょう"
+    },
+    {
+      "id": "basic100-037",
+      "en": "Call me",
+      "lv": "Piezvaniet man",
+      "ru": "Позвоните мне",
+      "ja": "電話してください",
+      "reading": "でんわしてください"
+    },
+    {
+      "id": "focus-s15",
+      "en": "Please speak more slowly",
+      "lv": "Lūdzu, runājiet lēnāk",
+      "ru": "Говорите медленнее, пожалуйста",
+      "ja": "もっとゆっくり話してください",
+      "reading": "もっとゆっくりはなしてください"
+    },
+    {
+      "id": "focus-s14",
+      "en": "Please repeat that",
+      "lv": "Lūdzu, atkārtojiet",
+      "ru": "Повторите, пожалуйста",
+      "ja": "もう一度お願いします",
+      "reading": "もういちどおねがいします"
+    },
+    {
+      "id": "basic100-040",
+      "en": "Write it down, please",
+      "lv": "Lūdzu, pierakstiet to",
+      "ru": "Напишите это, пожалуйста",
+      "ja": "書いてください",
+      "reading": "かいてください"
+    },
+    {
+      "id": "basic100-041",
+      "en": "I need to go",
+      "lv": "Man jāiet",
+      "ru": "Мне нужно идти",
+      "ja": "もう行かないといけません",
+      "reading": "もういかないといけません"
+    },
+    {
+      "id": "vocab-0504",
+      "en": "I don't understand",
+      "lv": "es nesaprotu",
+      "ru": "я не понимаю",
+      "ja": "分かりません",
+      "reading": "わかりません"
+    },
+    {
+      "id": "basic100-043",
+      "en": "I need the toilet",
+      "lv": "Man jāiet uz tualeti",
+      "ru": "Мне нужно в туалет",
+      "ja": "トイレに行きたいです",
+      "reading": "といれにいきたいです"
+    },
+    {
+      "id": "basic100-044",
+      "en": "I want to eat",
+      "lv": "Es gribu ēst",
+      "ru": "Я хочу есть",
+      "ja": "食べたいです",
+      "reading": "たべたいです"
+    },
+    {
+      "id": "basic100-045",
+      "en": "I want to drink",
+      "lv": "Es gribu dzert",
+      "ru": "Я хочу пить",
+      "ja": "飲みたいです",
+      "reading": "のみたいです"
+    },
+    {
+      "id": "basic100-046",
+      "en": "I want to sleep",
+      "lv": "Es gribu gulēt",
+      "ru": "Я хочу спать",
+      "ja": "寝たいです",
+      "reading": "ねたいです"
+    },
+    {
+      "id": "basic100-047",
+      "en": "I want to go home",
+      "lv": "Es gribu mājās",
+      "ru": "Я хочу домой",
+      "ja": "家に帰りたいです",
+      "reading": "いえにかえりたいです"
+    },
+    {
+      "id": "focus-s74",
+      "en": "I am lost",
+      "lv": "Es nevaru atrast ceļu",
+      "ru": "Я не могу найти дорогу",
+      "ja": "道に迷いました",
+      "reading": "みちにまよいました"
+    },
+    {
+      "id": "vocab-0501",
+      "en": "I need help",
+      "lv": "man vajag palīdzību",
+      "ru": "мне нужна помощь",
+      "ja": "助けが必要です",
+      "reading": "たすけがひつようです"
+    },
+    {
+      "id": "vocab-0503",
+      "en": "I need a doctor",
+      "lv": "man vajag ārstu",
+      "ru": "мне нужен врач",
+      "ja": "医者が必要です",
+      "reading": "いしゃがひつようです"
+    },
+    {
+      "id": "vocab-0051",
+      "en": "water",
+      "lv": "ūdens",
+      "ru": "вода",
+      "ja": "水",
+      "reading": "みず"
+    },
+    {
+      "id": "focus-s32",
+      "en": "Food",
+      "lv": "Ēdiens",
+      "ru": "Еда",
+      "ja": "食べ物",
+      "reading": "たべもの"
+    },
+    {
+      "id": "vocab-0041",
+      "en": "home",
+      "lv": "mājas",
+      "ru": "дом",
+      "ja": "家",
+      "reading": "いえ"
+    },
+    {
+      "id": "vocab-0049",
+      "en": "toilet",
+      "lv": "tualete",
+      "ru": "туалет",
+      "ja": "トイレ",
+      "reading": "といれ"
+    },
+    {
+      "id": "vocab-0171",
+      "en": "phone",
+      "lv": "tālrunis",
+      "ru": "телефон",
+      "ja": "電話",
+      "reading": "でんわ"
+    },
+    {
+      "id": "vocab-0271",
+      "en": "money",
+      "lv": "nauda",
+      "ru": "деньги",
+      "ja": "お金",
+      "reading": "おかね"
+    },
+    {
+      "id": "vocab-0146",
+      "en": "medicine",
+      "lv": "zāles",
+      "ru": "лекарство",
+      "ja": "薬",
+      "reading": "くすり"
+    },
+    {
+      "id": "vocab-0015",
+      "en": "friend",
+      "lv": "draugs",
+      "ru": "друг",
+      "ja": "友達",
+      "reading": "ともだち"
+    },
+    {
+      "id": "vocab-0016",
+      "en": "family",
+      "lv": "ģimene",
+      "ru": "семья",
+      "ja": "家族",
+      "reading": "かぞく"
+    },
+    {
+      "id": "vocab-0012",
+      "en": "child",
+      "lv": "bērns",
+      "ru": "ребёнок",
+      "ja": "子供",
+      "reading": "こども"
+    },
+    {
+      "id": "vocab-0001",
+      "en": "hello",
+      "lv": "sveiki",
+      "ru": "здравствуйте",
+      "ja": "こんにちは",
+      "reading": "こんにちわ"
+    },
+    {
+      "id": "vocab-0002",
+      "en": "goodbye",
+      "lv": "uz redzēšanos",
+      "ru": "до свидания",
+      "ja": "さようなら",
+      "reading": "さようなら"
+    },
+    {
+      "id": "vocab-0003",
+      "en": "please",
+      "lv": "lūdzu",
+      "ru": "пожалуйста",
+      "ja": "お願いします",
+      "reading": "おねがいします"
+    },
+    {
+      "id": "vocab-0004",
+      "en": "thank you",
+      "lv": "paldies",
+      "ru": "спасибо",
+      "ja": "ありがとうございます",
+      "reading": "ありがとうございます"
+    },
+    {
+      "id": "vocab-0005",
+      "en": "sorry",
+      "lv": "piedodiet",
+      "ru": "извините",
+      "ja": "ごめんなさい",
+      "reading": "ごめんなさい"
+    },
+    {
+      "id": "focus-s08",
+      "en": "What is your name?",
+      "lv": "Kā jūs sauc?",
+      "ru": "Как вас зовут?",
+      "ja": "名前は何ですか",
+      "reading": "なまえわなんですか"
+    },
+    {
+      "id": "focus-s11",
+      "en": "How are you?",
+      "lv": "Kā jums iet?",
+      "ru": "Как дела?",
+      "ja": "元気ですか",
+      "reading": "げんきですか"
+    },
+    {
+      "id": "focus-s12",
+      "en": "I am fine",
+      "lv": "Man iet labi",
+      "ru": "У меня всё хорошо",
+      "ja": "元気です",
+      "reading": "げんきです"
+    },
+    {
+      "id": "focus-s19-en",
+      "en": "Do you speak English?",
+      "lv": "Vai jūs runājat angliski?",
+      "ru": "Вы говорите по-английски?",
+      "ja": "英語を話せますか",
+      "reading": "えいごおはなせますか"
+    },
+    {
+      "id": "basic100-070",
+      "en": "I understand",
+      "lv": "Es saprotu",
+      "ru": "Я понимаю",
+      "ja": "分かりました",
+      "reading": "わかりました"
+    },
+    {
+      "id": "focus-s16",
+      "en": "What does this mean?",
+      "lv": "Ko tas nozīmē?",
+      "ru": "Что это значит?",
+      "ja": "これはどういう意味ですか",
+      "reading": "これわどういういみですか"
+    },
+    {
+      "id": "basic100-072",
+      "en": "I don't know",
+      "lv": "Es nezinu",
+      "ru": "Я не знаю",
+      "ja": "知りません",
+      "reading": "しりません"
+    },
+    {
+      "id": "focus-s27",
+      "en": "Can I sit here?",
+      "lv": "Vai es varu šeit apsēsties?",
+      "ru": "Можно здесь сесть?",
+      "ja": "ここに座ってもいいですか",
+      "reading": "ここにすわってもいいですか"
+    },
+    {
+      "id": "focus-s28",
+      "en": "Can you help me?",
+      "lv": "Vai jūs varat man palīdzēt?",
+      "ru": "Вы можете мне помочь?",
+      "ja": "手伝ってもらえますか",
+      "reading": "てつだってもらえますか"
+    },
+    {
+      "id": "focus-a11",
+      "en": "How much does this cost?",
+      "lv": "Cik tas maksā?",
+      "ru": "Сколько это стоит?",
+      "ja": "これはいくらですか",
+      "reading": "これわいくらですか"
+    },
+    {
+      "id": "focus-s41",
+      "en": "Where is the toilet?",
+      "lv": "Kur ir tualete?",
+      "ru": "Где туалет?",
+      "ja": "トイレはどこですか",
+      "reading": "といれわどこですか"
+    },
+    {
+      "id": "vocab-0071",
+      "en": "left",
+      "lv": "pa kreisi",
+      "ru": "налево",
+      "ja": "左",
+      "reading": "ひだり"
+    },
+    {
+      "id": "vocab-0072",
+      "en": "right",
+      "lv": "pa labi",
+      "ru": "направо",
+      "ja": "右",
+      "reading": "みぎ"
+    },
+    {
+      "id": "vocab-0073",
+      "en": "straight",
+      "lv": "taisni",
+      "ru": "прямо",
+      "ja": "まっすぐ",
+      "reading": "まっすぐ"
+    },
+    {
+      "id": "vocab-0305",
+      "en": "today",
+      "lv": "šodien",
+      "ru": "сегодня",
+      "ja": "今日",
+      "reading": "きょう"
+    },
+    {
+      "id": "vocab-0306",
+      "en": "tomorrow",
+      "lv": "rīt",
+      "ru": "завтра",
+      "ja": "明日",
+      "reading": "あした"
+    },
+    {
+      "id": "vocab-0021",
+      "en": "one",
+      "lv": "viens",
+      "ru": "один",
+      "ja": "一",
+      "reading": "いち"
+    },
+    {
+      "id": "vocab-0022",
+      "en": "two",
+      "lv": "divi",
+      "ru": "два",
+      "ja": "二",
+      "reading": "に"
+    },
+    {
+      "id": "vocab-0023",
+      "en": "three",
+      "lv": "trīs",
+      "ru": "три",
+      "ja": "三",
+      "reading": "さん"
+    },
+    {
+      "id": "vocab-0024",
+      "en": "four",
+      "lv": "četri",
+      "ru": "четыре",
+      "ja": "四",
+      "reading": "よん"
+    },
+    {
+      "id": "vocab-0025",
+      "en": "five",
+      "lv": "pieci",
+      "ru": "пять",
+      "ja": "五",
+      "reading": "ご"
+    },
+    {
+      "id": "vocab-0026",
+      "en": "six",
+      "lv": "seši",
+      "ru": "шесть",
+      "ja": "六",
+      "reading": "ろく"
+    },
+    {
+      "id": "vocab-0027",
+      "en": "seven",
+      "lv": "septiņi",
+      "ru": "семь",
+      "ja": "七",
+      "reading": "なな"
+    },
+    {
+      "id": "vocab-0028",
+      "en": "eight",
+      "lv": "astoņi",
+      "ru": "восемь",
+      "ja": "八",
+      "reading": "はち"
+    },
+    {
+      "id": "vocab-0029",
+      "en": "nine",
+      "lv": "deviņi",
+      "ru": "девять",
+      "ja": "九",
+      "reading": "きゅう"
+    },
+    {
+      "id": "vocab-0030",
+      "en": "ten",
+      "lv": "desmit",
+      "ru": "десять",
+      "ja": "十",
+      "reading": "じゅう"
+    },
+    {
+      "id": "focus-s39",
+      "en": "More, please",
+      "lv": "Vēl, lūdzu",
+      "ru": "Ещё, пожалуйста",
+      "ja": "もう少しお願いします",
+      "reading": "もうすこしおねがいします"
+    },
+    {
+      "id": "focus-s40",
+      "en": "Enough, thank you",
+      "lv": "Pietiek, paldies",
+      "ru": "Хватит, спасибо",
+      "ja": "もう十分です",
+      "reading": "もうじゅうぶんです"
+    },
+    {
+      "id": "basic100-094",
+      "en": "I want this",
+      "lv": "Es gribu šo",
+      "ru": "Я хочу это",
+      "ja": "これが欲しいです",
+      "reading": "これがほしいです"
+    },
+    {
+      "id": "focus-s73",
+      "en": "I don’t want that",
+      "lv": "Es to negribu",
+      "ru": "Я этого не хочу",
+      "ja": "それは欲しくないです",
+      "reading": "それわほしくないです"
+    },
+    {
+      "id": "focus-s76",
+      "en": "I feel unwell",
+      "lv": "Es jūtos slikti",
+      "ru": "Я плохо себя чувствую",
+      "ja": "具合が悪いです",
+      "reading": "ぐあいがわるいです"
+    },
+    {
+      "id": "focus-s75",
+      "en": "I am hurt",
+      "lv": "Es savainojos",
+      "ru": "У меня травма",
+      "ja": "けがをしました",
+      "reading": "けがおしました"
+    },
+    {
+      "id": "vocab-0505",
+      "en": "please call an ambulance",
+      "lv": "lūdzu izsauciet neatliekamo palīdzību",
+      "ru": "пожалуйста вызовите скорую помощь",
+      "ja": "救急車を呼んでください",
+      "reading": "きゅうきゅうしゃおよんでください"
+    },
+    {
+      "id": "vocab-0506",
+      "en": "please call the police",
+      "lv": "lūdzu izsauciet policiju",
+      "ru": "пожалуйста вызовите полицию",
+      "ja": "警察を呼んでください",
+      "reading": "けいさつおよんでください"
+    },
+    {
+      "id": "focus-s71",
+      "en": "Help!",
+      "lv": "Palīgā",
+      "ru": "Помогите",
+      "ja": "助けて",
+      "reading": "たすけて"
+    }
+  ]
+}

@@ -1,32 +1,25 @@
-"""Owner-selected release and maintenance scope; canonical archive stays intact."""
-from content_loader import require
+"""One practical Basic 100 projection; canonical archive stays intact."""
+from pathlib import Path
+from content_loader import require,read_module
 
-ACTIVE_COURSES = {"en-ru": "kids", "en-ja": "adults"}
+ACTIVE_COURSES = {d:'basic' for d in ('en-ru','en-ja','lv-en','lv-ru','ru-lv','ru-en')}
+LANGUAGES=('en','lv','ru','ja')
+ROOT=Path(__file__).resolve().parents[1]
 
 def project_active(legacy, focused):
-    require(focused is not None, 'active focused courses missing')
-    used, required, courses = {}, {}, {}
-    for direction, audience in ACTIVE_COURSES.items():
-        require(direction in legacy['directions'] and audience in focused['courses'], 'active course missing')
-        source, target = direction.split('-')
-        blocks=[];questions=[]
-        for block in focused['courses'][audience]['blocks']:
-            prompts=[]
-            for q in block['prompts']:
-                ident=q.get('conceptId') or q['conceptByDirection'][direction]
-                distractors=q['distractorIdsByDirection'][direction]
-                questions.append(ident)
-                prompts.append({'id':q['id'],'conceptId':ident,'distractorIds':distractors})
-                required.setdefault(source,set()).add(ident)
-                required.setdefault(target,set()).update([ident,*distractors])
-                for key in [ident,*distractors]:used.setdefault(key,set()).update((source,target))
-            blocks.append({'id':block['id'],'prompts':prompts})
-        require(len(blocks)==10 and all(len(b['prompts'])==10 for b in blocks) and len(questions)==len(set(questions))==100,'active course must contain 100 distinct prompts')
-        courses[audience]={'id':audience,'audience':audience,'blocks':blocks}
-    def bank(phrases):
-        return [{k:p[k] for k in ('id',*sorted(used[p['id']]))} for p in phrases if p['id'] in used]
-    # This bank is not a standalone legacy course: the old Full lessons are absent.
-    source={**legacy,'languages':sorted(required),'directions':list(ACTIVE_COURSES),'defaultDirection':next(iter(ACTIVE_COURSES)),'phrases':bank(legacy['phrases']),'lessons':[]}
-    pack={**focused,'courses':courses,'extensions':bank(focused['extensions']),'activeDirections':ACTIVE_COURSES}
-    require({p['id'] for p in source['phrases']+pack['extensions']}==set(used),'missing active concept')
+    require(focused is not None, 'active focused archive missing')
+    data=read_module(ROOT/'content','basic100.json');require(data.get('schemaVersion')==1,'unsupported Basic curriculum schema');rows=data['rows']
+    require(len(rows)==100 and len({p['id'] for p in rows})==100,'Basic 100 requires exactly 100 unique concepts')
+    archive={p['id']:p for p in legacy['phrases']+focused['extensions']}
+    for row in rows:
+        require(all(isinstance(row.get(l),str) and row[l].strip() for l in LANGUAGES),'missing Basic translation')
+        if row['id'] in archive:require(all(row[l]==archive[row['id']][l] for l in LANGUAGES),'historical concept meaning changed')
+        else:require(row['id'].startswith('basic100-'),'new concept ID namespace differs')
+    for l in LANGUAGES:require(len({p[l].strip().casefold() for p in rows})==100,'ambiguous Basic text')
+    blocks=[]
+    for offset in range(0,100,10):
+        group=rows[offset:offset+10];blocks.append({'id':f'basic100-{offset//10+1:02d}','prompts':[{'id':f'basic100-prompt-{offset+i+1:03d}','conceptId':row['id'],'distractorIds':[group[(i+j)%10]['id'] for j in (1,3,5)]} for i,row in enumerate(group)]})
+    ids={p['id'] for p in rows};required={l:ids.copy() for l in LANGUAGES}
+    source={**legacy,'languages':list(LANGUAGES),'directions':list(ACTIVE_COURSES),'defaultDirection':next(iter(ACTIVE_COURSES)),'phrases':[{k:p[k] for k in ('id',*LANGUAGES)} for p in rows],'lessons':[]}
+    pack={**focused,'contentVersion':'basic100-2026-12-31','defaultAudience':'basic','courses':{'basic':{'id':'basic','audience':'basic','blocks':blocks}},'extensions':[],'activeDirections':ACTIVE_COURSES}
     return source,pack,required

@@ -1,7 +1,7 @@
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.LanguageCourseSelection=api;})(globalThis,function(){
  'use strict';
  function select(legacy,pack,audience,direction){
-  if(!['kids','adults'].includes(audience)||!legacy.directions.includes(direction))throw new Error('Unsupported focused selection.');
+  if(!['kids','adults','basic'].includes(audience)||!legacy.directions.includes(direction))throw new Error('Unsupported focused selection.');
   if(pack?.schemaVersion!==1||!pack.courses?.[audience])throw new Error('Missing focused course.');
   if(pack.activeDirections&&pack.activeDirections[direction]!==audience)throw new Error('Inactive course.');
   const bank=new Map(legacy.phrases.map(p=>[p.id,p]));

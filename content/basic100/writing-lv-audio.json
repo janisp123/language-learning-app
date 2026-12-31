@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "attribution": "Google Translate TTS (gTTS-compatible personal learning workflow); no blanket redistribution rights claimed.",
+  "clips": {
+    "a": {
+      "text": "a",
+      "file": "audio/writing/basic100/lv/ca978112ca1bbdca.mp3",
+      "sha256": "3d086bb4c363e7a6044c70849c7849ff466bd2a17b7ae2fa2c467dd5f42e874c",
+      "provider": "gtts"
+    },
+    "bē": {
+      "text": "bē",
+      "file": "audio/writing/basic100/lv/b24ddfd33a263434.mp3",
+      "sha256": "e0f7ebb4f7df49a0312a03b426524d4a254fd52505a93c9b4b0668f051123ae3",
+      "provider": "gtts"
+    },
+    "cē": {
+      "text": "cē",
+      "file": "audio/writing/basic100/lv/ce154ef61c903bbf.mp3",
+      "sha256": "3508d6918476e9e7539f9a4f5e0aabf9c29617a1ed208c35dbf586f0bf6daf4e",
+      "provider": "gtts"
+    },
+    "dē": {
+      "text": "dē",
+      "file": "audio/writing/basic100/lv/89bf69a644e17dd5.mp3",
+      "sha256": "fc15bdba5a40a04599f615d08e5071aa4d89ac6801af9f4d655c28ac3a634216",
+      "provider": "gtts"
+    },
+    "e": {
+      "text": "e",
+      "file": "audio/writing/basic100/lv/3f79bb7b435b0532.mp3",
+      "sha256": "82e0095ce7c836b55f28901c9326f5a2e52f95b626b49b091569302855729917",
+      "provider": "gtts"
+    },
+    "ef": {
+      "text": "ef",
+      "file": "audio/writing/basic100/lv/4ca669ac3713d1f4.mp3",
+      "sha256": "db301820a8c1e3e1fb3097466f026370224446a822ed5c32088380109682afc8",
+      "provider": "gtts"
+    },
+    "el": {
+      "text": "el",
+      "file": "audio/writing/basic100/lv/d65c3e892354b17a.mp3",
+      "sha256": "fc26790da5c0c732e49edea9235c5151425748d2bca5dfc1c846995e3619246d",
+      "provider": "gtts"
+    },
+    "em": {
+      "text": "em",
+      "file": "audio/writing/basic100/lv/84a47f61dd341ce7.mp3",
+      "sha256": "a58a93574a9ace8df656874f47ea6e43805ae890aa350bd09ef1530deac7d2fc",
+      "provider": "gtts"
+    },
+    "en": {
+      "text": "en",
+      "file": "audio/writing/basic100/lv/dbd3a49d0d906b4e.mp3",
+      "sha256": "2f33b038909e90d9b17737c52e153ffc93e71aaf3d1e84f718e28e4e2aac1976",
+      "provider": "gtts"
+    },
+    "er": {
+      "text": "er",
+      "file": "audio/writing/basic100/lv/cc7e4412564ba8a7.mp3",
+      "sha256": "4a8a3344c91ff1f56a31777d9b14e4a6348e557dc42a2945a7f6848903257a27",
+      "provider": "gtts"
+    },
+    "es": {
+      "text": "es",
+      "file": "audio/writing/basic100/lv/c0bc1e08f9743b2d.mp3",
+      "sha256": "598e45773c8c2a913e796aa34fe11a7bd1869870ce9514f70ea804db7b1f7b95",
+      "provider": "gtts"
+    },
+    "eļ": {
+      "text": "eļ",
+      "file": "audio/writing/basic100/lv/d6bd82dddecdc400.mp3",
+      "sha256": "5919426287b09441168306c63003ade0caa8a45e6d5f231ddb23202dc417e80d",
+      "provider": "gtts"
+    },
+    "eņ": {
+      "text": "eņ",
+      "file": "audio/writing/basic100/lv/1eb864ea25728711.mp3",
+      "sha256": "0b5795acc7a3dc22c4c1cfceab670b480ea048ea9bbe5e3de65963ca81b4ae07",
+      "provider": "gtts"
+    },
+    "eš": {
+      "text": "eš",
+      "file": "audio/writing/basic100/lv/5d54555583d33c2c.mp3",
+      "sha256": "a8c458632a84b135c5837166adbd7161ad27ac27ab8dc96c16248eae50c4c887",
+      "provider": "gtts"
+    },
+    "gā": {
+      "text": "gā",
+      "file": "audio/writing/basic100/lv/5fee897497da3eaf.mp3",
+      "sha256": "ebc214ec0de11fc9dd2bfe425a7424e84e7e2fd9469423ae288b1a6991050e03",
+      "provider": "gtts"
+    },
+    "hā": {
+      "text": "hā",
+      "file": "audio/writing/basic100/lv/f6409c0194dd2644.mp3",
+      "sha256": "14c1aa45c993ff644045970ef1c37432c977bcf140cb02585be32d5c730ce17c",
+      "provider": "gtts"
+    },
+    "i": {
+      "text": "i",
+      "file": "audio/writing/basic100/lv/de7d1b721a1e0632.mp3",
+      "sha256": "557025ea7cd0226c4738713ff72c4dd879d69c465be29e5065386935a42609c1",
+      "provider": "gtts"
+    },
+    "jē": {
+      "text": "jē",
+      "file": "audio/writing/basic100/lv/0f2876466fb408b0.mp3",
+      "sha256": "0e6fe951339a8db359efccff483425bb02cee915f3f591770830c99b7ac3cc18",
+      "provider": "gtts"
+    },
+    "kā": {
+      "text": "kā",
+      "file": "audio/writing/basic100/lv/c0dfe0b876a202eb.mp3",
+      "sha256": "d705159074d38cc59263f69f78dff88f54d830bc536862a791f34d434048d9a6",
+      "provider": "gtts"
+    },
+    "o": {
+      "text": "o",
+      "file": "audio/writing/basic100/lv/65c74c15a686187b.mp3",
+      "sha256": "08b7c2b23aac2c2a213d567cd4ac5e66db4e49137b17ae24ae08370cf822e5da",
+      "provider": "gtts"
+    },
+    "pē": {
+      "text": "pē",
+      "file": "audio/writing/basic100/lv/a2b37aaf74909d5a.mp3",
+      "sha256": "46565b6694605ff264db39adacc3d3c4777f00881a0fce5b64d816a2471d971a",
+      "provider": "gtts"
+    },
+    "tē": {
+      "text": "tē",
+      "file": "audio/writing/basic100/lv/2f0d2024a9fac6fc.mp3",
+      "sha256": "4d6b2545968d971264b6a7c8723d027af41709f74ff190fee86e47df5a769a4f",
+      "provider": "gtts"
+    },
+    "u": {
+      "text": "u",
+      "file": "audio/writing/basic100/lv/0bfe935e70c321c7.mp3",
+      "sha256": "81c32e5b41964a10af61282a218c3524c1d2ea418e8211be997374fc9b2990ff",
+      "provider": "gtts"
+    },
+    "vē": {
+      "text": "vē",
+      "file": "audio/writing/basic100/lv/8ce3df82b2b152a9.mp3",
+      "sha256": "66944f97fc1e5f9c5b5b02468de3abf8ba2ea2d4c3ef321c812ab90378050030",
+      "provider": "gtts"
+    },
+    "zē": {
+      "text": "zē",
+      "file": "audio/writing/basic100/lv/aa126712919e4613.mp3",
+      "sha256": "f0aaeface6f21a073bd43b4e60767b208a9fb7d0b3325a1cd6ecb5afc6b1ed28",
+      "provider": "gtts"
+    },
+    "ā": {
+      "text": "ā",
+      "file": "audio/writing/basic100/lv/b7b13299a028c38e.mp3",
+      "sha256": "0393571279506fba21bc368bb1d00a3708e052dabc54b7e8056bdc9e70fd26f1",
+      "provider": "gtts"
+    },
+    "čē": {
+      "text": "čē",
+      "file": "audio/writing/basic100/lv/7ce42360408da74f.mp3",
+      "sha256": "0194065cac3e284127f770b57832b704eaad186bbec8b7fd149a9228138ad580",
+      "provider": "gtts"
+    },
+    "ē": {
+      "text": "ē",
+      "file": "audio/writing/basic100/lv/00472dd3f3354a5c.mp3",
+      "sha256": "d95f3c58ddeeacee33729fadc67e169961e9dea5d05c60037babc3c04e632893",
+      "provider": "gtts"
+    },
+    "ģē": {
+      "text": "ģē",
+      "file": "audio/writing/basic100/lv/9e62b14b74891680.mp3",
+      "sha256": "8474d0fbcb4c436124583fc29c03a6ca38a7cf65f26e351587cb72558f4d9fc6",
+      "provider": "gtts"
+    },
+    "ī": {
+      "text": "ī",
+      "file": "audio/writing/basic100/lv/3ba1d857098ed0ef.mp3",
+      "sha256": "ba6be2fa5779ce8c00f967b30ea5119f72fef72ca00c2c859fb317b408cbf4aa",
+      "provider": "gtts"
+    },
+    "ķē": {
+      "text": "ķē",
+      "file": "audio/writing/basic100/lv/1394e4edb6c1db0d.mp3",
+      "sha256": "98ca35898b0294efba11735d5caa0e17e708194ea5b0176c8d6273a0fdea6cbd",
+      "provider": "gtts"
+    },
+    "ū": {
+      "text": "ū",
+      "file": "audio/writing/basic100/lv/fb2d26378886d25f.mp3",
+      "sha256": "615dc77c3d8052add623ac450c0b2fbdbd2dab2c35f03e1eccb4091c7db67c8e",
+      "provider": "gtts"
+    },
+    "žē": {
+      "text": "žē",
+      "file": "audio/writing/basic100/lv/f7ec9b0597ec0b57.mp3",
+      "sha256": "d0daee19ad7b0302671af253c16c9eedf3afbfe9b9856b03855462476e887ea7",
+      "provider": "gtts"
+    }
+  }
+}
