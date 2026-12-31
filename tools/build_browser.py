@@ -50,10 +50,11 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
         course,focused,required=project_active(course,focused)
         audio=load_active_course_audio(root,course,focused,required,source_for_clip=source_for_clip)
         active=ACTIVE_COURSES;default_direction=next(iter(active))
-        for lang,titles in {'en':['Getting started','Questions & time','Directions','Useful instructions','Needs','Everyday things','Greetings','Understanding','Numbers','Essentials'], 'lv':['Sākums','Jautājumi un laiks','Norādījumi','Noderīgi norādījumi','Vajadzības','Ikdienas lietas','Sveicieni','Saprašana','Skaitļi','Svarīgākais'], 'ru':['Начало','Вопросы и время','Указания','Полезные указания','Потребности','Повседневные вещи','Приветствия','Понимание','Числа','Самое важное']}.items():
-            locales[lang]['static']['course-basic']='Basic 100'
-            locales[lang]['static']['badge']='Basic 100 · 0.6.0'
-            locales[lang]['focusedLessons'].update({f'basic100-{i+1:02d}':title for i,title in enumerate(titles)})
+        locales={'en':locales['en']}
+        titles=['Getting started','Questions & time','Directions','Useful instructions','Needs','Everyday things','Greetings','Understanding','Numbers','Essentials']
+        locales['en']['static']['course-basic']='Basic 100'
+        locales['en']['static']['badge']='Basic 100 · 0.6.0'
+        locales['en']['focusedLessons'].update({f'basic100-{i+1:02d}':title for i,title in enumerate(titles)})
     default_source = default_direction.split('-')[0]
     default_ui = locales[default_source]
     template = (root / 'web/index.html').read_text(encoding='utf-8')
@@ -77,6 +78,10 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
         if audience:label += ' · ' + default_ui['static']['course-'+audience]
         options.append(f'<option id="direction-{direction}" value="{direction}"{selected}>{escape(label)}</option>')
     html = html.replace('<!--DIRECTIONS-->', ''.join(options))
+    if active:
+        tiles=''.join(f'<label class="course-tile"><input type="radio" name="course-direction" value="{direction}" id="course-tile-{direction}"{" checked" if direction==default_direction else ""}><span>{escape(default_ui["names"][direction.split("-")[0]]["label"]+" → "+default_ui["names"][direction.split("-")[1]]["label"])}</span></label>' for direction in active)
+        html=html.replace('<!--COURSE-TILES-->', '<div id="course-tiles" role="radiogroup" aria-labelledby="direction-caption">'+tiles+'</div>').replace('<select id="direction">','<select id="direction" hidden tabindex="-1" aria-hidden="true">')
+    else:html=html.replace('<!--COURSE-TILES-->','')
     html = html.replace('<!--ACTIVE-COURSES-->', json.dumps(active,separators=(',',':')))
     noscript = ''.join(f'<p class="error" lang="{code}">{escape(locales[code]["messages"]["noscript"])}</p>' for code in locales)
     html = html.replace('<!--NOSCRIPT-->', noscript)

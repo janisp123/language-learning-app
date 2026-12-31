@@ -28,6 +28,7 @@
       <p id="intro" class="lead"><!--TEXT:intro--></p>
       <label id="direction-caption" for="direction"><!--TEXT:direction-caption--></label>
       <select id="direction"><!--DIRECTIONS--></select>
+      <!--COURSE-TILES-->
       <div id="focused-controls" hidden>
         <label id="course-caption" for="course-selection"><!--TEXT:course-caption--></label>
         <select id="course-selection"><!--BASIC-OPTION--><option id="course-kids" value="kids" selected><!--TEXT:course-kids--></option><option id="course-adults" value="adults"><!--TEXT:course-adults--></option><option id="course-full" value="full"><!--TEXT:course-full--></option></select>
@@ -45,7 +46,7 @@
         <div class="writing-word-info"><div><p id="writing-meaning"></p><p id="writing-reading"></p></div><div id="writing-whole" class="writing-whole"></div></div>
         <p id="writing-character" class="writing-character" aria-live="polite"></p>
         <div class="writing-pad"><div id="writing-guides" class="writing-guides" aria-hidden="true"></div><canvas id="writing-ink" aria-label="Stroke tracing pad"></canvas></div>
-        <div class="writing-tools"><button id="writing-clear" type="button" class="quiet">Clear</button><button id="writing-guide" type="button" class="quiet" aria-pressed="true">Hide guide</button><button id="writing-audio" type="button" class="quiet">🔊 Word</button></div>
+        <div class="writing-tools"><button id="writing-clear" type="button" class="quiet">Clear</button><button id="writing-guide" type="button" class="quiet" aria-pressed="true">Hide guide</button><button id="writing-audio" type="button" class="quiet">🔊 Word</button><button id="writing-flag" type="button" class="quiet" aria-haspopup="dialog">Flag</button></div>
         <div class="writing-navigation"><button id="writing-prev" type="button" class="quiet">‹ Previous</button><button id="writing-next" type="button" class="primary">Next ›</button></div>
         <p id="writing-status" class="writing-hint" role="status" aria-live="polite"></p>
         <p class="writing-credit"><span id="writing-stroke-credit"></span> <span id="writing-audio-credit"></span></p>
@@ -88,6 +89,7 @@
   <dialog id="report-dialog" class="report-dialog" aria-labelledby="report-title">
     <div class="report-heading"><h2 id="report-title"><!--TEXT:report-title--></h2><button id="report-close" class="quiet" type="button"><!--TEXT:report-close--></button></div>
     <p id="report-note" class="small"><!--TEXT:report-note--></p>
+    <button id="report-pronunciation" class="quiet" type="button" hidden>Flag pronunciation</button>
     <label id="report-type-label" for="report-type"><!--TEXT:report-type-label--></label>
     <select id="report-type"><option id="report-type-question" value="question"><!--TEXT:report-type-question--></option><option id="report-type-answer" value="answer"><!--TEXT:report-type-answer--></option></select>
     <div id="report-answer-field" hidden><label id="report-answer-label" for="report-answer"><!--TEXT:report-answer-label--></label><select id="report-answer"></select></div>
@@ -98,6 +100,16 @@
     <p id="report-status" class="small" role="status" aria-live="polite"></p>
     <p class="small"><a id="report-email" href="mailto:janis@paegle.dev">janis@paegle.dev</a></p>
     <div id="report-manual" hidden><label id="report-manual-label" for="report-output"><!--TEXT:report-manual-label--></label><textarea id="report-output" readonly rows="8"></textarea></div>
+  </dialog>
+  <dialog id="issue-dialog" class="report-dialog" aria-labelledby="issue-title">
+    <div class="report-heading"><h2 id="issue-title">Flag an issue</h2><button id="issue-close" class="quiet" type="button">Close</button></div>
+    <p class="small">Flags stay in this page only. Copy or share them before reloading. Nothing is sent automatically.</p>
+    <p id="issue-context" class="small"></p>
+    <label for="issue-kind">What is wrong?</label><select id="issue-kind"></select>
+    <label for="issue-note">Optional note</label><textarea id="issue-note" rows="2" maxlength="500"></textarea>
+    <div class="practice-actions"><button id="issue-add" class="primary" type="button">Add flag</button><button id="issue-copy" class="quiet" type="button" disabled>Copy all flags</button></div>
+    <p id="issue-status" class="small" role="status" aria-live="polite"></p>
+    <textarea id="issue-output" aria-label="Saved session flags" readonly rows="5" hidden></textarea>
   </dialog>
   <dialog id="speak-dialog" class="report-dialog" aria-labelledby="speak-title" lang="en">
     <div class="report-heading">

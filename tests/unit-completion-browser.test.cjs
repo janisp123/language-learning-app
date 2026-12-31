@@ -21,7 +21,7 @@ test('unit completion banner stays in the phone viewport before and after advanc
    await page.addInitScript(()=>{HTMLMediaElement.prototype.play=function(){return Promise.reject(new Error('Test: blocked audio'));};});
    await page.goto('http://127.0.0.1:'+server.address().port);
    if(light)await page.click('#learning-theme-toggle');
-   await page.selectOption('#direction',direction);await page.click('#start');
+   await page.locator('#course-tile-'+direction).check();await page.click('#start');
    const ids=await page.evaluate(({direction,preset})=>{
     const c=JSON.parse(document.getElementById('course-data').textContent);
     const f=JSON.parse(document.getElementById('focused-data').textContent);

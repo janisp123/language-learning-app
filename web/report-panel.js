@@ -1,6 +1,6 @@
 (function(root){
  'use strict';
- const presets={kids:'Basic Kids',adults:'Basic Adults',full:'Full'};
+ const presets={kids:'Basic Kids',adults:'Basic Adults',basic:'Basic 100',full:'Full'};
  function createSnapshot(context){
   return Object.freeze({appVersion:context.appVersion,contentVersion:context.contentVersion,preset:context.preset,presetLabel:context.presetLabel||presets[context.preset],direction:context.direction,directionLabel:context.directionLabel,courseId:context.courseId,lessonId:context.lessonId,promptId:context.promptId,conceptId:context.conceptId,source:context.source,target:context.target,text:context.text,options:Object.freeze(context.options.map(o=>Object.freeze({id:o.id,text:o.text})))});
  }
@@ -11,7 +11,7 @@
   const language=answer?snapshot.target:snapshot.source;
   return ['Language learning correction',`App version: ${snapshot.appVersion}`,`Content version: ${snapshot.contentVersion}`,`Direction: ${snapshot.directionLabel} (${snapshot.direction})`,`Preset: ${presets[snapshot.preset]} (${snapshot.preset})`,`Course ID: ${snapshot.courseId}`,`Lesson ID: ${snapshot.lessonId}`,`Question ID: ${snapshot.promptId}`,`Question concept ID: ${snapshot.conceptId}`,`Question (${snapshot.source}): ${snapshot.text}`,`Correction target: ${type==='question'?'Question':'Answer'}`,...(answer?[`Answer ID: ${answer.id}`]:[]),`Original text (${language}): ${answer?answer.text:snapshot.text}`,`Proposed correction (${language}): ${proposal}`,'Options shown:',...snapshot.options.map(o=>`- [${o.id}] ${o.text}`)].join('\n');
  }
- function create(document,{getContext,message,afterClose}){
+ function create(document,{getContext,message,afterClose,openPronunciation}){
   const $=id=>document.getElementById(id),dialog=$('report-dialog');
   let snapshot=null,generation=0;
   function clear(){
@@ -39,6 +39,7 @@
   for(const id of ['report-type','report-answer'])$(id).addEventListener('change',update);
   $('report-proposal').addEventListener('input',update);
   $('report-close').addEventListener('click',reset);
+  const pronunciation=$('report-pronunciation');if(pronunciation&&openPronunciation){pronunciation.hidden=false;pronunciation.addEventListener('click',()=>{if(!snapshot)return;const pinned=snapshot;reset();openPronunciation(pinned);});}
   dialog.addEventListener('cancel',clear);
   dialog.addEventListener('close',()=>{if(!dialog.open){clear();afterClose?.();}});
   $('report-copy').addEventListener('click',async()=>{
@@ -56,6 +57,31 @@
   });
   clear();return {reset};
  }
- const api={createSnapshot,formatReport,create};
+ function createFlags(document){
+  const $=id=>document.getElementById(id),dialog=$('issue-dialog');
+  if(!dialog)return null;
+  const list=new Map();let snapshot=null,returnFocus=null;
+  function update(text=''){
+   $('issue-output').value=[...list.values()].join('\n\n');$('issue-output').hidden=!list.size;$('issue-copy').disabled=!list.size;
+   $('issue-status').textContent=(text?text+' ':'')+list.size+' session flag'+(list.size===1?'':'s')+'.';
+  }
+  function open(context,focus){
+   if(!context?.options?.length||dialog.open)return;
+   snapshot=context;returnFocus=focus;$('issue-note').value='';$('issue-kind').replaceChildren();
+   for(const [i,o] of context.options.entries()){const e=document.createElement('option');e.value=String(i);e.textContent=o.kind+': '+o.text;$('issue-kind').append(e);}
+   $('issue-context').textContent=[context.direction,context.mode,context.word,context.glyph?'Glyph '+context.glyph:'',context.group?'Reading group '+context.group+' — '+context.reading:''].filter(Boolean).join(' · ');
+   update();dialog.showModal();$('issue-kind').focus();
+  }
+  $('issue-add').addEventListener('click',()=>{
+   if(!snapshot)return;const o=snapshot.options[Number($('issue-kind').value)];if(!o)return;
+   const note=$('issue-note').value.trim(),key=JSON.stringify([snapshot.direction,snapshot.mode,snapshot.itemId,snapshot.promptId,snapshot.glyph,o.kind,o.language||snapshot.language,o.clip,o.text]);
+   const report=['Language learning issue','Direction: '+snapshot.direction,'Mode: '+snapshot.mode,'Item ID: '+snapshot.itemId,'Prompt ID: '+snapshot.promptId,...(snapshot.word?['Full word: '+snapshot.word]:[]),...(snapshot.glyph?['Glyph: '+snapshot.glyph,'Reading group: '+snapshot.group,'Expected reading: '+snapshot.reading]:[]),'Issue: '+o.kind,'Language: '+(o.language||snapshot.language),'Expected text: '+o.text,...(o.clip?['Clip key: '+(o.language||snapshot.language)+':'+o.clip]:[]),...(note?['Note: '+note]:[])].join('\n');
+   const duplicate=list.has(key);list.set(key,report);$('issue-note').value='';update(duplicate?'Flag updated.':'Flag added.');
+  });
+  $('issue-copy').addEventListener('click',async()=>{if(!list.size)return;const text=$('issue-output').value;try{await root.navigator.clipboard.writeText(text);update('Copied.');}catch{update('Select and copy the report below.');$('issue-output').focus();$('issue-output').select();}});
+  $('issue-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{snapshot=null;returnFocus?.focus();returnFocus=null;});
+  update();return {open};
+ }
+ const api={createSnapshot,formatReport,create,createFlags};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.LanguageReport=api;
 })(globalThis);

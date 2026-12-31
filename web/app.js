@@ -18,7 +18,8 @@
       const dark = document.documentElement.dataset.theme === 'dark';
       $('learning-theme-toggle').textContent = dark ? '☀' : '☾';
       $('learning-theme-toggle').setAttribute('aria-pressed', String(dark));
-      $('theme-color').setAttribute('content', dark ? '#14261f' : '#183f36');
+      const theme=document.documentElement.dataset.courseTheme;
+      $('theme-color').setAttribute('content', theme==='ru'?(dark?'#26171e':'#fff7eb'):theme==='ja'?(dark?'#142137':'#f3f5fc'):(dark?'#14261f':'#183f36'));
     }
     $('learning-theme-toggle').addEventListener('click', () => {
       document.documentElement.dataset.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
@@ -50,7 +51,15 @@
     function t(key, values = {}) {
       return messages.messages[key].replace(/\{(\w+)\}/g, (_, name) => String(values[name]));
     }
+    const flags=activeCourses&&globalThis.LanguageReport?.createFlags(document);
+    function openListeningFlag(pinned){
+      const bindings=[{kind:'Wrong prompt pronunciation',language:pinned.source,id:pinned.conceptId,text:pinned.text},...pinned.options.map(o=>({kind:'Wrong answer pronunciation',language:pinned.target,id:o.id,text:o.text}))];
+      const options=bindings.filter(b=>audioPack.clips[b.language]?.[b.id]?.text===b.text).map(b=>({...b,clip:b.id}));
+      flags?.open({direction:pinned.direction,mode:'Listening',itemId:pinned.conceptId,promptId:pinned.promptId,word:pinned.text,language:pinned.source,options},$('report-open'));
+    }
+    $('writing-flag')?.addEventListener('click',()=>flags?.open(writing?.flagContext(),$('writing-flag')));
     const reports = globalThis.LanguageReport?.create(document, {
+      openPronunciation:flags?openListeningFlag:null,
       message: t,
       getContext: () => shown && state?.phase === 'learning' ? {
         ...shown, appVersion: $('app-version').getAttribute('content'), contentVersion: course.contentVersion,
@@ -61,7 +70,7 @@
       afterClose: () => {
         if (!$('practice').hidden) $('report-open').focus();
         else if (!$('finished').hidden) $('finished-title').focus();
-        else $('direction').focus();
+        else (activeCourses&&$('course-tiles')?$('course-tiles').querySelector('input:checked'):$('direction'))?.focus();
       }
     });
     function localize() {
@@ -76,6 +85,7 @@
       $('report-open').title = t('reportOpen');
       for (const [id, value] of Object.entries(messages.static)) $(id).textContent = value;
       if (activeCourses) {
+        document.documentElement.dataset.courseTheme=$('direction').value==='en-ja'?'ja':'ru';renderTheme();
         $('direction-caption').textContent = 'Choose a course';
         $('alphabet-start').hidden=false;
         $('intro').textContent = 'Each direction uses the same 100 essential words and short phrases.';
@@ -92,7 +102,9 @@
       }
     }
     localize();
+    if(activeCourses&&$('course-tiles'))for(const tile of $('course-tiles').querySelectorAll('input'))tile.addEventListener('change',()=>{if(tile.checked){$('direction').value=tile.value;$('direction').dispatchEvent(new Event('change'));}});
     $('direction').addEventListener('change', () => {
+      if(activeCourses&&$('course-tiles'))for(const tile of $('course-tiles').querySelectorAll('input'))tile.checked=tile.value===$('direction').value;
       setup(); selectCourse(); localize();
       if (loadFailed) $('error').textContent = t('error');
     });
@@ -151,7 +163,7 @@
       cancelAdvance();
       writing?.reset();mode='listening';alphabet=null;state = null; shown = null; pending = null;
         $('mode-listening').hidden=false;$('mode-writing').hidden=false;$('alphabet-exit').hidden=true;
-      screen('setup'); $('direction').focus();
+      screen('setup'); (activeCourses&&$('course-tiles')?$('course-tiles').querySelector('input:checked'):$('direction'))?.focus();
     }
     function begin() {
       cancelAdvance();writing?.reset();mode='listening';

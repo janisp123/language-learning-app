@@ -79,7 +79,7 @@ test('a learner can build, recall and return to the exact quiz in both courses',
       });
       await page.setContent(html);
       if (pair === 'en-ja') await page.click('#learning-theme-toggle');
-      await page.selectOption('#direction', pair);
+      await page.locator('#course-tile-'+pair).check();
       assert.equal(await page.isVisible('#course-selection'), false);
       assert.equal(await page.locator('#course-selection').inputValue(),audience);
       await page.click('#speak-start');

@@ -70,6 +70,9 @@ def load_all_course_audio(root:Path, legacy_course:dict, focused_data:dict, *, s
 def load_active_course_audio(root, course, focused, required, *, source_for_clip=None):
     manifest=read_module(root/'content','basic100/audio.json')
     require(manifest.get('contentVersion')==focused['contentVersion'],'stale Basic audio revision')
-    require(set(manifest['clips'])==set(required) and all(set(manifest['clips'][l])==ids for l,ids in required.items()),'Basic audio coverage differs')
+    require(set(required)<=set(manifest['clips']) and all(set(manifest['clips'][l])==ids for l,ids in required.items()),'Basic audio coverage differs')
+    manifest={**manifest,'clips':{l:manifest['clips'][l] for l in required}}
     bank={**course,'contentVersion':focused['contentVersion']}
-    return load_audio(root,bank,{**manifest,'directions':course['directions']},source_for_clip=source_for_clip)
+    result=load_audio(root,bank,{**manifest,'directions':course['directions']},source_for_clip=source_for_clip)
+    result['ui']={l:result['ui'][l] for l in {d.split('-')[0] for d in course['directions']}}
+    return result

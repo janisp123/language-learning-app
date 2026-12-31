@@ -10,10 +10,10 @@ test('dark mode carries into learning without saving a preference and survives l
  assert.equal(new URL(page.url()).hash,'','one-use theme handoff must be removed');assert.equal(await page.evaluate(()=>history.state),null);
  assert.equal(await page.locator('#learning-theme-toggle').count(),1);
  for(const [direction,label]of[['en-ja','Dark mode'],['en-ru','Dark mode']]){
-  await page.selectOption('#direction',direction);assert.equal(await page.locator('#learning-theme-toggle').getAttribute('aria-label'),label);assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+  await page.locator('#course-tile-'+direction).check();assert.equal(await page.locator('#learning-theme-toggle').getAttribute('aria-label'),label);assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
  }
- await page.selectOption('#direction','en-ja');await page.locator('#start').click();
- assert.equal(await page.locator('.question-card').evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(29, 52, 41)');
+ await page.locator('#course-tile-'+'en-ja').check();await page.locator('#start').click();
+ assert.equal(await page.locator('.question-card').evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(32, 46, 72)');
  const speaker=page.locator('.answer-replay').first(),row=page.locator('.answer-option').first(),answer=row.locator('.choice');
  await page.mouse.move(0,0);
  const answerBackground=await answer.evaluate(e=>getComputedStyle(e).backgroundColor);
@@ -32,7 +32,7 @@ test('dark mode carries into learning without saving a preference and survives l
  await page.locator(`[data-option-id="${first}"]`).click();await page.locator('#learning-theme-toggle').click();await page.waitForFunction(()=>document.getElementById('progress').value===1);assert.equal(await page.locator('#progress').getAttribute('value'),'1');assert.equal(await page.locator('html').getAttribute('data-theme'),'light');
  await page.locator('#learning-theme-toggle').focus();await page.keyboard.press('Space');assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');assert.equal(await page.locator('#progress').getAttribute('value'),'1');
  await page.locator('#restart').click();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');assert.equal(await page.locator('#progress').getAttribute('value'),'0');
- await page.locator('#change').click();await page.selectOption('#direction','en-ru');assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+ await page.locator('#change').click();await page.locator('#course-tile-'+'en-ru').check();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
  for(const width of[320,1280]){await page.setViewportSize({width,height:900});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
  assert.deepEqual(await page.evaluate(()=>[localStorage.length,sessionStorage.length,document.cookie]),[0,0,'']);await page.reload();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');assert.ok(await page.locator('#setup').isVisible());assert.equal(new URL(page.url()).hash,'');await page.goto(base);await page.locator('#theme-toggle').click();
  assert.equal(await page.locator('html').getAttribute('data-theme'),'light');

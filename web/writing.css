@@ -40,3 +40,6 @@
 .writing-guides .cursive-rule.baseline{stroke:#a8bed6;stroke-width:1;stroke-dasharray:none}
 
 #alphabet-exit{grid-column:1/-1}
+.writing-tools{grid-template-columns:repeat(4,minmax(0,1fr))}
+#writing-flag{min-height:44px}
+#issue-dialog textarea{width:100%}

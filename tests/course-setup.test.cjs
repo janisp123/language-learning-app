@@ -2,10 +2,11 @@ const {test}=require('node:test');const assert=require('node:assert/strict');con
 test('built active allowlist includes only exact existing 100-item courses with complete audio',()=>{
  const html=fs.readFileSync('dist/language-learning-test.html','utf8');const data=id=>JSON.parse(html.match(new RegExp('id="'+id+'">([\\s\\S]*?)<\\/script>'))[1]);
  const active=data('active-courses'),legacy=data('course-data'),focused=data('focused-data'),audio=data('audio-data');
- assert.deepEqual(active,Object.fromEntries(['en-ru','en-ja','lv-en','lv-ru','ru-lv','ru-en'].map(d=>[d,'basic'])));assert.deepEqual(legacy.lessons,[]);assert.deepEqual(audio.directions,Object.keys(active));assert.deepEqual(Object.keys(audio.clips).sort(),['en','ja','lv','ru']);assert.deepEqual([...html.matchAll(/<option id="direction-[^"]+" value="([^"]+)"/g)].map(m=>m[1]),Object.keys(active));
+ assert.deepEqual(active,Object.fromEntries(['en-ru','en-ja'].map(d=>[d,'basic'])));assert.deepEqual(legacy.lessons,[]);assert.deepEqual(audio.directions,Object.keys(active));assert.deepEqual(Object.keys(audio.clips).sort(),['en','ja','ru']);assert.deepEqual([...html.matchAll(/<option id="direction-[^"]+" value="([^"]+)"/g)].map(m=>m[1]),Object.keys(active));
  const E=require('../core/engine.js'),S=require('../core/course-selection.js');
- assert.throws(()=>S.select(legacy,focused,'adults','en-ru'));assert.throws(()=>S.select(legacy,focused,'kids','en-ja'));assert.throws(()=>S.select(legacy,focused,'basic','en-lv'));
- const required={en:new Set(),ru:new Set(),ja:new Set(),lv:new Set()};const canonical=require('../content/basic100.json').rows.map(p=>p.id);
+ assert.throws(()=>S.select(legacy,focused,'adults','en-ru'));assert.throws(()=>S.select(legacy,focused,'kids','en-ja'));for(const disabled of ['en-lv','lv-en','lv-ru','ru-en','ru-lv'])assert.throws(()=>S.select(legacy,focused,'basic',disabled));
+ assert.deepEqual(Object.keys(data('writing-data').targets).sort(),['ja','ru']);assert.ok(legacy.phrases.every(p=>!Object.hasOwn(p,'lv')));
+ const required={en:new Set(),ru:new Set(),ja:new Set()};const canonical=require('../content/basic100.json').rows.map(p=>p.id);
  for(const [direction,preset] of Object.entries(active)){
   const course=E.validateCourse(S.select(legacy,focused,preset,direction));const prompts=course.lessons.flatMap(l=>l.prompts);
   assert.equal(course.lessons.length,10);assert.equal(prompts.length,100);assert.equal(new Set(prompts.map(p=>p.phraseId)).size,100);assert.deepEqual(prompts.map(p=>p.phraseId),canonical);
@@ -13,7 +14,7 @@ test('built active allowlist includes only exact existing 100-item courses with 
  }
  for(const [language,ids] of Object.entries(required))assert.deepEqual(Object.keys(audio.clips[language]).filter(id=>language==='en'||!id.startsWith('sentence:')).sort(),[...ids].sort());
 });
-test('setup exposes exactly six owner-selected courses, dark on fresh load with no saved preference',{skip:!chromium||!fs.existsSync('/usr/bin/chromium')?'Optional Chromium unavailable':false},async()=>{
+test('setup exposes exactly two owner-selected courses, dark on fresh load with no saved preference',{skip:!chromium||!fs.existsSync('/usr/bin/chromium')?'Optional Chromium unavailable':false},async()=>{
  const server=http.createServer((_req,res)=>{res.setHeader('Content-Type','text/html; charset=utf-8');res.end(fs.readFileSync('dist/language-learning-test.html'));});await new Promise(r=>server.listen(0,'127.0.0.1',r));
  const browser=await chromium.launch({executablePath:'/usr/bin/chromium',headless:true,args:['--no-sandbox']});
  try{
@@ -23,9 +24,10 @@ test('setup exposes exactly six owner-selected courses, dark on fresh load with 
  assert.deepEqual(await page.locator('#course-selection option').evaluateAll(es=>es.map(e=>e.value)),['basic','kids','adults','full']);
  assert.equal(await page.locator('#original-course').count(),0);assert.equal(await page.locator('#learner-audience').count(),0);
  assert.ok(await page.evaluate(()=>!!(document.getElementById('direction').compareDocumentPosition(document.getElementById('course-selection'))&Node.DOCUMENT_POSITION_FOLLOWING)));
- const directions=await page.locator('#direction option').evaluateAll(es=>es.map(e=>e.value));assert.deepEqual(directions,['en-ru','en-ja','lv-en','lv-ru','ru-lv','ru-en']);
+ assert.equal(await page.locator('#direction').isVisible(),false);
+ const directions=await page.locator('#course-tiles input').evaluateAll(es=>es.map(e=>e.value));assert.deepEqual(directions,['en-ru','en-ja']);
  for(const direction of directions){
-  await page.selectOption('#direction',direction);const choice='basic';assert.equal(await page.locator('#course-selection').inputValue(),choice);await page.click('#start');
+  await page.locator('#course-tile-'+direction).check();const choice='basic';assert.equal(await page.locator('#course-selection').inputValue(),choice);await page.click('#start');
   assert.match(await page.locator('#lesson-label').textContent(),/10/);assert.equal(await page.locator('.choice').count(),4);
   assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');await page.click('#change');
  }

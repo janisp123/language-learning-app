@@ -44,11 +44,12 @@ class OnDemandAudioTest(unittest.TestCase):
                     self.assertEqual((output / 'learn/audio' / name).read_bytes(), data)
                     expected_files.add(name)
                     count += 1
-            self.assertEqual(set(offline_pack['clips']), {'en','lv','ru','ja'})
+            self.assertEqual(set(offline_pack['clips']), {'en','ru','ja'})
             self.assertGreaterEqual(count, 300)
             self.assertLess(count, 600)
             self.assertEqual(fast_writing['courses'], offline_writing['courses'])
             self.assertEqual(fast_writing['targets'].keys(), offline_writing['targets'].keys())
+            self.assertEqual(set(offline_writing['targets']), {'ru','ja'})
             for direction, original_course in offline_writing['targets'].items():
                 fast_course = fast_writing['targets'][direction]
                 self.assertEqual({k:v for k,v in fast_course.items() if k != 'clips'},
