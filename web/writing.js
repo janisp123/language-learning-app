@@ -19,6 +19,7 @@ function create(document,data,{playWord,playReading,stopAudio,onComplete}){
  }
  function makeGuide(glyph){
   const svg=document.createElementNS(NS,'svg');svg.setAttribute('viewBox','0 0 '+D+' '+D);svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+  if(shown.target==='ru'){for(const [y,kind] of [[18,'cap'],[39,'height'],[76,'baseline'],[101,'descender']]){const line=document.createElementNS(NS,'line');line.setAttribute('x1','6');line.setAttribute('x2','103');line.setAttribute('y1',String(y));line.setAttribute('y2',String(y));line.setAttribute('class','cursive-rule '+kind);line.setAttribute('aria-hidden','true');svg.append(line)}}
   for(const d of course.glyphs[glyph]){const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('class','guide');svg.append(p)}
   for(const d of course.glyphs[glyph]){const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('class','fill');p.style.opacity='0';svg.append(p)}
   const dot=document.createElementNS(NS,'circle');dot.setAttribute('r','2.3');dot.setAttribute('class','start-dot');svg.append(dot);$('writing-guides').replaceChildren(svg);
@@ -52,7 +53,7 @@ function create(document,data,{playWord,playReading,stopAudio,onComplete}){
   $('writing-step').textContent='Lesson '+(state.lessonIndex+1)+' · Word '+(state.promptIndex+1)+' / 10';
   $('writing-progress').textContent=state.consecutive+' / 10 correct';
   $('writing-meaning').textContent=question.text;
-  $('writing-reading').textContent=question.target==='ja'?entry.groups.map(g=>g[1]).join(''):'Trace each letter · letter names';
+  $('writing-reading').textContent=question.target==='ja'?entry.groups.map(g=>g[1]).join(''):'Cursive practice · letter names';
   $('writing-reading').lang=question.target==='ja'?'ja':'en';
   const attr=$('writing-stroke-credit');attr.replaceChildren();
   const a=course.attribution;attr.append(document.createTextNode(shown.target==='ja'?'Stroke paths adapted from ':'Stroke paths: '));
