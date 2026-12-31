@@ -205,8 +205,18 @@
       const result=pending;cancelAdvance();writing.hide();mode=next;
       if(result)finishTransition(result);else render();
     }
-    $('mode-listening').addEventListener('click',()=>changeMode('listening'));
-    $('mode-writing').addEventListener('click',()=>changeMode('writing'));
+    for(const next of ['listening','writing']){
+      const button=$('mode-'+next);let touch=null;
+      button.addEventListener('pointerdown',e=>{
+        if(e.pointerType==='touch'&&e.isPrimary&&e.button===0)touch={id:e.pointerId,x:e.clientX,y:e.clientY};
+      });
+      button.addEventListener('pointercancel',e=>{if(touch?.id===e.pointerId)touch=null;});
+      button.addEventListener('pointerup',e=>{
+        if(touch?.id!==e.pointerId)return;const start=touch;touch=null;
+        if(e.target===button&&Math.hypot(e.clientX-start.x,e.clientY-start.y)<=10)changeMode(next);
+      });
+      button.addEventListener('click',()=>changeMode(next));
+    }
     function render(clearFeedback = true) {
       const lesson = course.lessons[state.lessonIndex];
       shown = E.question(course, state);
