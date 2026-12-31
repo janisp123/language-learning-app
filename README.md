@@ -4,7 +4,7 @@
 
 Two active directions share one practical Basic 100 curriculum: English to Russian or Japanese. The same 100 concepts and order apply to both. Older course definitions and recordings remain archived. Free to try in a browser, with pronunciation and no account or installation.
 
-**Source review build 0.6.1.** Publication is verified separately. The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
+**Source review build 0.6.2.** Publication is verified separately. The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
 
 I'm Janis. I wanted a simple way to practise useful everyday words and phrases, and a chance to see how far an idea could go with AI assistance. I use ChatGPT and Codex to help turn requirements into code, tests and working applications. This is a hobby project: I enjoy experimenting, checking the results and learning as I build.
 
@@ -22,9 +22,9 @@ Each of the ten conversations gives you a model, two lines to assemble and two m
 
 - Two selectable learning directions share 100 items in ten short lessons, beginning with yes, no, here, there, I, you, mom, dad, son, brother (older), school and teacher.
 - The former Full 510-item bank and the superseded curriculum remains in source/history, not normal selection, publication or routine updates. Stable IDs and existing recordings are unchanged.
-- Prompts and interface follow the course source language. Japanese answers use standard Japanese script.
+- Prompts and interface follow the course source language. Japanese beginner answers and conversation practice display hiragana first, including deliberate beginner hiragana spellings of loanwords; original Japanese spelling and recorded pronunciation remain preserved.
 - Recorded pronunciation for every item and answer choice in both directions. The current prompt attempts playback automatically; its speaker replays it if autoplay is blocked. Each answer has its own speaker, which plays without submitting an answer.
-- Listening / Writing toggle for both active directions: trace one symbol at a time in the same lesson order, with recorded whole-word audio, contextual Japanese readings and Russian letter names. A separate Learn alphabet mode practises the full Russian alphabet in upper/lowercase, or basic Japanese hiragana and katakana. It does not change quiz scoring or progress. No saved learning state.
+- Listening / Writing toggle for both active directions: trace one symbol at a time in the same lesson order, with recorded whole-word audio, contextual Japanese readings and Russian letter names. A separate Learn alphabet mode practises the full Russian alphabet in upper/lowercase, or basic Japanese hiragana. It does not change quiz scoring or progress. No saved learning state.
 - A responsive browser interface with light/dark mode. The project website has EN/RU/LV reading controls; the learning interface follows the source language.
 - Offline practice after downloading the self-contained HTML. No accounts, ads or tracking in the app.
 

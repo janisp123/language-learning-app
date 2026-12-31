@@ -8,7 +8,10 @@ test('built active allowlist includes only exact existing 100-item courses with 
  assert.deepEqual(Object.keys(data('writing-data').targets).sort(),['ja','ru']);assert.ok(legacy.phrases.every(p=>!Object.hasOwn(p,'lv')));
  const required={en:new Set(),ru:new Set(),ja:new Set()};const rows=require('../content/basic100.json').rows, canonical=rows.map(p=>p.id);
  const first=rows.slice(0,12);assert.deepEqual(first.map(p=>p.en),['yes','no','here','there','I','you','mom','dad','son','brother (older)','school','teacher']);
- const writing=data('writing-data');for(const lang of ['ru','ja'])for(const row of first){assert.equal(writing.targets[lang].entries[row.id].text,row[lang]);assert.equal(audio.clips[lang][row.id].text,row[lang]);}for(const row of first)assert.equal(audio.clips.en[row.id].text,row.en);
+ const writing=data('writing-data'),hira=writing.targets.ja;assert.equal(hira.alphabetOrder.length,46);
+ assert.deepEqual(first.map(row=>hira.entries[row.id].text),['はい','いいえ','ここ','そこ','わたし','あなた','おかあさん','おとうさん','むすこ','あに','がっこう','せんせい']);
+ for(const row of rows){const jp=hira.entries[row.id];assert.equal(jp.originalText,row.ja);assert.doesNotMatch(jp.text,/[\p{Script=Han}\p{Script=Katakana}]/u);assert.equal(audio.clips.ja[row.id].text,jp.text);assert.equal(legacy.phrases.find(p=>p.id===row.id).ja,jp.text);assert.equal(writing.targets.ru.entries[row.id].text,row.ru);assert.equal(audio.clips.ru[row.id].text,row.ru);assert.equal(audio.clips.en[row.id].text,row.en);}
+ assert.equal(hira.entries['vocab-0001'].text,'こんにちは');assert.equal(hira.entries['focus-s08'].text,'なまえはなんですか');assert.equal(hira.entries['basic100-023'].text,'これをとってください');
  for(const [direction,preset] of Object.entries(active)){
   const course=E.validateCourse(S.select(legacy,focused,preset,direction));const prompts=course.lessons.flatMap(l=>l.prompts);
   assert.equal(course.lessons.length,10);assert.equal(prompts.length,100);assert.equal(new Set(prompts.map(p=>p.phraseId)).size,100);assert.deepEqual(prompts.map(p=>p.phraseId),canonical);

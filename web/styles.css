@@ -131,3 +131,5 @@
 :root[data-theme="dark"][data-course-theme="ja"]{--course-secondary:#293a5a;--course-secondary-ink:#eef1fc}
 [data-course-theme] :is(.quiet,.question-replay,.learning-theme-toggle){background:var(--course-secondary);color:var(--course-secondary-ink);border-color:var(--course-border)}
 [data-course-theme] :is(.quiet,.question-replay,.learning-theme-toggle):hover{background:var(--course-secondary);filter:brightness(.94)}
+/* Momentary setup actions are not selected course options. */
+[data-course-theme] #setup > :is(#start,#alphabet-start,#speak-start){background:var(--course-secondary);color:var(--course-secondary-ink);border-color:var(--course-border)}

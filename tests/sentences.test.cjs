@@ -14,12 +14,17 @@ test('both Basic courses have ten dialogues with new prompts, meaningful choices
     const used = new Set(), full = new Set();
     assert.equal(audience, 'basic');
     assert.equal(units.length, 10);
-    assert.deepEqual(units, require('../content/sentences/' + direction + '.json'));
+    const originals=require('../content/sentences/' + direction + '.json');
+    if(!japanese)assert.deepEqual(units, originals);
+    else for(const [index,u] of units.entries()){
+      assert.equal(u.title,originals[index].title);assert.equal(u.challenge,originals[index].challenge);assert.doesNotMatch(u.tip,/[\p{Script=Han}\p{Script=Katakana}]/u);
+      for(const [i,item] of u.items.entries()){const original=originals[index].items[i];assert.equal(item[0],original[0]);assert.equal(item[2],original[2]);assert.equal(item[4],original[1]);assert.equal(item[1].replaceAll('|',''),item[3]);assert.doesNotMatch(item[1],/[\p{Script=Han}\p{Script=Katakana}]/u);}
+    }
     for (const {items} of units) {
       assert.equal(items.length, 6);
       assert.equal(new Set(items.map(item => item[1].replaceAll('|', ''))).size, 6);
       for (const item of items) {
-        const line=item[1].split('|').join(japanese?'':' ');full.add('dialogue:'+line);
+        const line=(item[4]||item[1]).split('|').join(japanese?'':' ');full.add('dialogue:'+line);
         assert.equal(clips['dialogue:'+line]?.text,line);
         assert.match(clips['dialogue:'+line].src,/^data:audio\/mpeg;base64,/);
         assert.match(item[1], japanese ? /[ぁ-んァ-ヺ一-龯]/u : /[а-яё]/iu);
@@ -29,8 +34,9 @@ test('both Basic courses have ten dialogues with new prompts, meaningful choices
         } else assert.ok(item[1].replaceAll('|', ' ').split(' ').length <= 12);
       }
       for (const i of [2, 3]) {
-        const answer = items[i][1].split('|');
-        const tiles = withExtra(answer, items[5 - i][1].split('|'));
+        const answer = (items[i][4]||items[i][1]).split('|');
+        const tiles = withExtra(answer, (items[5-i][4]||items[5-i][1]).split('|'));
+        if(japanese){const mapping=new Map([...items[5-i][4].split('|').map((x,k)=>[x,items[5-i][1].split('|')[k]]),...answer.map((x,k)=>[x,items[i][1].split('|')[k]])]);assert.equal(new Set(tiles.map(x=>mapping.get(x))).size,new Set(tiles).size);}
         assert.equal(tiles.length, answer.length + 1);
         for (const tile of tiles) {
           used.add('sentence:'+tile);
@@ -88,7 +94,7 @@ test('a learner can build, recall and return to the exact quiz in both courses',
       assert.equal(await page.locator('#course-selection').inputValue(),audience);
       await page.click('#speak-start');
       await page.click('.speech-model button');
-      const first=units[0].items[0][1].split('|').join(pair==='en-ja'?'':' ');
+      const first=(units[0].items[0][4]||units[0].items[0][1]).split('|').join(pair==='en-ja'?'':' ');
       assert.deepEqual(await page.evaluate(() => window.spoken), []);
       assert.equal(await page.locator('#audio-media').getAttribute('src'),audio.clips[pair.split('-')[1]]['dialogue:'+first].src);
       assert.match(await page.textContent('#speak-status'), /Recording unavailable/);
@@ -131,7 +137,7 @@ test('a learner can build, recall and return to the exact quiz in both courses',
             }
             next();
             check($('.speech-model strong').textContent === value, 'solution');
-            if (pair === 'en-ja') check($('.speech-reading').textContent === line[3], 'reading');
+            if (pair === 'en-ja') check(line[3]===value?!$('.speech-reading'):$('.speech-reading')?.textContent===line[3], 'reading');
             fit();
             next();
           }

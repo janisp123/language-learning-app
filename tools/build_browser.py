@@ -9,6 +9,7 @@ from focused_loader import load_focused_content
 
 from active_courses import ACTIVE_COURSES, project_active
 from writing_loader import load_writing
+from hiragana import project_dialogues
 from sentence_audio import add_sentence_audio, add_dialogue_audio
 
 def load_sentences(root: Path, focused):
@@ -53,13 +54,18 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
         locales={'en':locales['en']}
         titles=['Family & basics','People & school','Questions & actions','Instructions','Needs','Everyday things','Greetings','Questions & directions','Time & numbers','More essentials']
         locales['en']['static']['course-basic']='Basic 100'
-        locales['en']['static']['badge']='Basic 100 · 0.6.1'
+        locales['en']['static']['badge']='Basic 100 · 0.6.2'
         locales['en']['focusedLessons'].update({f'basic100-{i+1:02d}':title for i,title in enumerate(titles)})
     default_source = default_direction.split('-')[0]
     default_ui = locales[default_source]
     template = (root / 'web/index.html').read_text(encoding='utf-8')
     css = (root / 'web/styles.css').read_text(encoding='utf-8') + '\n' + (root/'web/writing.css').read_text(encoding='utf-8')
     writing = None if archive_review else load_writing(root,course,focused,source_for_clip=source_for_clip)
+    if active:
+        for phrase in course['phrases']:
+            ident=phrase['id'];display=writing['targets']['ja']['entries'][ident]['text']
+            phrase['ja']=display;audio['clips']['ja'][ident]['text']=display
+        require(len({p['ja'] for p in course['phrases']})==len(course['phrases']),'ambiguous hiragana Basic words')
     engine = (root / 'core/engine.js').read_text(encoding='utf-8')
     app = (root / 'web/app.js').read_text(encoding='utf-8')
     data = json.dumps(course, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
@@ -93,6 +99,7 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
     if not archive_review:
         add_sentence_audio(root, sentence_packs, audio, source_for_clip=source_for_clip)
         add_dialogue_audio(root, sentence_packs, audio, source_for_clip=source_for_clip)
+        project_dialogues(root,sentence_packs)
     practice = json.dumps(sentence_packs, ensure_ascii=False, separators=(',', ':'))
     html = html.replace('<!--SENTENCES-->', practice.replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026'))
     module = (root/'web/sentences.js').read_text(encoding='utf-8')

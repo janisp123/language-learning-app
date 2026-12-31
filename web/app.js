@@ -54,7 +54,7 @@
     }
     const flags=activeCourses&&globalThis.LanguageReport?.createFlags(document);
     function openListeningFlag(pinned){
-      const bindings=[{kind:'Wrong prompt pronunciation',language:pinned.source,id:pinned.conceptId,text:pinned.text},...pinned.options.map(o=>({kind:'Wrong answer pronunciation',language:pinned.target,id:o.id,text:o.text}))];
+      const bindings=[{kind:'Wrong prompt pronunciation',language:pinned.source,id:pinned.conceptId,text:pinned.text},...pinned.options.map(o=>({kind:'Wrong answer pronunciation',language:pinned.target,id:o.id,text:o.text,originalText:o.originalText}))];
       const options=bindings.filter(b=>audioPack.clips[b.language]?.[b.id]?.text===b.text).map(b=>({...b,clip:b.id}));
       flags?.open({direction:pinned.direction,mode:'Listening',itemId:pinned.conceptId,promptId:pinned.promptId,word:pinned.text,language:pinned.source,options},$('report-open'));
     }
@@ -63,7 +63,7 @@
       openPronunciation:flags?openListeningFlag:null,
       message: t,
       getContext: () => shown && state?.phase === 'learning' ? {
-        ...shown, appVersion: $('app-version').getAttribute('content'), contentVersion: course.contentVersion,
+        ...shown, options:shown.options.map(o=>({...o,originalText:shown.target==='ja'?writingData?.targets?.ja?.entries?.[o.id]?.originalText:undefined})), appVersion: $('app-version').getAttribute('content'), contentVersion: course.contentVersion,
         preset: focusedData ? $('course-selection').value : 'full',
         presetLabel: focusedData ? $('course-selection').selectedOptions[0].textContent : messages.static['course-full'],
         directionLabel: `${messages.names[shown.source].label} → ${messages.names[shown.target].label}`

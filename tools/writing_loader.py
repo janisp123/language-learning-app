@@ -1,6 +1,7 @@
 """One validated, deduplicated writing pack per target language."""
 import base64,hashlib,unicodedata
 from content_loader import read_module,require,text
+from hiragana import project_entry
 
 ALPHABETS={'en':'abcdefghijklmnopqrstuvwxyz','lv':'aābcčdeēfgģhiījkķlļmnņoprsštuūvzž','ru':'абвгдеёжзийклмнопрстуфхцчшщъыьэюя','ja':'あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをん'}
 def writable(value):return ''.join(c for c in value if unicodedata.category(c)[0] not in ('P','Z'))
@@ -16,7 +17,7 @@ def load_target(root,bank,lang,names,source_for_clip=None):
     require(reading_data.get('schemaVersion')==stroke_data.get('schemaVersion')==1 and stroke_data.get('viewBox')==109,'invalid writing data schema')
     entries=reading_data['entries'];require(set(entries)==set(bank) and len(entries)==100,'writing must cover exact Basic100')
     letters=ALPHABETS[lang];alphabet=[]
-    if lang=='ja':alphabet=[(c,'お' if c=='を' else c) for c in letters]+[(chr(ord(c)+0x60),'お' if c=='を' else c) for c in letters]
+    if lang=='ja':alphabet=[(c,'お' if c=='を' else c) for c in letters]
     else:alphabet=[(form,names[lang][c]) for c in letters for form in (c.upper(),c)]
     alphabet_entries={'alphabet:'+ch:{'text':ch,'groups':[[ch,reading]]} for ch,reading in alphabet}
     needed=set();readings=set()
@@ -24,6 +25,9 @@ def load_target(root,bank,lang,names,source_for_clip=None):
         if ident in bank:require(item.get('text')==bank[ident][lang],'writing text differs from canonical word')
         groups=item.get('groups');require(isinstance(groups,list) and groups and all(isinstance(g,list) and len(g)==2 and all(text(x) for x in g) for g in groups),'invalid contextual group')
         require(''.join(g[0] for g in groups)==writable(item['text']),'writing group order differs');needed.update(writable(item['text']));readings.update(g[1] for g in groups)
+    if lang=='ja':
+        entries={ident:project_entry(item) for ident,item in entries.items()}
+        needed={c for item in {**entries,**alphabet_entries}.values() for c in writable(item['text'])}
     require(needed<=set(glyphs),'missing writing glyphs: '+''.join(sorted(needed-set(glyphs))))
     glyphs={k:glyphs[k] for k in sorted(needed)};require(all(isinstance(paths,list) and paths and all(text(x) and x.startswith('M') for x in paths) for paths in glyphs.values()),'writing path coverage differs')
     require(all(text(attribution.get(k)) for k in ('title','author','license','source','modifications')),'missing stroke attribution')

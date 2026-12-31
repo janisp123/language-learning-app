@@ -43,7 +43,8 @@
       el.addEventListener('click', click);
       return el;
     };
-    const pieces = item => item[1].split('|');
+    const pieces = item => (item[4]||item[1]).split('|');
+    const shownPieces = item => item[1].split('|');
     const join = values => values.join(lang === 'ja' ? '' : ' ');
     function pattern() {
       const tip = node('p', '', 'speech-tip');
@@ -100,11 +101,11 @@
       }
     }
     function model(item) {
-      const text = join(pieces(item));
+      const text = join(shownPieces(item)), original=join(pieces(item));
       const box = node('div', '', 'speech-model');
       box.append(target('strong', text));
-      if (item[3]) box.append(target('span', item[3], 'speech-reading'));
-      const play = button('Listen', () => listen(text));
+      if (item[3]&&item[3]!==text) box.append(target('span', item[3], 'speech-reading'));
+      const play = button('Listen', () => listen(original));
       play.setAttribute('aria-label', 'Listen to “' + item[0] + '” on this device');
       box.append(play);
       return box;
@@ -153,13 +154,13 @@
       title.focus({preventScroll:true});
       dialog.scrollTop = 0;
     }
-    function solution(item, attempt) {
+    function solution(item, attempt, shownAttempt=attempt) {
       const answer = node('section', '', 'speech-solution');
       const matched = attempt === join(pieces(item));
       const heading = node('h3', matched ? 'That matches. Say it aloud.' : 'One way to say it');
       heading.tabIndex = -1;
       if (attempt && !matched) {
-        answer.append(node('p', 'Your line', 'small'), target('p', attempt, 'speech-attempt'));
+        answer.append(node('p', 'Your line', 'small'), target('p', shownAttempt, 'speech-attempt'));
       }
       answer.append(heading, model(item), pattern(),
         actions(button('Try again', () => showStep(step)), button(step === 4 ? 'Use it in a conversation' : 'Next line', () => showStep(step + 1), 'primary')));
@@ -179,6 +180,8 @@
       const answer = pieces(item);
       const other = units[unit].items[step === 1 ? 3 : 2];
       const pool = shuffled(withExtra(answer, pieces(other)));
+      const visible=new Map([...pieces(other).map((value,i)=>[value,shownPieces(other)[i]]),...answer.map((value,i)=>[value,shownPieces(item)[i]])]);
+      const display=value=>visible.get(value)??value;
       const order = [];
       const board = node('div');
       const tray = node('div', '', 'speech-tiles');
@@ -196,7 +199,7 @@
       const check = button('Compare', () => {
         stop();
         board.remove();
-        solution(item, join(words()));
+        solution(item, join(words()),join(words().map(display)));
       }, 'primary');
       const help = button('Hint', () => {
         const attempt = words();
@@ -204,18 +207,18 @@
         if (i < 0) hint.textContent = 'Ready to compare.';
         else {
           hint.textContent = 'For this pattern, piece ' + (i + 1) + ' is ';
-          hint.append(target('strong', answer[i]));
+          hint.append(target('strong', display(answer[i])));
         }
       });
       function update() {
-        assembled.textContent = join(words());
+        assembled.textContent = join(words().map(display));
         hint.textContent = '';
         undo.disabled = !order.length;
         check.disabled = order.length !== answer.length;
         Array.from(tray.children).forEach((el, i) => { el.disabled = !check.disabled || order.includes(i); });
       }
       for (const [i, value] of pool.entries()) {
-        const tile = button(value, () => {
+        const tile = button(display(value), () => {
           order.push(i);
           update();
           pronounceTile(value);
