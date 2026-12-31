@@ -53,7 +53,8 @@ function create(document,data,{playWord,playReading,stopAudio,onComplete}){
   $('writing-step').textContent=question.alphabet?'Alphabet · '+(state.promptIndex+1)+' / '+state.alphabetCount:'Lesson '+(state.lessonIndex+1)+' · Word '+(state.promptIndex+1)+' / 10';
   $('writing-progress').textContent=question.alphabet?'Writing practice':state.consecutive+' / 10 correct';
   $('writing-meaning').textContent=question.text;$('writing-audio').textContent=question.alphabet?'♪ Letter':'♪ Word';
-  $('writing-reading').textContent=question.target==='ja'?entry.groups.map(g=>g[1]).join(''):'Cursive practice · letter names';
+  const spoken=entry.groups.map(g=>g[1]).join('');
+  $('writing-reading').textContent=question.target==='ja'?(spoken===entry.text?'':'Pronunciation: '+spoken):'Cursive practice · letter names';
   $('writing-reading').lang=question.target==='ja'?'ja':'en';
   const attr=$('writing-stroke-credit');attr.replaceChildren();
   const a=course.attribution;attr.append(document.createTextNode(shown.target==='ja'?'Stroke paths adapted from ':'Stroke paths: '));
@@ -134,7 +135,7 @@ function create(document,data,{playWord,playReading,stopAudio,onComplete}){
  function flagContext(){
   if(!active||!shown||!word||!positions[charIndex])return null;
   const glyph=positions[charIndex].glyph,group=groups[positions[charIndex].group],groupText=group.indices.map(i=>positions[i].glyph).join('');
-  return {direction:shown.direction,mode:shown.alphabet?'Alphabet':'Writing',itemId:shown.correctId,promptId:shown.promptId,language:shown.target,word:word.text,glyph,group:groupText,reading:group.reading,options:[
+  return {direction:shown.direction,mode:shown.alphabet?'Alphabet':'Writing',itemId:shown.correctId,promptId:shown.promptId,language:shown.target,word:word.text,originalText:word.originalText,glyph,group:groupText,reading:group.reading,options:[
    {kind:'Wrong letter shape',text:glyph},
    ...(course.clips[group.reading]?[{kind:'Wrong reading pronunciation',text:group.reading,clip:'writing:'+group.reading}]:[]),
    ...(!shown.alphabet?[{kind:'Wrong full-word pronunciation',text:word.text,clip:shown.correctId}]:[])

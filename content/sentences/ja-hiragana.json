@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "pieces": [
+        "もう|だいじょうぶ？",
+        "うん、|もう|だいじょうぶだよ。",
+        "ほんとうに|だいじょうぶ？",
+        "うん、|だいじょうぶだよ。",
+        "ほんとうに|だいじょうぶだよ。",
+        "だいじょうぶ|ですか？"
+      ],
+      "tip": "Friends often leave out “you” and “I”. Ask だいじょうぶ？ with a rising voice. Add よ to reassure someone. Use だいじょうぶですか with someone you don’t know."
+    },
+    {
+      "pieces": [
+        "いま、|なんて|いったの？",
+        "だいじょうぶだって|いったの。",
+        "もう|いっかい|いって。",
+        "ゆっくり|いって。",
+        "もういっかい|ゆっくり|いって。",
+        "なにを|いってるの？"
+      ],
+      "tip": "なに is “what”. In fast speech いっている often becomes いってる. Ask a friend to repeat something with もういっかい and the verb in its て form."
+    },
+    {
+      "pieces": [
+        "どこに|いくの？",
+        "がっこうに|いくよ。",
+        "いっしょに|いかない？",
+        "いっしょに|いこう。",
+        "いまから|がっこうに|いくの？",
+        "いっしょに|がっこうに|いこう。"
+      ],
+      "tip": "Put a destination before に or へ. いく？ asks if somebody is going. いかない？ can invite a friend. いこう means “let’s go”."
+    },
+    {
+      "pieces": [
+        "なにが|たべたい？",
+        "ぱんが|たべたい。",
+        "おちゃ、|のむ？",
+        "みず|が|のみたい。",
+        "なにが|のみたい？",
+        "いっしょに|たべない？"
+      ],
+      "tip": "Use が with a wish, as in ぱんがたべたい. Friends often drop を when offering something, so おちゃをのむ？ becomes おちゃ、のむ？"
+    },
+    {
+      "pieces": [
+        "いま、|どこに|いるの？",
+        "えきに|いるよ。",
+        "わたしの|かばん、|どこに|あるの？",
+        "こっち|に|あるよ。",
+        "いま、|がっこうに|いるの？",
+        "わたしのかばんは|えきに|あるよ。"
+      ],
+      "tip": "For people and animals, use いる. For things, use ある. Put the place before に. こっち means “this way” or “over here”."
+    },
+    {
+      "pieces": [
+        "ちょっと|まって！",
+        "うん、|ここで|まつよ。",
+        "こっち|に|きて。",
+        "これ、|みて。",
+        "ここで|まって|ください。",
+        "えき|で|まって。"
+      ],
+      "tip": "A verb ending in て or で can be a short request between friends. Add ください when speaking politely. Listen for ちょっと before a request."
+    },
+    {
+      "pieces": [
+        "あした、|なんじに|あう？",
+        "さんじに|あおう。",
+        "まだ|がっこう|に|いるよ。",
+        "いま|から|かえるよ。",
+        "あした、|えきで|あおう。",
+        "まだ|えきに|いるの？"
+      ],
+      "tip": "Time words such as きょう and あした usually need no particle. Use に after a clock time. まだ means “still” or, with a negative, “not yet”."
+    },
+    {
+      "pieces": [
+        "どうしたの？|なにか|あった？",
+        "ううん、|なんでも|ないよ。",
+        "なにか|みた|の？",
+        "なに|も|みなかった。",
+        "ほんとうに|みたの？",
+        "なにも|なかったよ。"
+      ],
+      "tip": "Listen for どうしたの？ when something seems wrong. なにか means “something”. なにも with a negative means “nothing”."
+    },
+    {
+      "pieces": [
+        "あぶない！|いかないで！",
+        "だいじょうぶ。|いかないよ。",
+        "こっち|に|こないで！",
+        "だれか、|たすけて！",
+        "ひとりで|いかないで。",
+        "いっしょに|かえろう。"
+      ],
+      "tip": "The negative form plus で asks someone not to do something. いって means “go”. いかないで means “don’t go”. いって and いって both sound like いって. Listen to the situation for “go” or “say”."
+    },
+    {
+      "pieces": [
+        "もう|かえるの？",
+        "ううん、|えきで|ともだちと|あうよ。",
+        "いっしょに|えきに|いかない？",
+        "ちょっと|まって。|みず|が|のみたい。",
+        "まだ|がっこうに|いるよ。|えきで|まって。",
+        "あした、|さんじに|えきで|あおう。"
+      ],
+      "tip": "Listen for に with where someone is and で with where an action takes place. Now give each reply before looking. Try changing the time, the place or the action."
+    }
+  ]
+}
