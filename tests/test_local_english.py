@@ -26,7 +26,7 @@ class LocalEnglishTests(unittest.TestCase):
     def test_archived_clip_cannot_enter_audio_authoring(self):
         from generate_audio import generate
         with patch.dict(sys.modules, {'gtts':None}):
-            for language, ident in [('lv','vocab-0008'), ('invalid','vocab-0001'), ('en','basic100-999')]:
+            for language, ident in [('en','vocab-0008'), ('lv','vocab-0001'), ('invalid','vocab-0001'), ('en','basic100-999')]:
                 with self.subTest(language=language, ident=ident), self.assertRaisesRegex(ValueError,'inactive course clip'):
                     generate(ROOT,language,ident)
 

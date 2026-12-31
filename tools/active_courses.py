@@ -2,8 +2,8 @@
 from pathlib import Path
 from content_loader import require,read_module
 
-ACTIVE_COURSES = {d:'basic' for d in ('en-ru','en-ja','lv-en','lv-ru','ru-lv','ru-en')}
-LANGUAGES=('en','lv','ru','ja')
+ACTIVE_COURSES = {d:'basic' for d in ('en-ru','en-ja')}
+LANGUAGES=tuple(dict.fromkeys(l for d in ACTIVE_COURSES for l in d.split('-')))
 ROOT=Path(__file__).resolve().parents[1]
 
 def project_active(legacy, focused, *, root=ROOT):

@@ -131,7 +131,16 @@ function create(document,data,{playWord,playReading,stopAudio,onComplete}){
  $('writing-next').addEventListener('click',()=>{if(!active||locked)return;if(records.every(r=>r.done)){locked=true;$('writing-audio').disabled=true;void finishWord(generation)}else go(charIndex+1)});
  $('writing-audio').addEventListener('click',async()=>{if(!active||locked)return;cancelPlayback();const token=generation;message('Playing pronunciation.');const result=await playWord(shown).catch(()=>false);if(active&&token===generation&&!locked&&result!==null)message(result===true?'':'Audio could not play on this device.')});
  root.speechSynthesis?.getVoices();
- return {show,hide,reset,available:direction=>Boolean(data.courses?.[direction])};
+ function flagContext(){
+  if(!active||!shown||!word||!positions[charIndex])return null;
+  const glyph=positions[charIndex].glyph,group=groups[positions[charIndex].group],groupText=group.indices.map(i=>positions[i].glyph).join('');
+  return {direction:shown.direction,mode:shown.alphabet?'Alphabet':'Writing',itemId:shown.correctId,promptId:shown.promptId,language:shown.target,word:word.text,glyph,group:groupText,reading:group.reading,options:[
+   {kind:'Wrong letter shape',text:glyph},
+   ...(course.clips[group.reading]?[{kind:'Wrong reading pronunciation',text:group.reading,clip:'writing:'+group.reading}]:[]),
+   ...(!shown.alphabet?[{kind:'Wrong full-word pronunciation',text:word.text,clip:shown.correctId}]:[])
+  ]};
+ }
+ return {show,hide,reset,flagContext,available:direction=>Boolean(data.courses?.[direction])};
 }
 root.LanguageWriting=Object.freeze({create});
 })(globalThis);

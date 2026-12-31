@@ -2,7 +2,7 @@
 
 **[Try the app](https://janisp123.github.io/language-learning-app/learn/)** · [Project website](https://janisp123.github.io/language-learning-app/)
 
-Six active directions share one practical Basic 100 curriculum: English to Russian or Japanese, Latvian to English or Russian, and Russian to Latvian or English. The same 100 concepts and order apply to all six. Older course definitions and recordings remain archived. Free to try in a browser, with pronunciation and no account or installation.
+Two active directions share one practical Basic 100 curriculum: English to Russian or Japanese. The same 100 concepts and order apply to both. Older course definitions and recordings remain archived. Free to try in a browser, with pronunciation and no account or installation.
 
 **Source review build 0.6.0.** Publication is verified separately. The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
 
@@ -20,11 +20,11 @@ Each of the ten conversations gives you a model, two lines to assemble and two m
 
 ## What works today
 
-- Six selectable learning directions share 100 items in ten short lessons, beginning with yes, no, here and there.
+- Two selectable learning directions share 100 items in ten short lessons, beginning with yes, no, here and there.
 - The former Full 510-item bank and the superseded curriculum remains in source/history, not normal selection, publication or routine updates. Stable IDs and existing recordings are unchanged.
 - Prompts and interface follow the course source language. Japanese answers use standard Japanese script.
-- Recorded pronunciation for every item and answer choice in all six directions. The current prompt attempts playback automatically; its speaker replays it if autoplay is blocked. Each answer has its own speaker, which plays without submitting an answer.
-- Listening / Writing toggle for all six active directions: trace one symbol at a time in the same lesson order, with recorded whole-word audio, contextual Japanese readings and English, Latvian and Russian letter names. A separate Learn alphabet mode practises the full English, Latvian or Russian alphabet in upper/lowercase, or basic Japanese hiragana and katakana. It does not change quiz scoring or progress. No saved learning state.
+- Recorded pronunciation for every item and answer choice in both directions. The current prompt attempts playback automatically; its speaker replays it if autoplay is blocked. Each answer has its own speaker, which plays without submitting an answer.
+- Listening / Writing toggle for both active directions: trace one symbol at a time in the same lesson order, with recorded whole-word audio, contextual Japanese readings and Russian letter names. A separate Learn alphabet mode practises the full Russian alphabet in upper/lowercase, or basic Japanese hiragana and katakana. It does not change quiz scoring or progress. No saved learning state.
 - A responsive browser interface with light/dark mode. The project website has EN/RU/LV reading controls; the learning interface follows the source language.
 - Offline practice after downloading the self-contained HTML. No accounts, ads or tracking in the app.
 
@@ -34,7 +34,7 @@ Each of the ten conversations gives you a model, two lines to assemble and two m
 
 ## How practice works
 
-Choose any of the six Basic 100 directions and start. Select answer text to submit it, or tap any speaker just to listen. Use the flag beside a question to propose a question/answer correction and copy its exact text, course/direction and stable IDs for review. Nothing is submitted automatically or saved; clipboard failure offers selectable text. Choices reshuffle each time a prompt appears. Feedback is immediate. Correct selections play their pronunciation fully, then wait one more second before advancing. Playback timing follows the actual recording, so longer phrases get enough time. After a mistake, the current question and correct answer play in sequence three times before the app automatically steps back; no retry button is needed. If playback fails, the correct text/error is shown and navigation recovers automatically.
+Choose either Basic 100 direction and start. Select answer text to submit it, or tap any speaker just to listen. Use the flag beside a question to propose a question/answer correction and copy its exact text, course/direction and stable IDs for review. Nothing is submitted automatically or saved; clipboard failure offers selectable text. Choices reshuffle each time a prompt appears. Feedback is immediate. Correct selections play their pronunciation fully, then wait one more second before advancing. Playback timing follows the actual recording, so longer phrases get enough time. After a mistake, the current question and correct answer play in sequence three times before the app automatically steps back; no retry button is needed. If playback fails, the correct text/error is shown and navigation recovers automatically.
 
 Ten consecutive correct answers complete a lesson. A wrong answer steps back one prompt and resets the consecutive run. The third mistake within the same lesson restarts at lesson 1 after the three correction pairs, even if correct answers came between mistakes. Completing a lesson or restarting clears that lesson's mistake counter.
 
