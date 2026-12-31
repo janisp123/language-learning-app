@@ -59,8 +59,14 @@ class BuildTests(unittest.TestCase):
             self.assertNotIn('<!--NOSCRIPT-->',html)
             for forbidden in ['localStorage','sessionStorage','indexedDB','document.cookie','fetch(','XMLHttpRequest','<iframe','<form']:
                 self.assertNotIn(forbidden,html)
-            self.assertTrue('lang="lv"' in html, 'Latvian language label missing')
-            self.assertTrue('lang="ru"' in html, 'Russian language label missing')
+            # Source UI is English only; target glyph/text language is set dynamically.
+            import re
+            data=lambda ident: json.loads(re.search(f'id="{ident}">(.*?)</script>',html).group(1))
+            self.assertEqual(data('course-data')['languages'], ['en','ru','ja'])
+            self.assertEqual(data('ui-data').keys(), {'en'})
+            self.assertEqual(data('active-courses'), {'en-ru':'basic','en-ja':'basic'})
+            self.assertEqual({i for i in page.ids if i.startswith('course-tile-')}, {'course-tile-en-ru','course-tile-en-ja'})
+            self.assertNotIn('lang="lv"',html)
 
     def test_site_contains_only_public_files_with_identical_app_download(self):
         sys.path.insert(0, str(ROOT / 'tools'))
