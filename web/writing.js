@@ -103,7 +103,7 @@ function create(document,data,{playWord,playReading,stopAudio,onComplete}){
   if(!active)return null;const voice=localVoice(shown.target);
   if(!voice||!root.SpeechSynthesisUtterance)return false;
   return new Promise(resolve=>{
-   let done=false,timer;const utterance=new SpeechSynthesisUtterance(reading);speechUtterance=utterance;utterance.lang=shown.target==='ja'?'ja-JP':'ru-RU';utterance.voice=voice;utterance.rate=.9;
+   let done=false,timer;const utterance=new SpeechSynthesisUtterance(reading);speechUtterance=utterance;utterance.lang=voice.lang;utterance.voice=voice;utterance.rate=.9;
    const finish=result=>{if(done)return;done=true;clearTimeout(timer);if(speechCancel===cancel)speechCancel=null;utterance.onend=utterance.onerror=null;if(speechUtterance===utterance)speechUtterance=null;if(result!==true)root.speechSynthesis.cancel();resolve(result)};
    const cancel=()=>finish(null);speechCancel=cancel;utterance.onend=()=>finish(true);utterance.onerror=()=>finish(false);timer=setTimeout(()=>finish(false),5000);try{root.speechSynthesis.speak(utterance)}catch{finish(false)}
   });
