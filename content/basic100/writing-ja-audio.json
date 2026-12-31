@@ -201,11 +201,6 @@
       "file": "audio/writing/ja-c9997849191670ee.mp3",
       "sha256": "79b7c0f8342119d8f63a2c8a29f66ecb81077b449a362a7f4a97d4e8662d506d"
     },
-    "じゅうぶん": {
-      "text": "じゅうぶん",
-      "file": "audio/writing/ja-4aab6fde51dbbfc1.mp3",
-      "sha256": "f6054d5736341fbd036684cf6efae55b5c66a435b652ccff5558b4d82993dcac"
-    },
     "じょせい": {
       "text": "じょせい",
       "file": "audio/writing/basic100/ja/6fcb29d5d640da3b.mp3",
@@ -573,6 +568,31 @@
       "text": "ん",
       "file": "audio/writing/ja-3bad3747efd88e63.mp3",
       "sha256": "68018fe6aa58ba2b79ab0a636f57ec6184727181f817d98169ac04f760ede517"
+    },
+    "あに": {
+      "text": "あに",
+      "file": "audio/writing/basic100/ja/9d2641bc636004da.mp3",
+      "sha256": "24a53b762230a408eb00aeaabdd70545bbb9a07abe6f32e11e93e4075e551f90"
+    },
+    "かあ": {
+      "text": "かあ",
+      "file": "audio/writing/basic100/ja/853d94884c1a7372.mp3",
+      "sha256": "afdd27fbb3b721bcc0ec1e7025e93038670d79b06f3cf584d9d0687fc9c93a51"
+    },
+    "がっこう": {
+      "text": "がっこう",
+      "file": "audio/writing/basic100/ja/95ec5cbb2da56780.mp3",
+      "sha256": "b1c5028b0b0796a3f3cf2141473f551f7fb3edff13ca9881a23cdaa32ea6cb63"
+    },
+    "とう": {
+      "text": "とう",
+      "file": "audio/writing/basic100/ja/d77eab8e4b2de91c.mp3",
+      "sha256": "dd0ed3c331c247180ca059523f07da360363cd45e1148490ad2664058cea1812"
+    },
+    "むすこ": {
+      "text": "むすこ",
+      "file": "audio/writing/basic100/ja/771fac96ababdafc.mp3",
+      "sha256": "3e435c2b7f633abcf564c988dadc302e838cdfca35d393812dee3d3f2e8809c1"
     }
   }
 }
