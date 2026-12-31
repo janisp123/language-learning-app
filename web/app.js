@@ -179,6 +179,8 @@
         screen('finished');$('finished-title').focus();
       }else render(false);
       if(speaking&&completedUnit&&!activeCourses)speaking.offer(previousIndex,state.phase==='complete');
+      // A growing sticky completion banner can cover the already focused question.
+      if(activeCourses&&result.lessonChanged&&state.phase==='learning'&&mode==='listening')$('question').scrollIntoView({block:'center'});
     }
     function renderAlphabet(){
       const target=alphabet.direction.split('-')[1],pack=writingData.targets[target],id=pack.alphabetOrder[alphabet.index],entry=pack.alphabetEntries[id];

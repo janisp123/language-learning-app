@@ -164,7 +164,9 @@ test('a learner can build, recall and return to the exact quiz in both courses',
           if (i < 9) {
             const banner = $('unit-completion').getBoundingClientRect();
             const prompt = $('question').getBoundingClientRect();
-            if (banner.bottom > prompt.top || prompt.bottom > innerHeight + 1) throw new Error('Question obscured');
+            if (banner.bottom > prompt.top || prompt.bottom > innerHeight + 1) {
+              throw new Error('Question obscured '+JSON.stringify({pair,lesson:i+1,banner:{top:banner.top,bottom:banner.bottom},prompt:{top:prompt.top,bottom:prompt.bottom,text:$('question').textContent},innerHeight,scrollY,focus:document.activeElement?.id,sticky:getComputedStyle($('unit-completion')).position,dialogOpen:$('speak-dialog').open,practiceHidden:$('practice').hidden,writingHidden:$('writing-panel').hidden}));
+            }
           }
           count++;
         }
