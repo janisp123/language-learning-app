@@ -172,7 +172,7 @@
       scene.append(node('p', 'Say the whole line aloud before you look. Compare your words with the example. Your voice is never recorded.'));
       const hint = target('p', '', 'speech-hint');
       hint.setAttribute('role', 'status');
-      const row = actions(button('First words', () => { hint.textContent = pieces(item)[0] + ' …'; }),
+      const row = actions(button('First words', () => { hint.textContent = shownPieces(item)[0] + ' …'; }),
         button('Show example', () => { row.remove(); hint.remove(); solution(item); }, 'primary'));
       scene.append(hint, row);
     }
