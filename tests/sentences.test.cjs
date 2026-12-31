@@ -12,7 +12,7 @@ test('both Basic courses have ten dialogues with new prompts, meaningful choices
     const japanese = direction === 'en-ja';
     const clips = audio.clips[direction.split('-')[1]];
     const used = new Set();
-    assert.equal(audience, japanese ? 'adults' : 'kids');
+    assert.equal(audience, 'basic');
     assert.equal(units.length, 10);
     assert.deepEqual(units, require('../content/sentences/' + direction + '.json'));
     for (const {items} of units) {
@@ -160,17 +160,14 @@ test('a learner can build, recall and return to the exact quiz in both courses',
             }
           }
           const launch = $(i < 9 ? 'speak-unit' : 'speak-end');
-          if (launch.hidden) throw new Error('Missing lesson practice ' + i);
+          if (!launch.hidden) throw new Error('Unrelated archived scene linked to Basic lesson ' + i);
           if (i < 9) {
             const banner = $('unit-completion').getBoundingClientRect();
             const prompt = $('question').getBoundingClientRect();
-            if (banner.bottom > prompt.top || prompt.bottom > innerHeight + 1) throw new Error('Question obscured');
+            if (banner.bottom > prompt.top || prompt.bottom > innerHeight + 1) {
+              throw new Error('Question obscured '+JSON.stringify({pair,lesson:i+1,banner:{top:banner.top,bottom:banner.bottom},prompt:{top:prompt.top,bottom:prompt.bottom,text:$('question').textContent},innerHeight,scrollY,focus:document.activeElement?.id,sticky:getComputedStyle($('unit-completion')).position,dialogOpen:$('speak-dialog').open,practiceHidden:$('practice').hidden,writingHidden:$('writing-panel').hidden}));
+            }
           }
-          const before = snapshot();
-          launch.click();
-          if ($('speak-unit-list').value !== String(i)) throw new Error('Wrong lesson');
-          $('speak-close').click();
-          if (snapshot() !== before) throw new Error('Practice mutated quiz');
           count++;
         }
         return count;

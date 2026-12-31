@@ -15,11 +15,11 @@ function create(document,data,{playWord,playReading,stopAudio,onComplete}){
   $('writing-guides').querySelectorAll('path.guide').forEach((p,i)=>p.setAttribute('class','guide'+(i<record.strokes?' done':i===record.strokes?' current':'')));
   $('writing-guides').querySelectorAll('path.fill').forEach((p,i)=>{const f=i<record.strokes?1:i===record.strokes?step/LAST:0,n=expected[i]?.svgLength||0;p.style.strokeDasharray=n+' '+n;p.style.strokeDashoffset=String(n*(1-f));p.style.opacity=f>0?'1':'0';p.dataset.fill=String(f)});
   const dot=$('writing-guides').querySelector('circle');if(dot){const p=expected[record.strokes]?.points[step];dot.setAttribute('visibility',p?'visible':'hidden');if(p){dot.setAttribute('cx',p.x*D);dot.setAttribute('cy',p.y*D)}}
-  $('writing-character').textContent=(shown.target==='ru'?'Letter ':'Character ')+(charIndex+1)+' / '+records.length+' · Stroke '+Math.min(record.strokes+1,expected.length)+' / '+expected.length;
+  $('writing-character').textContent=(shown.target!=='ja'?'Letter ':'Character ')+(charIndex+1)+' / '+records.length+' · Stroke '+Math.min(record.strokes+1,expected.length)+' / '+expected.length;
  }
  function makeGuide(glyph){
   const svg=document.createElementNS(NS,'svg');svg.setAttribute('viewBox','0 0 '+D+' '+D);svg.setAttribute('preserveAspectRatio','xMidYMid meet');
-  if(shown.target==='ru'){for(const [y,kind] of [[18,'cap'],[39,'height'],[76,'baseline'],[101,'descender']]){const line=document.createElementNS(NS,'line');line.setAttribute('x1','6');line.setAttribute('x2','103');line.setAttribute('y1',String(y));line.setAttribute('y2',String(y));line.setAttribute('class','cursive-rule '+kind);line.setAttribute('aria-hidden','true');svg.append(line)}}
+  if(shown.target!=='ja'){for(const [y,kind] of [[18,'cap'],[39,'height'],[76,'baseline'],[101,'descender']]){const line=document.createElementNS(NS,'line');line.setAttribute('x1','6');line.setAttribute('x2','103');line.setAttribute('y1',String(y));line.setAttribute('y2',String(y));line.setAttribute('class','cursive-rule '+kind);line.setAttribute('aria-hidden','true');svg.append(line)}}
   for(const d of course.glyphs[glyph]){const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('class','guide');svg.append(p)}
   for(const d of course.glyphs[glyph]){const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('class','fill');p.style.opacity='0';svg.append(p)}
   const dot=document.createElementNS(NS,'circle');dot.setAttribute('r','2.3');dot.setAttribute('class','start-dot');svg.append(dot);$('writing-guides').replaceChildren(svg);
@@ -40,7 +40,7 @@ function create(document,data,{playWord,playReading,stopAudio,onComplete}){
  function reset(){cancelPending();active=false;key='';shown=null;word=null;positions=[];groups=[];records=[];expected=[];$('writing-guides').replaceChildren();$('writing-whole').replaceChildren();}
  function hide(){cancelPending();active=false;}
  function show(question,state){
-  const pack=data.courses?.[question.direction],entry=pack?.entries?.[question.correctId],answer=question.options.find(o=>o.id===question.correctId);
+  const pack=data.targets?.[data.courses?.[question.direction]],entry=(question.alphabet?pack?.alphabetEntries:pack?.entries)?.[question.correctId],answer=question.options.find(o=>o.id===question.correctId);
   if(!pack||!entry||!answer||entry.text!==answer.text)return false;
   const nextKey=question.direction+':'+question.promptId+':'+question.revision;
   cancelPending();active=true;shown=question;course=pack;word=entry;
@@ -50,9 +50,9 @@ function create(document,data,{playWord,playReading,stopAudio,onComplete}){
   }else if(records[charIndex]?.done&&!records.every(r=>r.done)){
    const remaining=records.findIndex((r,i)=>i>charIndex&&!r.done);charIndex=remaining<0?records.findIndex(r=>!r.done):remaining;
   }
-  $('writing-step').textContent='Lesson '+(state.lessonIndex+1)+' · Word '+(state.promptIndex+1)+' / 10';
-  $('writing-progress').textContent=state.consecutive+' / 10 correct';
-  $('writing-meaning').textContent=question.text;
+  $('writing-step').textContent=question.alphabet?'Alphabet · '+(state.promptIndex+1)+' / '+state.alphabetCount:'Lesson '+(state.lessonIndex+1)+' · Word '+(state.promptIndex+1)+' / 10';
+  $('writing-progress').textContent=question.alphabet?'Writing practice':state.consecutive+' / 10 correct';
+  $('writing-meaning').textContent=question.text;$('writing-audio').textContent=question.alphabet?'♪ Letter':'♪ Word';
   $('writing-reading').textContent=question.target==='ja'?entry.groups.map(g=>g[1]).join(''):'Cursive practice · letter names';
   $('writing-reading').lang=question.target==='ja'?'ja':'en';
   const attr=$('writing-stroke-credit');attr.replaceChildren();
@@ -103,7 +103,7 @@ function create(document,data,{playWord,playReading,stopAudio,onComplete}){
   if(!active)return null;const voice=localVoice(shown.target);
   if(!voice||!root.SpeechSynthesisUtterance)return false;
   return new Promise(resolve=>{
-   let done=false,timer;const utterance=new SpeechSynthesisUtterance(reading);speechUtterance=utterance;utterance.lang=shown.target==='ja'?'ja-JP':'ru-RU';utterance.voice=voice;utterance.rate=.9;
+   let done=false,timer;const utterance=new SpeechSynthesisUtterance(reading);speechUtterance=utterance;utterance.lang=voice.lang;utterance.voice=voice;utterance.rate=.9;
    const finish=result=>{if(done)return;done=true;clearTimeout(timer);if(speechCancel===cancel)speechCancel=null;utterance.onend=utterance.onerror=null;if(speechUtterance===utterance)speechUtterance=null;if(result!==true)root.speechSynthesis.cancel();resolve(result)};
    const cancel=()=>finish(null);speechCancel=cancel;utterance.onend=()=>finish(true);utterance.onerror=()=>finish(false);timer=setTimeout(()=>finish(false),5000);try{root.speechSynthesis.speak(utterance)}catch{finish(false)}
   });
@@ -111,14 +111,14 @@ function create(document,data,{playWord,playReading,stopAudio,onComplete}){
  function still(token){return active&&locked&&token===generation}
  async function finishWord(token){
   message('✓ Word complete · Listen to '+word.text,'good');
-  const played=await playWord(shown).catch(()=>false);if(!still(token))return;
+  const played=shown.alphabet?true:await playWord(shown).catch(()=>false);if(!still(token))return;
   message(played===true?'✓ Word complete!':'✓ Word complete · Word audio unavailable','good');
   advanceTimer=setTimeout(()=>{if(!still(token))return;advanceTimer=null;locked=false;onComplete(shown)},550);
  }
  async function completeSymbol(token){
   const group=groups[positions[charIndex].group],groupDone=group.indices.every(i=>records[i].done);
   if(groupDone){
-   message('✓ '+group.reading+' · '+(shown.target==='ru'?'Letter complete':'Reading complete'),'good');
+   message('✓ '+group.reading+' · '+(shown.target!=='ja'?'Letter complete':'Reading complete'),'good');
    const spoken=await speakReading(group.reading).catch(()=>false);if(!still(token))return;
    if(spoken===false)message('✓ '+group.reading+' · Reading audio unavailable','good');
   }else message('✓ Symbol complete · Finish the reading group','good');

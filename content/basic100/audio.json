@@ -1,0 +1,2477 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "basic100-2026-12-31",
+  "provenance": "Existing project Google Translate TTS (gTTS-compatible personal learning workflow); exact text clips shared across routes. Original audio archive retained. No blanket redistribution rights claimed.",
+  "clips": {
+    "en": {
+      "vocab-0006": {
+        "text": "yes",
+        "file": "audio/en/vocab-0006.mp3",
+        "sha256": "8032cbd063e1a45a43ab5b3efb522dc13aba771c65c7baa8d0fab5be3e9bb767",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0007": {
+        "text": "no",
+        "file": "audio/en/vocab-0007.mp3",
+        "sha256": "9d0e7db4e0c702c1ca0f6a4627bf4f0085a22d0cec5f5a533889913676d4f9d0",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0033": {
+        "text": "here",
+        "file": "audio/en/vocab-0033.mp3",
+        "sha256": "f73f8e7db05236e6574c139cb76117ce8c6a73d829fbb166fac6b1bce3f3efd2",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0034": {
+        "text": "there",
+        "file": "audio/en/vocab-0034.mp3",
+        "sha256": "2102d36573314cd81b405f4595aa48a502c5e023d501fdab36cc0f7950cf2025",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "focus-s07": {
+        "text": "My name is Anna",
+        "file": "audio/en/focus-s07.mp3",
+        "sha256": "3cfb6240a6140f35912d22f8cd77d767f84f2b3e77778fc34ae9369e868dd091",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "vocab-0068": {
+        "text": "teacher",
+        "file": "audio/en/vocab-0068.mp3",
+        "sha256": "618e48e620a59426b4036a32772ef6521cd1cffdd60ab1c9a3175cbe153db641",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "focus-s29": {
+        "text": "This one",
+        "file": "audio/en/focus-s29.mp3",
+        "sha256": "011ed209367954061b0bd425126f375c90197d03f4874d499ac4778091e0c304",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "vocab-0035": {
+        "text": "now",
+        "file": "audio/en/vocab-0035.mp3",
+        "sha256": "9ba0c33bb6f2ba74c2f21798514a6403407d0cd195cda5a2d66b4521bb3d288b",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0036": {
+        "text": "later",
+        "file": "audio/en/vocab-0036.mp3",
+        "sha256": "e2c1c01793f9875f011ae600d116626cdf1b04bb477278b54712fac20dfabcd8",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "focus-s50": {
+        "text": "Please wait",
+        "file": "audio/en/focus-s50.mp3",
+        "sha256": "b070dedb21bde67b6cabe54513d85b622f3e6344539dd2ec4f547082c257b43a",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s72": {
+        "text": "Stop!",
+        "file": "audio/en/focus-s72.mp3",
+        "sha256": "4fd4690d4901eb52807028cce7245754d4b34b4be2ca4301fca37a4d67950cfe",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s20": {
+        "text": "Please show me",
+        "file": "audio/en/focus-s20.mp3",
+        "sha256": "95a66ab1b437d65644fe3656995115acb67265e4770b13129b74b8395dddfbfc",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s49": {
+        "text": "Let’s go",
+        "file": "audio/en/focus-s49.mp3",
+        "sha256": "2808ed19e71ae969fc936683671f539ecaac81d94c99483283fc45730df486fc",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s15": {
+        "text": "Please speak more slowly",
+        "file": "audio/en/focus-s15.mp3",
+        "sha256": "4abe2bab6c4c8b63de0363875378ad174a15bd818389a2de4efe0598110980b4",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s14": {
+        "text": "Please repeat that",
+        "file": "audio/en/focus-s14.mp3",
+        "sha256": "6dbb34e018a88de62bc63f96bd71de1629632ae163056d143ca8d054ad17dfd0",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "vocab-0504": {
+        "text": "I don't understand",
+        "file": "audio/en/vocab-0504.mp3",
+        "sha256": "768596f3c1e96865102bd224e7352801c7346adb0bba17054777e51ffa0678df",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s74": {
+        "text": "I am lost",
+        "file": "audio/en/focus-s74.mp3",
+        "sha256": "5d64fefd17e157ea997573500fa9528d93dcc35b20e94c2ce8daffe2005da1a7",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "vocab-0501": {
+        "text": "I need help",
+        "file": "audio/en/vocab-0501.mp3",
+        "sha256": "2dfe01a1312f9a17dc01582440c43d2834b09bdeca43a3a460784e3eb14bc6a8",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "vocab-0503": {
+        "text": "I need a doctor",
+        "file": "audio/en/vocab-0503.mp3",
+        "sha256": "a97c9c35a89531d719175343f28353db3c1153655225dbd212ee3b5126ef5887",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "vocab-0051": {
+        "text": "water",
+        "file": "audio/en/vocab-0051.mp3",
+        "sha256": "3a0079a43df72262edc74fd2dc031f05626065b851daee5b6dd12e27ef37d9e5",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "focus-s32": {
+        "text": "Food",
+        "file": "audio/en/focus-s32.mp3",
+        "sha256": "f52694a20ef1325167c87d1d55a393b5c034bffe61ea2a111664878f579dc8c5",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "vocab-0041": {
+        "text": "home",
+        "file": "audio/en/vocab-0041.mp3",
+        "sha256": "1c17e19036775d259d0db88e2984743fef1687362671972d2e8bcdc02d61c0d1",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0049": {
+        "text": "toilet",
+        "file": "audio/en/vocab-0049.mp3",
+        "sha256": "8cc841814b27ac0aa9f96e33ec58c8667e22b1412dd91a48700c6415ac9807aa",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0171": {
+        "text": "phone",
+        "file": "audio/en/vocab-0171.mp3",
+        "sha256": "f1f02a3718c4a33054956a487bc34dea2d5ab97f594997451c2f66040b7f0cfb",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0271": {
+        "text": "money",
+        "file": "audio/en/vocab-0271.mp3",
+        "sha256": "9c69fdea21ce06df492af02888b68d93e70d0ea15630b9a167ea301abdbff949",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0015": {
+        "text": "friend",
+        "file": "audio/en/vocab-0015.mp3",
+        "sha256": "0b73047583b109355f75f84b72a9f2e4643a1cbbec5c4689dfb2ed46229c8d91",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0001": {
+        "text": "hello",
+        "file": "audio/en/vocab-0001.mp3",
+        "sha256": "ae6617dfeaf61a0147855272dd35ab6b7e4cc1a5e59434cb64bb9b45e788fc64",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0002": {
+        "text": "goodbye",
+        "file": "audio/en/vocab-0002.mp3",
+        "sha256": "6794e94f2661dca2734fd8601d4a50854da34b80506607cb6f458b51c0de97fa",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0004": {
+        "text": "thank you",
+        "file": "audio/en/vocab-0004.mp3",
+        "sha256": "859044928db845491895191e98bd6f7ae2138d1e6936e358f33241c871f3e265",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0005": {
+        "text": "sorry",
+        "file": "audio/en/vocab-0005.mp3",
+        "sha256": "8c161dd460ae4a9bd0f5799bdea859b4d73f7299bae7ab5935af68ab14b021a8",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "focus-s08": {
+        "text": "What is your name?",
+        "file": "audio/en/focus-s08.mp3",
+        "sha256": "28916d110f98685db7bfd633fbd8818d1ea6c323f2e5b6571bba80c55c0f3efc",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s11": {
+        "text": "How are you?",
+        "file": "audio/en/focus-s11.mp3",
+        "sha256": "d73478d15c80c6ca06264cbefd0ecfcee9eb1fa7a0f6f83d90d7d105cd419132",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s12": {
+        "text": "I am fine",
+        "file": "audio/en/focus-s12.mp3",
+        "sha256": "05411f7d1af840224237aa07f58b5e089b48978dd87d59ab9d57c11828da4fae",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s19-en": {
+        "text": "Do you speak English?",
+        "file": "audio/en/focus-s19-en.mp3",
+        "sha256": "d8a4fe665b475314b847618e548f66e686288dbafab59e38075f624c5dfbaba6",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s16": {
+        "text": "What does this mean?",
+        "file": "audio/en/focus-s16.mp3",
+        "sha256": "53d211a860132407d8e19f5c25302829af0de64353c5ad4f7e503ea88db8f58f",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s27": {
+        "text": "Can I sit here?",
+        "file": "audio/en/focus-s27.mp3",
+        "sha256": "453d283a8bbdd8d95cb6612b00808fbbd9cd356e2c4662e23060ed9244515d54",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s28": {
+        "text": "Can you help me?",
+        "file": "audio/en/focus-s28.mp3",
+        "sha256": "fdabf13f2b1bdabaf0350b9eb96c34f1ea2bda773198eb9b1d66c1ae7c5fd575",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-a11": {
+        "text": "How much does this cost?",
+        "file": "audio/en/focus-a11.mp3",
+        "sha256": "732b4480e4aa6e317bc6f20f7834a3c4f1907016c01487ab7057e4065535ffc2",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s41": {
+        "text": "Where is the toilet?",
+        "file": "audio/en/focus-s41.mp3",
+        "sha256": "f06a9a0360cf11ecffcfadfdaba4261fc03afa4e48b5a675377f0a38c2aba35d",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "vocab-0071": {
+        "text": "left",
+        "file": "audio/en/vocab-0071.mp3",
+        "sha256": "30459af1261e69cfa71295a8d1bdfe13e9cd5f7f2106b9cfb611e3d499f55219",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0072": {
+        "text": "right",
+        "file": "audio/en/vocab-0072.mp3",
+        "sha256": "04fe448f0de0c9df8c41aa152e60280ad599642520609c5def52535233cd3b96",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0073": {
+        "text": "straight",
+        "file": "audio/en/vocab-0073.mp3",
+        "sha256": "64b392bca4ff77f6d1c386917803b96a72ebd86bde9e5747765517bdb0ee4fc5",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0305": {
+        "text": "today",
+        "file": "audio/en/vocab-0305.mp3",
+        "sha256": "bebab72e6fa5a57f59580fb890fe6613f849af5952c6353d8474d8050014c5e6",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0306": {
+        "text": "tomorrow",
+        "file": "audio/en/vocab-0306.mp3",
+        "sha256": "6690d8963a2079bb499b68d313d92ba27b8c9cb6e6fba349b11f8fd16fce393b",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0021": {
+        "text": "one",
+        "file": "audio/en/vocab-0021.mp3",
+        "sha256": "e33900d2adbf684e32d6cff6e83c7bb6f5238751cbe27e9f51d59426f5d68b6d",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0022": {
+        "text": "two",
+        "file": "audio/en/vocab-0022.mp3",
+        "sha256": "52261b9955575883d9e561d335f8f65db30246c4a73254314fdc7ee9213cf1b6",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0023": {
+        "text": "three",
+        "file": "audio/en/vocab-0023.mp3",
+        "sha256": "898aea73037ed82d22264dd2b2e6d209b445d38e2eb192897285374e881afac6",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0024": {
+        "text": "four",
+        "file": "audio/en/vocab-0024.mp3",
+        "sha256": "1bc16a263ee0612132a9160d1bf964bd253933c703e3c5476ea0cd3ab51ad012",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0025": {
+        "text": "five",
+        "file": "audio/en/vocab-0025.mp3",
+        "sha256": "53a4b27d418854f2c3252928cc9a60b60707717f53ea4b1f06f8594f43cba6ba",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0026": {
+        "text": "six",
+        "file": "audio/en/vocab-0026.mp3",
+        "sha256": "5011273dd9a0c75b26911181a701b38d763ff53383636b7b81c206eae22c2168",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0027": {
+        "text": "seven",
+        "file": "audio/en/vocab-0027.mp3",
+        "sha256": "15b23f75f3c91c733032e62bbf83d505fdd7ced5a7d848bc71af3b36a3449b53",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0028": {
+        "text": "eight",
+        "file": "audio/en/vocab-0028.mp3",
+        "sha256": "485b5b86b22e18bc97bebbfdb9da0da26dafad817a5aac8e23eb724689f0f85e",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0029": {
+        "text": "nine",
+        "file": "audio/en/vocab-0029.mp3",
+        "sha256": "9340b07fbdf30419f56044ed8b8cf3e6341f822e3f3166763886d63d3adad0eb",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "vocab-0030": {
+        "text": "ten",
+        "file": "audio/en/vocab-0030.mp3",
+        "sha256": "757ce3c344a9f310d1b37e7ad662f66063d3dfe84492549c01124f0c1c491926",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)",
+        "provider": "gtts"
+      },
+      "focus-s39": {
+        "text": "More, please",
+        "file": "audio/en/focus-s39.mp3",
+        "sha256": "82f7ff2080ee4ecf2752496d8b21a6db8e54772307dfc53c518e972f63f531aa",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s40": {
+        "text": "Enough, thank you",
+        "file": "audio/en/focus-s40.mp3",
+        "sha256": "0f115805c4448abd82ef2ac8b7de451b3d8732dd78c05f69ae73bba783c1a479",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s73": {
+        "text": "I don’t want that",
+        "file": "audio/en/focus-s73.mp3",
+        "sha256": "04fbfd27a4633e0f9a13d58970c07ccecac2521d4b158ebdae180c4f6fbb2971",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s76": {
+        "text": "I feel unwell",
+        "file": "audio/en/focus-s76.mp3",
+        "sha256": "2e18dc047960da8f0c84492c3dc049152220327e83849fb17d437f76ff064517",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s75": {
+        "text": "I am hurt",
+        "file": "audio/en/focus-s75.mp3",
+        "sha256": "4d9e5882b7227004d350f31bc1c922aaeddc8e14e837e20724d0e65503f3c50f",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "vocab-0505": {
+        "text": "please call an ambulance",
+        "file": "audio/en/vocab-0505.mp3",
+        "sha256": "6df06543a3aabb8d2da189842d34a20b1314360289f895cb329a99040f7e0487",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "vocab-0506": {
+        "text": "please call the police",
+        "file": "audio/en/vocab-0506.mp3",
+        "sha256": "82e721909be167d912b2918d784e53e183f8c75724950229fbb49ff88df22b55",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "focus-s71": {
+        "text": "Help!",
+        "file": "audio/en/focus-s71.mp3",
+        "sha256": "0f2c41c5576e76f72afd64d89b25f404a85265329b94dc2e7b634d30b22a9a32",
+        "provider": "gtts",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected static English prompt; undocumented endpoint, personal noncommercial learning use)"
+      },
+      "vocab-0491": {
+        "text": "I",
+        "file": "audio/basic100/en/vocab-0491.mp3",
+        "sha256": "1e35816e9e0773340de9b07645a393a1160179038ea0eaaf0014eb4dc48ecfae",
+        "provider": "gtts"
+      },
+      "vocab-0492": {
+        "text": "you",
+        "file": "audio/basic100/en/vocab-0492.mp3",
+        "sha256": "16f502be4821766e3fa657ae146515c9388970931dc600699fc385feca29e9e7",
+        "provider": "gtts"
+      },
+      "vocab-0112": {
+        "text": "man",
+        "file": "audio/basic100/en/vocab-0112.mp3",
+        "sha256": "ed845d0d234da37cac03a1e53857b795e39ab49de53a540ee2ca7cd2e87d442e",
+        "provider": "gtts"
+      },
+      "vocab-0111": {
+        "text": "woman",
+        "file": "audio/basic100/en/vocab-0111.mp3",
+        "sha256": "d8cabe28bd408cc6ca434167d39653e91e4eee54dfead221322e6b5d93519fc6",
+        "provider": "gtts"
+      },
+      "vocab-0086": {
+        "text": "doctor",
+        "file": "audio/basic100/en/vocab-0086.mp3",
+        "sha256": "0eaea54baf3b204e551660356f75ea2c94f72b35dd90883a95dbeb9dee764380",
+        "provider": "gtts"
+      },
+      "vocab-0498": {
+        "text": "that",
+        "file": "audio/basic100/en/vocab-0498.mp3",
+        "sha256": "2e59b97adc116838b11d032343fdd77027380e6c8bd0b2409032aa4d1e73b9c2",
+        "provider": "gtts"
+      },
+      "vocab-0092": {
+        "text": "what",
+        "file": "audio/basic100/en/vocab-0092.mp3",
+        "sha256": "0987305946cfbcfdd3b32e3055f1b1dcaaad89b780d4395b75164a31af530686",
+        "provider": "gtts"
+      },
+      "vocab-0093": {
+        "text": "where",
+        "file": "audio/basic100/en/vocab-0093.mp3",
+        "sha256": "984a61b4168ee30c092481bf5bbc5b973568faad3a7a948b78847c72e105026e",
+        "provider": "gtts"
+      },
+      "vocab-0091": {
+        "text": "who",
+        "file": "audio/basic100/en/vocab-0091.mp3",
+        "sha256": "1c0e21a059313b3c9c38dbc0b2abcdcfd590ca406608893f1e5ebe9751aea06d",
+        "provider": "gtts"
+      },
+      "vocab-0094": {
+        "text": "when",
+        "file": "audio/basic100/en/vocab-0094.mp3",
+        "sha256": "cacd35cec1f408021941f2aadf1d720c445514f87acc6a9d05e77e2470601daa",
+        "provider": "gtts"
+      },
+      "vocab-0096": {
+        "text": "how",
+        "file": "audio/basic100/en/vocab-0096.mp3",
+        "sha256": "2dd98fd331df019d9a8d84cb52bbdffb28aa43ea9ac98c901310e4f5e60361f6",
+        "provider": "gtts"
+      },
+      "basic100-021": {
+        "text": "Come here",
+        "file": "audio/basic100/en/basic100-021.mp3",
+        "sha256": "98927733fbb732de64bd640048a66da1feb3b8c0f2e2edee14c0b47da40b63d6",
+        "provider": "gtts"
+      },
+      "basic100-022": {
+        "text": "Go there",
+        "file": "audio/basic100/en/basic100-022.mp3",
+        "sha256": "d6c9b141a42a5f39f498563a2988b1513732ebe58c5cb74c71041d05eb57d0b8",
+        "provider": "gtts"
+      },
+      "basic100-023": {
+        "text": "Take this",
+        "file": "audio/basic100/en/basic100-023.mp3",
+        "sha256": "a0c7a6ddaa2524988d6f899cc3862771484ea298a69072c1b85548b0efcc7030",
+        "provider": "gtts"
+      },
+      "basic100-024": {
+        "text": "Put it there",
+        "file": "audio/basic100/en/basic100-024.mp3",
+        "sha256": "29f904e3e3d91a28057889677b03c731652cf02086bd40dce9b348f9359d25f2",
+        "provider": "gtts"
+      },
+      "basic100-025": {
+        "text": "Sit down",
+        "file": "audio/basic100/en/basic100-025.mp3",
+        "sha256": "3266ffe06b8cb4060f263fd498588051afc92818d7f1be651a97d6902a1b26d8",
+        "provider": "gtts"
+      },
+      "basic100-026": {
+        "text": "Stand up",
+        "file": "audio/basic100/en/basic100-026.mp3",
+        "sha256": "f3a231b13ba4237496e02a63336131c8f6330db867296e817a489860c2f6f965",
+        "provider": "gtts"
+      },
+      "basic100-029": {
+        "text": "Look",
+        "file": "audio/basic100/en/basic100-029.mp3",
+        "sha256": "5ea86a3c5e5f950266fa2a9bc12cf6173378b153879485ea74326c44b2e1dca6",
+        "provider": "gtts"
+      },
+      "basic100-030": {
+        "text": "Listen",
+        "file": "audio/basic100/en/basic100-030.mp3",
+        "sha256": "c5b6383f92c06cace0eb2bf5dec22b40593e3755f05c08b1718b2523edb3472e",
+        "provider": "gtts"
+      },
+      "basic100-031": {
+        "text": "Give me this",
+        "file": "audio/basic100/en/basic100-031.mp3",
+        "sha256": "75e63cea0f1a7e93da2d4dabec6408712621359507f1a560cd4e5e8f9088ea2b",
+        "provider": "gtts"
+      },
+      "basic100-033": {
+        "text": "Open this",
+        "file": "audio/basic100/en/basic100-033.mp3",
+        "sha256": "af1a0cd5f5ece163b81150546e5a2dd968d382282706cfc38b3a7659012a3240",
+        "provider": "gtts"
+      },
+      "basic100-034": {
+        "text": "Close this",
+        "file": "audio/basic100/en/basic100-034.mp3",
+        "sha256": "ae3602ce239462f7b0467e44146d0ec5da69f9ff5ee809f7143ebde23784065c",
+        "provider": "gtts"
+      },
+      "basic100-035": {
+        "text": "Follow me",
+        "file": "audio/basic100/en/basic100-035.mp3",
+        "sha256": "2fa7aafab0462a93c9fe72f4fd2146315ab263759b4eaadc8cdbbd0e9efa4221",
+        "provider": "gtts"
+      },
+      "basic100-037": {
+        "text": "Call me",
+        "file": "audio/basic100/en/basic100-037.mp3",
+        "sha256": "475cfecd1f7044528934198f458d09d4718b457882c03b2c703ab3de1be60500",
+        "provider": "gtts"
+      },
+      "basic100-040": {
+        "text": "Write it down, please",
+        "file": "audio/basic100/en/basic100-040.mp3",
+        "sha256": "90a5b959f4fbfa7e7bd2a516c4bc2027f2d17fe5188a64e6b22c50738e15bc6a",
+        "provider": "gtts"
+      },
+      "basic100-041": {
+        "text": "I need to go",
+        "file": "audio/basic100/en/basic100-041.mp3",
+        "sha256": "e17b2e0e30ca21b8f72327ff156b1bb6735bc43da895748274cfcfc79929b6bb",
+        "provider": "gtts"
+      },
+      "basic100-043": {
+        "text": "I need the toilet",
+        "file": "audio/basic100/en/basic100-043.mp3",
+        "sha256": "2675a1353fc2e4e4ba83deebc83b7b418d94417a538739f8a793dc379c76b4e8",
+        "provider": "gtts"
+      },
+      "basic100-044": {
+        "text": "I want to eat",
+        "file": "audio/basic100/en/basic100-044.mp3",
+        "sha256": "24ff7128ef76c3a28835dfbcfc8801c4a57c1172538411f76be816cb48c93391",
+        "provider": "gtts"
+      },
+      "basic100-045": {
+        "text": "I want to drink",
+        "file": "audio/basic100/en/basic100-045.mp3",
+        "sha256": "c95617a4d65b7c86134cdd952108353946d17d3c6c32d65b632c7fcf1c34835c",
+        "provider": "gtts"
+      },
+      "basic100-046": {
+        "text": "I want to sleep",
+        "file": "audio/basic100/en/basic100-046.mp3",
+        "sha256": "120d72fd365f3336d0abf64fa334899567108599435e4f5e9b10eb1ec2610430",
+        "provider": "gtts"
+      },
+      "basic100-047": {
+        "text": "I want to go home",
+        "file": "audio/basic100/en/basic100-047.mp3",
+        "sha256": "dea67c9853f1323468fa11ae8d363abf4936ef2384d1c0d15b5b338f9b26b104",
+        "provider": "gtts"
+      },
+      "vocab-0146": {
+        "text": "medicine",
+        "file": "audio/basic100/en/vocab-0146.mp3",
+        "sha256": "acf64219f5a079bf205b7e7d22d82864a02ced00cb2dcff2a390206b00f8c92f",
+        "provider": "gtts"
+      },
+      "vocab-0016": {
+        "text": "family",
+        "file": "audio/basic100/en/vocab-0016.mp3",
+        "sha256": "81781427d1273bec859fa03c50efd6838dcbe91d92455f1cc4fae171ea927e54",
+        "provider": "gtts"
+      },
+      "vocab-0012": {
+        "text": "child",
+        "file": "audio/basic100/en/vocab-0012.mp3",
+        "sha256": "9b4d9ba4d648990b40ebf1150ac1a503978351693b59e74e50d4deb7dbf008f6",
+        "provider": "gtts"
+      },
+      "vocab-0003": {
+        "text": "please",
+        "file": "audio/basic100/en/vocab-0003.mp3",
+        "sha256": "4102367268f69c9613be94372f9af3873698c6ff0bc569515de5b052914e9bc0",
+        "provider": "gtts"
+      },
+      "basic100-070": {
+        "text": "I understand",
+        "file": "audio/basic100/en/basic100-070.mp3",
+        "sha256": "26ed381fc09572edb6979c2397d67de7bbb29d6622e8be5666e28bbcd3bd95d2",
+        "provider": "gtts"
+      },
+      "basic100-072": {
+        "text": "I don't know",
+        "file": "audio/basic100/en/basic100-072.mp3",
+        "sha256": "37c77bcb04f816ca1b82e1c4cf48869b4876a25b743b170287af1636f3e5f58b",
+        "provider": "gtts"
+      },
+      "basic100-094": {
+        "text": "I want this",
+        "file": "audio/basic100/en/basic100-094.mp3",
+        "sha256": "35b9ea9dc597a1cfbc9d89640b6a9ba61f9363009ef62a48a35720ac0e97b8e0",
+        "provider": "gtts"
+      }
+    },
+    "lv": {
+      "vocab-0006": {
+        "text": "jā",
+        "file": "audio/lv/vocab-0006.mp3",
+        "sha256": "3f0825367a80eeab5f171855ed0e13505523289123968580bc8fe12adc2932f5",
+        "provider": "gtts"
+      },
+      "vocab-0007": {
+        "text": "nē",
+        "file": "audio/lv/vocab-0007.mp3",
+        "sha256": "280cb7e664b214fe766db513e6e056e90897cc193f43a4e64b8de0fc43558f5b",
+        "provider": "gtts"
+      },
+      "vocab-0033": {
+        "text": "šeit",
+        "file": "audio/lv/vocab-0033.mp3",
+        "sha256": "dbd9ef6f3ee993830a12e6e170a0ba9322f5242a408b4520713fc1add9628df4",
+        "provider": "gtts"
+      },
+      "vocab-0034": {
+        "text": "tur",
+        "file": "audio/lv/vocab-0034.mp3",
+        "sha256": "f88fbce265a763f9ab9ab91054a202fd7b6f838e1db2f9cee5d37e880c439a8a",
+        "provider": "gtts"
+      },
+      "vocab-0491": {
+        "text": "es",
+        "file": "audio/lv/vocab-0491.mp3",
+        "sha256": "541fe49d5a86f2e96f35541e6be8e3646f75e23d2eaf43f3ca50539974464a17",
+        "provider": "gtts"
+      },
+      "vocab-0492": {
+        "text": "tu",
+        "file": "audio/lv/vocab-0492.mp3",
+        "sha256": "6375853629bf7987a465732f9d117cf499ea61d5fb818900a0011284112a2d59",
+        "provider": "gtts"
+      },
+      "vocab-0112": {
+        "text": "vīrietis",
+        "file": "audio/lv/vocab-0112.mp3",
+        "sha256": "7eb0379b04dfbcafba83cf21540c2852f2951181c089ed44c85300dfbeda8f7b",
+        "provider": "gtts"
+      },
+      "vocab-0111": {
+        "text": "sieviete",
+        "file": "audio/lv/vocab-0111.mp3",
+        "sha256": "6a9e74148652d5c1c2d92679920189f56d336e21fadf3bdaa0f609818c225b89",
+        "provider": "gtts"
+      },
+      "focus-s07": {
+        "text": "Mani sauc Anna",
+        "file": "audio/lv/focus-s07.mp3",
+        "sha256": "d23f8e84d7c41adc2272df6ba3779414db04b5aa4b5193d2f326835b4131d152",
+        "provider": "gtts"
+      },
+      "vocab-0068": {
+        "text": "skolotājs",
+        "file": "audio/lv/vocab-0068.mp3",
+        "sha256": "8ad04d42e8ee31b42c03aaa24bd1f27c976409753cea5f8d46f550b06fb49420",
+        "provider": "gtts"
+      },
+      "vocab-0086": {
+        "text": "ārsts",
+        "file": "audio/lv/vocab-0086.mp3",
+        "sha256": "fa2a15c82cf1fcaef032474777d1242f2e9b40a383ff424a0b0e3e805e82dc73",
+        "provider": "gtts"
+      },
+      "focus-s29": {
+        "text": "Šis",
+        "file": "audio/lv/focus-s29.mp3",
+        "sha256": "1e47fee277f92f55f505d1548d102a4a98c830cb78e7c23944900052d3d506c8",
+        "provider": "gtts"
+      },
+      "vocab-0498": {
+        "text": "tas",
+        "file": "audio/lv/vocab-0498.mp3",
+        "sha256": "17949d8071aa975d38fb0ab69cc3c37d0605ba5666a30ff99f3e84306ce9bd86",
+        "provider": "gtts"
+      },
+      "vocab-0092": {
+        "text": "kas",
+        "file": "audio/lv/vocab-0092.mp3",
+        "sha256": "3d4bbba0a25905ac588e306584b9efee9cbffc9fcc1ac4eedd456675644c8e4f",
+        "provider": "gtts"
+      },
+      "vocab-0093": {
+        "text": "kur",
+        "file": "audio/lv/vocab-0093.mp3",
+        "sha256": "05dbf30aa6c1d402550e85b261b6339b9c87eca68c0a732b68b80b651ca077e4",
+        "provider": "gtts"
+      },
+      "vocab-0091": {
+        "text": "kurš",
+        "file": "audio/lv/vocab-0091.mp3",
+        "sha256": "8b7ce5f1d751e3574a99f4e16e49c679873acd32d6a3d868565df0ec26846045",
+        "provider": "gtts"
+      },
+      "vocab-0094": {
+        "text": "kad",
+        "file": "audio/lv/vocab-0094.mp3",
+        "sha256": "c80b109979240b638950002542712ff885e95151b556089321aa7e2f6675af41",
+        "provider": "gtts"
+      },
+      "vocab-0096": {
+        "text": "kā",
+        "file": "audio/lv/vocab-0096.mp3",
+        "sha256": "082d7084495cd5a009ca11c451f28233a3bc30afb23b7395d82027a85a23185d",
+        "provider": "gtts"
+      },
+      "vocab-0035": {
+        "text": "tagad",
+        "file": "audio/lv/vocab-0035.mp3",
+        "sha256": "c7a21c6511e729a59f5152996828d07684b19d8c681a1e45779a08e7cd7d6862",
+        "provider": "gtts"
+      },
+      "vocab-0036": {
+        "text": "vēlāk",
+        "file": "audio/lv/vocab-0036.mp3",
+        "sha256": "b29b00254f19059910840f4802aed516a4b973c084b1f312a40587760f7b5c4a",
+        "provider": "gtts"
+      },
+      "focus-s50": {
+        "text": "Lūdzu, uzgaidiet",
+        "file": "audio/lv/focus-s50.mp3",
+        "sha256": "3b0ccaf4443f77319a0aea7a8c6237034acd964a8011223a239f93b2463611f8",
+        "provider": "gtts"
+      },
+      "focus-s72": {
+        "text": "Pārtrauciet",
+        "file": "audio/lv/focus-s72.mp3",
+        "sha256": "6564d3def485a2adc1996afb1a44a8f9119d7e798f82a1968255db6316b2bcab",
+        "provider": "gtts"
+      },
+      "focus-s20": {
+        "text": "Lūdzu, parādiet man",
+        "file": "audio/lv/focus-s20.mp3",
+        "sha256": "126f3f8d34789df0733d3de424048986d3f0fb9416de17acd15a4ebc93d74fc9",
+        "provider": "gtts"
+      },
+      "focus-s49": {
+        "text": "Ejam",
+        "file": "audio/lv/focus-s49.mp3",
+        "sha256": "845bd41449e639687437d7b8601765671a079526a55d4fb02824810288749884",
+        "provider": "gtts"
+      },
+      "focus-s15": {
+        "text": "Lūdzu, runājiet lēnāk",
+        "file": "audio/lv/focus-s15.mp3",
+        "sha256": "0442721299b47c0b5e35cc14f0016bb0000c6a26af4ea078d9427c103cac6dd9",
+        "provider": "gtts"
+      },
+      "focus-s14": {
+        "text": "Lūdzu, atkārtojiet",
+        "file": "audio/lv/focus-s14.mp3",
+        "sha256": "5a3f6d4fa2dc0f3b1e5b9ea598f44383b3879c7fe0e6f662dd584e4b980ca92b",
+        "provider": "gtts"
+      },
+      "vocab-0504": {
+        "text": "es nesaprotu",
+        "file": "audio/lv/vocab-0504.mp3",
+        "sha256": "6d93ed215ee9924e57d95469950332d0295908f43c1377df91cc3cbff4a16b24",
+        "provider": "gtts"
+      },
+      "basic100-044": {
+        "text": "Es gribu ēst",
+        "file": "audio/lv/focus-s37.mp3",
+        "sha256": "1635b2fc39eb3bc4effca87c5166c7c8c9f40334365f26a4ef8eac9c779686ad",
+        "provider": "gtts"
+      },
+      "basic100-045": {
+        "text": "Es gribu dzert",
+        "file": "audio/lv/focus-s38.mp3",
+        "sha256": "21cb54eec633aa68e83212834590ebf8ac76439c3c074c838b6db532228ec4cb",
+        "provider": "gtts"
+      },
+      "focus-s74": {
+        "text": "Es nevaru atrast ceļu",
+        "file": "audio/lv/focus-s74.mp3",
+        "sha256": "53d5d378abe707f218a07d279c3ebc98fd293ae9d074bb745e36c8bc1faba555",
+        "provider": "gtts"
+      },
+      "vocab-0501": {
+        "text": "man vajag palīdzību",
+        "file": "audio/lv/vocab-0501.mp3",
+        "sha256": "b7ed48be8d16d853d40d998a70d1fb3bad0da1824d45e874e6c8a7e307694740",
+        "provider": "gtts"
+      },
+      "vocab-0503": {
+        "text": "man vajag ārstu",
+        "file": "audio/lv/vocab-0503.mp3",
+        "sha256": "5e76038fc7737a6b465c1722a7f295908c83b7da8701e791206f56b91a0f54d4",
+        "provider": "gtts"
+      },
+      "vocab-0051": {
+        "text": "ūdens",
+        "file": "audio/lv/vocab-0051.mp3",
+        "sha256": "f5f085c7dd55fc10c94269fadfe1d9ed036f4b1ffe256cd5f069f3404a9c4e46",
+        "provider": "gtts"
+      },
+      "focus-s32": {
+        "text": "Ēdiens",
+        "file": "audio/lv/focus-s32.mp3",
+        "sha256": "fc21c8c9fe17f2bd968bf4871f577eef475776cc0b48835233a05aa5805bc276",
+        "provider": "gtts"
+      },
+      "vocab-0041": {
+        "text": "mājas",
+        "file": "audio/lv/vocab-0041.mp3",
+        "sha256": "fc62f36df56d976f564b8b51b5dcd9b9fa349d55bb8ef7c999322c2977e0f8a0",
+        "provider": "gtts"
+      },
+      "vocab-0049": {
+        "text": "tualete",
+        "file": "audio/lv/vocab-0049.mp3",
+        "sha256": "f0e7312f77790136ab7354dacd83ec8de76b208cc87e52fef6a5e5a035954d91",
+        "provider": "gtts"
+      },
+      "vocab-0171": {
+        "text": "tālrunis",
+        "file": "audio/lv/vocab-0171.mp3",
+        "sha256": "e8d59efb7fededa9045866c22c4a8ece2a72bee1d9e48a725f2595580257af57",
+        "provider": "gtts"
+      },
+      "vocab-0271": {
+        "text": "nauda",
+        "file": "audio/lv/vocab-0271.mp3",
+        "sha256": "d85f1fef58e46c996ad844dee4aed34bf196e4d098c2f6ecd2c5338c0d323cce",
+        "provider": "gtts"
+      },
+      "vocab-0146": {
+        "text": "zāles",
+        "file": "audio/lv/vocab-0146.mp3",
+        "sha256": "57ae51766740039f58c1d604d005a9ca75f8e36b134570d529cc2de75d9a8126",
+        "provider": "gtts"
+      },
+      "vocab-0015": {
+        "text": "draugs",
+        "file": "audio/lv/vocab-0015.mp3",
+        "sha256": "f99c1e77953db93e0c6d53c4b2281831efb14316d0b3189b586f2644fdbc8b74",
+        "provider": "gtts"
+      },
+      "vocab-0016": {
+        "text": "ģimene",
+        "file": "audio/lv/vocab-0016.mp3",
+        "sha256": "a1ef528aa73b676a94110ac7116475c4e7447a93197f6170bb80d7d044f18f19",
+        "provider": "gtts"
+      },
+      "vocab-0012": {
+        "text": "bērns",
+        "file": "audio/lv/vocab-0012.mp3",
+        "sha256": "3eb29db1c5cf29022a724130aec8179255587f1b6b3d14e875ae57cae0e8ed8c",
+        "provider": "gtts"
+      },
+      "vocab-0001": {
+        "text": "sveiki",
+        "file": "audio/lv/vocab-0001.mp3",
+        "sha256": "a8f67d11576c0ebfceb30739b82124b5893934b8b8390b95283a9f05f0c48c8e",
+        "provider": "gtts"
+      },
+      "vocab-0002": {
+        "text": "uz redzēšanos",
+        "file": "audio/lv/vocab-0002.mp3",
+        "sha256": "1771cc786acebb3be660732a3e4a69fbd097992b07dedcd0367237fea3f206ea",
+        "provider": "gtts"
+      },
+      "vocab-0003": {
+        "text": "lūdzu",
+        "file": "audio/lv/vocab-0003.mp3",
+        "sha256": "233afd20bbf70a8d38041dc0c03d394c7bb909fd134ac7c458b2a8c79eeed41b",
+        "provider": "gtts"
+      },
+      "vocab-0004": {
+        "text": "paldies",
+        "file": "audio/lv/vocab-0004.mp3",
+        "sha256": "32efbeb324b11e24586dbc691dab4c516121e48bf84c99b1b856a65577f9ba09",
+        "provider": "gtts"
+      },
+      "vocab-0005": {
+        "text": "piedodiet",
+        "file": "audio/lv/vocab-0005.mp3",
+        "sha256": "e4e8d8260fdb4aea13ff6d83084a6483b84340c628ac07d560c0f0cd7e86887e",
+        "provider": "gtts"
+      },
+      "focus-s08": {
+        "text": "Kā jūs sauc?",
+        "file": "audio/lv/focus-s08.mp3",
+        "sha256": "235d12388f21a84763609afd399270a46baeed3a380ebe0bf3b9745888c005a6",
+        "provider": "gtts"
+      },
+      "focus-s11": {
+        "text": "Kā jums iet?",
+        "file": "audio/lv/focus-s11.mp3",
+        "sha256": "9b744717cd9794f5ec3c22caa4d248f4c09aa2d688cf8bb5e13a325761e963c3",
+        "provider": "gtts"
+      },
+      "focus-s12": {
+        "text": "Man iet labi",
+        "file": "audio/lv/focus-s12.mp3",
+        "sha256": "ace0e5fb8a6a838ca91226e613a02aa19552cf11df34cbc4c1231e73b7ea6a3f",
+        "provider": "gtts"
+      },
+      "focus-s19-en": {
+        "text": "Vai jūs runājat angliski?",
+        "file": "audio/lv/focus-s19-en.mp3",
+        "sha256": "87ecc6b32ed11b9a2531ebecd89af14fc7587eaadbefd228e0a6a60b4b201350",
+        "provider": "gtts"
+      },
+      "focus-s16": {
+        "text": "Ko tas nozīmē?",
+        "file": "audio/lv/focus-s16.mp3",
+        "sha256": "3bed7834a797fa3aeca1261dc8619c1145114a3664708eaf3f708d3d06212b1a",
+        "provider": "gtts"
+      },
+      "basic100-072": {
+        "text": "Es nezinu",
+        "file": "audio/lv/focus-s17.mp3",
+        "sha256": "27d78dd9d31df0d16c1bafd863e79c048cba610f45676aa386789fef05b3d858",
+        "provider": "gtts"
+      },
+      "focus-s27": {
+        "text": "Vai es varu šeit apsēsties?",
+        "file": "audio/lv/focus-s27.mp3",
+        "sha256": "bfb0c3bcbe4273c0e952deb65f804660b9420dbb91ea29ae5406e79825e2f6b7",
+        "provider": "gtts"
+      },
+      "focus-s28": {
+        "text": "Vai jūs varat man palīdzēt?",
+        "file": "audio/lv/focus-s28.mp3",
+        "sha256": "ad0d4a0978a3052f16f004f780cefa504d774b0d814105a43be3a06edc45d620",
+        "provider": "gtts"
+      },
+      "focus-a11": {
+        "text": "Cik tas maksā?",
+        "file": "audio/lv/focus-a11.mp3",
+        "sha256": "eca104e5bfcb9a5d1a61a2b2e5347a1bc41f3f33cd3773b78bb39b78e1086c20",
+        "provider": "gtts"
+      },
+      "focus-s41": {
+        "text": "Kur ir tualete?",
+        "file": "audio/lv/focus-s41.mp3",
+        "sha256": "2e7e13d6e9dfa229df1b42ed3f777ef4c2e6693fef0352a19c6a0a464d611d14",
+        "provider": "gtts"
+      },
+      "vocab-0071": {
+        "text": "pa kreisi",
+        "file": "audio/lv/vocab-0071.mp3",
+        "sha256": "7d37f8783fc9fd1ce8c4b193c529dad06269f8d39654fa8f94a62dda01f6f0fa",
+        "provider": "gtts"
+      },
+      "vocab-0072": {
+        "text": "pa labi",
+        "file": "audio/lv/vocab-0072.mp3",
+        "sha256": "c53cb6ade9119ccc72ae7985f4b9a6b56b70cc0881c97c083a1696dc867cc0d2",
+        "provider": "gtts"
+      },
+      "vocab-0073": {
+        "text": "taisni",
+        "file": "audio/lv/vocab-0073.mp3",
+        "sha256": "1f63ea5c8768378cafebcf893b309a345e00d935a26d0a9ab9ee8e1390f963a5",
+        "provider": "gtts"
+      },
+      "vocab-0305": {
+        "text": "šodien",
+        "file": "audio/lv/vocab-0305.mp3",
+        "sha256": "bd2b8a9f3d55d3fa75f5216eea24f51706bd5b3c4aadb9abad00843015ea9cb8",
+        "provider": "gtts"
+      },
+      "vocab-0306": {
+        "text": "rīt",
+        "file": "audio/lv/vocab-0306.mp3",
+        "sha256": "d52713eca7dc1df8b0fe4c153b4554c6f6875617b3c1fbf2c75410364914e541",
+        "provider": "gtts"
+      },
+      "vocab-0021": {
+        "text": "viens",
+        "file": "audio/lv/vocab-0021.mp3",
+        "sha256": "fbd176a74703be157ea3bd7c6e3cb36fe5d057243d1805666ac23a342627d088",
+        "provider": "gtts"
+      },
+      "vocab-0022": {
+        "text": "divi",
+        "file": "audio/lv/vocab-0022.mp3",
+        "sha256": "3bf2b30f3db18fdd535901456e77f0d984d722b602feb7ee754aee1272da45c8",
+        "provider": "gtts"
+      },
+      "vocab-0023": {
+        "text": "trīs",
+        "file": "audio/lv/vocab-0023.mp3",
+        "sha256": "6a4b7ab34536f57ea88282e0ce406162f54783cd7e2121e3067e13b51a73d75e",
+        "provider": "gtts"
+      },
+      "vocab-0024": {
+        "text": "četri",
+        "file": "audio/lv/vocab-0024.mp3",
+        "sha256": "ec055f6e51b9e8abc2788ad88c54b0087068f0a6e78e91478242fd4cb774c76b",
+        "provider": "gtts"
+      },
+      "vocab-0025": {
+        "text": "pieci",
+        "file": "audio/lv/vocab-0025.mp3",
+        "sha256": "3421aa478577c717f15da2d73dd7b62d21ef3bdd32f655c34ebea157d28bb889",
+        "provider": "gtts"
+      },
+      "vocab-0026": {
+        "text": "seši",
+        "file": "audio/lv/vocab-0026.mp3",
+        "sha256": "4a7d3163f096e1619a6f27784dfeb052d635f1aa4862e923fb59a529051a7997",
+        "provider": "gtts"
+      },
+      "vocab-0027": {
+        "text": "septiņi",
+        "file": "audio/lv/vocab-0027.mp3",
+        "sha256": "10ed83708b43e17e671978beca6dff87c812cc84e87153749125ea3d3a3cf7fe",
+        "provider": "gtts"
+      },
+      "vocab-0028": {
+        "text": "astoņi",
+        "file": "audio/lv/vocab-0028.mp3",
+        "sha256": "ff1ad5d394154ae7d4d8f931f0bb832821c39d30df7238bd53cabc1e01169dd4",
+        "provider": "gtts"
+      },
+      "vocab-0029": {
+        "text": "deviņi",
+        "file": "audio/lv/vocab-0029.mp3",
+        "sha256": "b9d5f22cb14a8b6ad48f713fff77f8293d6447db7eba9626f82a9400ccf3b917",
+        "provider": "gtts"
+      },
+      "vocab-0030": {
+        "text": "desmit",
+        "file": "audio/lv/vocab-0030.mp3",
+        "sha256": "561309ac32624d919713c35a6b73b2e5249dedf8abc0b667fa2af3b129bb7de2",
+        "provider": "gtts"
+      },
+      "focus-s39": {
+        "text": "Vēl, lūdzu",
+        "file": "audio/lv/focus-s39.mp3",
+        "sha256": "c9f742ab93ba1aa90cd90bbe49b71a6d7f70fd32fe4bf0879b3fcc920f7d05ea",
+        "provider": "gtts"
+      },
+      "focus-s40": {
+        "text": "Pietiek, paldies",
+        "file": "audio/lv/focus-s40.mp3",
+        "sha256": "592097c7a60f7c2da1ef54046b580140e47155bafa7f56fafd1db803c496fd0b",
+        "provider": "gtts"
+      },
+      "focus-s73": {
+        "text": "Es to negribu",
+        "file": "audio/lv/focus-s73.mp3",
+        "sha256": "c4241502b7971f59400a0ed4abd47f26da4b17cbe08f67349a9df729f0017ecc",
+        "provider": "gtts"
+      },
+      "focus-s76": {
+        "text": "Es jūtos slikti",
+        "file": "audio/lv/focus-s76.mp3",
+        "sha256": "0f368a5a7ce0dc9963a8aefe3ba5ae9f14949dd8fdf7489a80e7251d779329c2",
+        "provider": "gtts"
+      },
+      "focus-s75": {
+        "text": "Es savainojos",
+        "file": "audio/lv/focus-s75.mp3",
+        "sha256": "5a9370060a85211cc71ba246b8ec16e88051f16317bda793a4c52f553e1a337b",
+        "provider": "gtts"
+      },
+      "vocab-0505": {
+        "text": "lūdzu izsauciet neatliekamo palīdzību",
+        "file": "audio/lv/vocab-0505.mp3",
+        "sha256": "61df5428ca3d0e5e16b7644411991789f151f59a342ab73ce9889b8a7b433bee",
+        "provider": "gtts"
+      },
+      "vocab-0506": {
+        "text": "lūdzu izsauciet policiju",
+        "file": "audio/lv/vocab-0506.mp3",
+        "sha256": "b79706c30993a5f12f12d7a85a52bdedbeda5407fd4637462fe562e9149ccef1",
+        "provider": "gtts"
+      },
+      "focus-s71": {
+        "text": "Palīgā",
+        "file": "audio/lv/focus-s71.mp3",
+        "sha256": "f2770d661c2fa8bfc7f63416ff4d8f4448eae1f5cb4eceb4b075a432477942c4",
+        "provider": "gtts"
+      },
+      "basic100-021": {
+        "text": "Nāciet šurp",
+        "file": "audio/basic100/lv/basic100-021.mp3",
+        "sha256": "36657ac2c7f84ecbe17e67d7becfd090393f38e60b5505a4c89424a90371679a",
+        "provider": "gtts"
+      },
+      "basic100-022": {
+        "text": "Ejiet turp",
+        "file": "audio/basic100/lv/basic100-022.mp3",
+        "sha256": "bef117bf786aced0ef22b898a28be9bcbe0d0c68c4f084c17d3764690f33632e",
+        "provider": "gtts"
+      },
+      "basic100-023": {
+        "text": "Paņemiet šo",
+        "file": "audio/basic100/lv/basic100-023.mp3",
+        "sha256": "1b7cbb8bd507b5214c5e6ccb56a1f9f6bd2bfe1979b1e6f4ac1341e905525256",
+        "provider": "gtts"
+      },
+      "basic100-024": {
+        "text": "Nolieciet to tur",
+        "file": "audio/basic100/lv/basic100-024.mp3",
+        "sha256": "77dc4db3f15f826232fb4a7c93fe533747011db9ef4d997a74db865c648ae66f",
+        "provider": "gtts"
+      },
+      "basic100-025": {
+        "text": "Apsēdieties",
+        "file": "audio/basic100/lv/basic100-025.mp3",
+        "sha256": "78cf616ecd89c756ec5fb1ad1769dfe2a76abb304edc139206660158665aa5a9",
+        "provider": "gtts"
+      },
+      "basic100-026": {
+        "text": "Piecelieties",
+        "file": "audio/basic100/lv/basic100-026.mp3",
+        "sha256": "e2efec0335c131bba033fc624029788f5c4be6953ef534624098817fa2eb5177",
+        "provider": "gtts"
+      },
+      "basic100-029": {
+        "text": "Paskatieties",
+        "file": "audio/basic100/lv/basic100-029.mp3",
+        "sha256": "fd3a3dffa0998ff870c401eaa8caecd01672c9e8534c93abfc8a0859f13d41e6",
+        "provider": "gtts"
+      },
+      "basic100-030": {
+        "text": "Paklausieties",
+        "file": "audio/basic100/lv/basic100-030.mp3",
+        "sha256": "003d8ab7d9f474a77458dd5d29accbf1ecd987b92e996b835a09765e9e4a2da7",
+        "provider": "gtts"
+      },
+      "basic100-031": {
+        "text": "Iedodiet man šo",
+        "file": "audio/basic100/lv/basic100-031.mp3",
+        "sha256": "4e5f86afec3defe65af25ebb66deaebcdd054675280a4c5712a0b5a06c2ad4a5",
+        "provider": "gtts"
+      },
+      "basic100-033": {
+        "text": "Atveriet šo",
+        "file": "audio/basic100/lv/basic100-033.mp3",
+        "sha256": "4aac26f36056733c67358994c06e4de20c738819a307003f9550e5002923b426",
+        "provider": "gtts"
+      },
+      "basic100-034": {
+        "text": "Aizveriet šo",
+        "file": "audio/basic100/lv/basic100-034.mp3",
+        "sha256": "6a7fcc582bc262972395f92a4cce1121cea553b12bd984cf15b1ba718d362c96",
+        "provider": "gtts"
+      },
+      "basic100-035": {
+        "text": "Sekojiet man",
+        "file": "audio/basic100/lv/basic100-035.mp3",
+        "sha256": "65c3218398cd0c6580a8e958433b8c279aa0a28b318d75c34efcddddac7eb134",
+        "provider": "gtts"
+      },
+      "basic100-037": {
+        "text": "Piezvaniet man",
+        "file": "audio/basic100/lv/basic100-037.mp3",
+        "sha256": "29f90d16599bf1a0ac390c173ff642db7c8b2cb26cdd8419d4a417772ee1992f",
+        "provider": "gtts"
+      },
+      "basic100-040": {
+        "text": "Lūdzu, pierakstiet to",
+        "file": "audio/basic100/lv/basic100-040.mp3",
+        "sha256": "1024f31486578d52a018a6917d9b65b9a7c6b7ea136341f873d378b47c15fcd1",
+        "provider": "gtts"
+      },
+      "basic100-041": {
+        "text": "Man jāiet",
+        "file": "audio/basic100/lv/basic100-041.mp3",
+        "sha256": "6b403685e2b4a9218d0c9b8e2a759f8b7cf0a1d40fa4e2f46391d9d3808eee60",
+        "provider": "gtts"
+      },
+      "basic100-043": {
+        "text": "Man jāiet uz tualeti",
+        "file": "audio/basic100/lv/basic100-043.mp3",
+        "sha256": "4a7180e873f5ceb8dffef08239be9a8948c0e09fcf0fe69001c51fcdd5c5eb8b",
+        "provider": "gtts"
+      },
+      "basic100-046": {
+        "text": "Es gribu gulēt",
+        "file": "audio/basic100/lv/basic100-046.mp3",
+        "sha256": "15c4bd08078e7861b882908dc15f904c4d5c620ab5ff807161800a5cd33de149",
+        "provider": "gtts"
+      },
+      "basic100-047": {
+        "text": "Es gribu mājās",
+        "file": "audio/basic100/lv/basic100-047.mp3",
+        "sha256": "4096b3068a7f48f826378a83ee4b4e75bb2d7d81a6a5a89b4321bc866229a17a",
+        "provider": "gtts"
+      },
+      "basic100-070": {
+        "text": "Es saprotu",
+        "file": "audio/basic100/lv/basic100-070.mp3",
+        "sha256": "b9d385920b8a425a54c62496806636d5644e552a71c245c089bd7edc85776c2f",
+        "provider": "gtts"
+      },
+      "basic100-094": {
+        "text": "Es gribu šo",
+        "file": "audio/basic100/lv/basic100-094.mp3",
+        "sha256": "704290b80058abf4310ed2a2b3ed8d9b9fbf683a95a3903e3231b25ee5732268",
+        "provider": "gtts"
+      }
+    },
+    "ru": {
+      "vocab-0006": {
+        "text": "да",
+        "file": "audio/ru/vocab-0006.mp3",
+        "sha256": "2b0c9a8afe0175da315bf5dd7487732a293370dba9e2c409ca0c75998415057e",
+        "provider": "gtts"
+      },
+      "vocab-0007": {
+        "text": "нет",
+        "file": "audio/ru/vocab-0007.mp3",
+        "sha256": "5a8e8bcc2c751073a78f2df01d22ff15b839038b19f697a98a63e7d08135c412",
+        "provider": "gtts"
+      },
+      "vocab-0033": {
+        "text": "здесь",
+        "file": "audio/ru/vocab-0033.mp3",
+        "sha256": "a20c9441cd499b001bb6aa4babea98f181702f06f0d7fb7424dfd096f5a6c625",
+        "provider": "gtts"
+      },
+      "vocab-0034": {
+        "text": "там",
+        "file": "audio/ru/vocab-0034.mp3",
+        "sha256": "4c3ccef402291e7163d80eb3b2a916459cac2df061a295f8f8fb0509f05d5c48",
+        "provider": "gtts"
+      },
+      "vocab-0491": {
+        "text": "я",
+        "file": "audio/ru/vocab-0491.mp3",
+        "sha256": "f5ec46782a7477efac1c1d3b78fdbff062e1e1c793d18b158464361133dd6afa",
+        "provider": "gtts"
+      },
+      "vocab-0492": {
+        "text": "ты",
+        "file": "audio/ru/vocab-0492.mp3",
+        "sha256": "52b455803d9101485d9141a5ff7ef976842bc7b7943a2d76eda5d649a4255dd9",
+        "provider": "gtts"
+      },
+      "vocab-0112": {
+        "text": "мужчина",
+        "file": "audio/ru/vocab-0112.mp3",
+        "sha256": "d4ad92655f219f2bce1d5feed5755df38cdf38a9c3abf2a5c4c6f851dce5d72e",
+        "provider": "gtts"
+      },
+      "vocab-0111": {
+        "text": "женщина",
+        "file": "audio/ru/vocab-0111.mp3",
+        "sha256": "3b9a312e8ae7918b539e4258d89bd9e2f72b5ebc18aefb49b40e7241be473c45",
+        "provider": "gtts"
+      },
+      "focus-s07": {
+        "text": "Меня зовут Анна",
+        "file": "audio/ru/focus-s07.mp3",
+        "sha256": "e6ff6b210ae0031f92642fdfed6498d8e545146ee02eb856672634eea07c1e03",
+        "provider": "gtts"
+      },
+      "vocab-0068": {
+        "text": "учитель",
+        "file": "audio/ru/vocab-0068.mp3",
+        "sha256": "bf02eb2a521e55ddc249f20e9ecd42e023b83b9842f345a76cf938c5658cc89c",
+        "provider": "gtts"
+      },
+      "vocab-0086": {
+        "text": "врач",
+        "file": "audio/ru/vocab-0086.mp3",
+        "sha256": "a29ca1745b767132936b1cef5d3a3b3fec33e565dfa3fe74745e4bdbf866607e",
+        "provider": "gtts"
+      },
+      "focus-s29": {
+        "text": "Вот этот",
+        "file": "audio/ru/focus-s29.mp3",
+        "sha256": "bb1a6719203dc3088854158930a58733d095a00521e2d594e7123e2c87fcffe5",
+        "provider": "gtts"
+      },
+      "vocab-0498": {
+        "text": "тот",
+        "file": "audio/ru/vocab-0498.mp3",
+        "sha256": "cac6a880c0ba91e66fa92bcbc837d4f16b5f302d819dca9e5f779ffab3a28cea",
+        "provider": "gtts"
+      },
+      "vocab-0092": {
+        "text": "что",
+        "file": "audio/ru/vocab-0092.mp3",
+        "sha256": "0452f25b00196982c326cac5efa5e90c04f97eae7df68bcb45f5a5b26d4878d3",
+        "provider": "gtts"
+      },
+      "vocab-0093": {
+        "text": "где",
+        "file": "audio/ru/vocab-0093.mp3",
+        "sha256": "229e857ac0b0964282d56dcc20c1738ba6b6113a3e70e18ae6677502642b9988",
+        "provider": "gtts"
+      },
+      "vocab-0091": {
+        "text": "кто",
+        "file": "audio/ru/vocab-0091.mp3",
+        "sha256": "cdd13591d013066cd180e58488e86b46f5d06eb7f7014e2e14281e516be30b02",
+        "provider": "gtts"
+      },
+      "vocab-0094": {
+        "text": "когда",
+        "file": "audio/ru/vocab-0094.mp3",
+        "sha256": "531b6f8c1b26dc00de8b829fdf69bfb62646a904e8a54ed1f7a7962dd6b5c52d",
+        "provider": "gtts"
+      },
+      "vocab-0096": {
+        "text": "как",
+        "file": "audio/ru/vocab-0096.mp3",
+        "sha256": "60eb89e83a12afcaa6adc712d3639f159b989784be150bcdfd5bb7d4e37706fa",
+        "provider": "gtts"
+      },
+      "vocab-0035": {
+        "text": "сейчас",
+        "file": "audio/ru/vocab-0035.mp3",
+        "sha256": "39c9cdaea0dd011d4c40fdb2751c3f9391e5c8c90ac756bfb2a09071066bce2d",
+        "provider": "gtts"
+      },
+      "vocab-0036": {
+        "text": "позже",
+        "file": "audio/ru/vocab-0036.mp3",
+        "sha256": "0aea756ac873fd221e57c56de1528f6ebc2efb62c9653273193e9ad24f838db1",
+        "provider": "gtts"
+      },
+      "focus-s50": {
+        "text": "Подождите, пожалуйста",
+        "file": "audio/ru/focus-s50.mp3",
+        "sha256": "11a042c72c7e176f20131fe0809a95307ca54240e3ffd5099d44d4ecfb14d61a",
+        "provider": "gtts"
+      },
+      "focus-s72": {
+        "text": "Прекратите",
+        "file": "audio/ru/focus-s72.mp3",
+        "sha256": "44a45f44200f7177304eb2085de4e94cca9e28cedab78f0b2188a3da909b68d8",
+        "provider": "gtts"
+      },
+      "focus-s20": {
+        "text": "Покажите мне, пожалуйста",
+        "file": "audio/ru/focus-s20.mp3",
+        "sha256": "35c6f356fb384adfcb3919490837b9b35b522a656142a18a2b715580510c8739",
+        "provider": "gtts"
+      },
+      "focus-s49": {
+        "text": "Пойдём",
+        "file": "audio/ru/focus-s49.mp3",
+        "sha256": "39af15de7a97269ea1ceca235fd2a9678a6d1c25343f259ebc26aa1683950ab3",
+        "provider": "gtts"
+      },
+      "focus-s15": {
+        "text": "Говорите медленнее, пожалуйста",
+        "file": "audio/ru/focus-s15.mp3",
+        "sha256": "bcaeaf288ae1e70920fdfeda4331bc9b427440a7bd3c5abe1635473523586347",
+        "provider": "gtts"
+      },
+      "focus-s14": {
+        "text": "Повторите, пожалуйста",
+        "file": "audio/ru/focus-s14.mp3",
+        "sha256": "0026bb7b8077ff1602302f7a42f61efc30fe23e657ce6b56b38f4ae3ebe2913d",
+        "provider": "gtts"
+      },
+      "vocab-0504": {
+        "text": "я не понимаю",
+        "file": "audio/ru/vocab-0504.mp3",
+        "sha256": "1509453f285479e41292ba3c1b27dfed613f9fed36837d45b034a264de692d0d",
+        "provider": "gtts"
+      },
+      "basic100-044": {
+        "text": "Я хочу есть",
+        "file": "audio/ru/focus-s37.mp3",
+        "sha256": "60410493d21500732906f5e89b78327352dfc5f4970adb4f095c0d76328e0ade",
+        "provider": "gtts"
+      },
+      "basic100-045": {
+        "text": "Я хочу пить",
+        "file": "audio/ru/focus-s38.mp3",
+        "sha256": "dd98046c560bd3d3836e688d51986d440b41baf736bdb460bdd00c6c083b8e56",
+        "provider": "gtts"
+      },
+      "focus-s74": {
+        "text": "Я не могу найти дорогу",
+        "file": "audio/ru/focus-s74.mp3",
+        "sha256": "f32e123bad4a5470a4fbea16da8c93fada01a145099c112c8eaaf616dff494d0",
+        "provider": "gtts"
+      },
+      "vocab-0501": {
+        "text": "мне нужна помощь",
+        "file": "audio/ru/vocab-0501.mp3",
+        "sha256": "2bb28e31ed4f1c88c13f234a5ee904329c303f24bf7587370fa577ab5d1276ba",
+        "provider": "gtts"
+      },
+      "vocab-0503": {
+        "text": "мне нужен врач",
+        "file": "audio/ru/vocab-0503.mp3",
+        "sha256": "71f743833a9e5baf4456585fec0b76611c316e038f48e1e0ca378a9a81426f7e",
+        "provider": "gtts"
+      },
+      "vocab-0051": {
+        "text": "вода",
+        "file": "audio/ru/vocab-0051.mp3",
+        "sha256": "2d40a6051655a9e2170d0cd6a2923d2a23bead65e2003b2202fe90362c0356eb",
+        "provider": "gtts"
+      },
+      "focus-s32": {
+        "text": "Еда",
+        "file": "audio/ru/focus-s32.mp3",
+        "sha256": "6c7b4004ac2ef8802ae09a2908d4f0b0ce907d378bc9054303ccb690e4645ddb",
+        "provider": "gtts"
+      },
+      "vocab-0041": {
+        "text": "дом",
+        "file": "audio/ru/vocab-0041.mp3",
+        "sha256": "bd2f963274822f7d0a415f181b4b2f55c974bdbfd41f1575e84d3713dcfc48b2",
+        "provider": "gtts"
+      },
+      "vocab-0049": {
+        "text": "туалет",
+        "file": "audio/ru/vocab-0049.mp3",
+        "sha256": "0b29b64a24c95026d146092fc29077995fb70717f06e117adea833abc62bd98e",
+        "provider": "gtts"
+      },
+      "vocab-0171": {
+        "text": "телефон",
+        "file": "audio/ru/vocab-0171.mp3",
+        "sha256": "61fc114c897279dc85145d7bb6d7a8a3e850b6a1a4ce6f4a1b20228921de1d37",
+        "provider": "gtts"
+      },
+      "vocab-0271": {
+        "text": "деньги",
+        "file": "audio/ru/vocab-0271.mp3",
+        "sha256": "9fe940ed80117217e62150cefe24812b6862c8c46c2c600e171c936adbc86d0d",
+        "provider": "gtts"
+      },
+      "vocab-0146": {
+        "text": "лекарство",
+        "file": "audio/ru/vocab-0146.mp3",
+        "sha256": "0de5f140ae41f2689acf19dad8bc4005f8aedaf80c77f97e1d3859ca3db7c1b0",
+        "provider": "gtts"
+      },
+      "vocab-0015": {
+        "text": "друг",
+        "file": "audio/ru/vocab-0015.mp3",
+        "sha256": "3ff1e4db016d9db3061b4a462d2b2b3014f729105a1781f99e8f940b5869ecab",
+        "provider": "gtts"
+      },
+      "vocab-0016": {
+        "text": "семья",
+        "file": "audio/ru/vocab-0016.mp3",
+        "sha256": "e48de89791a04437bd86fb20bfec5c29f2dc3bb227c6bf204fd612cecb224d24",
+        "provider": "gtts"
+      },
+      "vocab-0012": {
+        "text": "ребёнок",
+        "file": "audio/ru/vocab-0012.mp3",
+        "sha256": "e258b8533e383fa605ec9b39b38d99953169906adb564434d6e7e8b62a992e8d",
+        "provider": "gtts"
+      },
+      "vocab-0001": {
+        "text": "здравствуйте",
+        "file": "audio/ru/vocab-0001.mp3",
+        "sha256": "b8ba2c98692706e45a0759132049644c31cf86b798731a36101388d9c1bd5f52",
+        "provider": "gtts"
+      },
+      "vocab-0002": {
+        "text": "до свидания",
+        "file": "audio/ru/vocab-0002.mp3",
+        "sha256": "d107ccc418bf289e82004148fa46c7faccc6f3904d6fbd6eba3cb462ac4c57cb",
+        "provider": "gtts"
+      },
+      "vocab-0003": {
+        "text": "пожалуйста",
+        "file": "audio/ru/vocab-0003.mp3",
+        "sha256": "e79736f5e4e4504ef545e234108a8859d6dc33841831b7db1d79c99d99be628f",
+        "provider": "gtts"
+      },
+      "vocab-0004": {
+        "text": "спасибо",
+        "file": "audio/ru/vocab-0004.mp3",
+        "sha256": "0cc5102554635dba98489e889aa885ac7da2605b2cdd3dab62a0b7d7baeffb56",
+        "provider": "gtts"
+      },
+      "vocab-0005": {
+        "text": "извините",
+        "file": "audio/ru/vocab-0266.mp3",
+        "sha256": "e26d883020a7db420919821c4ec575c2a1dfa39991b73432fe7155d4da5ad27a",
+        "provider": "gtts"
+      },
+      "focus-s08": {
+        "text": "Как вас зовут?",
+        "file": "audio/ru/focus-s08.mp3",
+        "sha256": "bab5621f444cedfa2df27e184c6a3a3b0fde3f8c4900cdf4bdbf7f0f86775ab7",
+        "provider": "gtts"
+      },
+      "focus-s11": {
+        "text": "Как дела?",
+        "file": "audio/ru/focus-s11.mp3",
+        "sha256": "9d09f9df8ae6221df293a53e7726085b7e7c10abbd27f978107f85e46394bfc7",
+        "provider": "gtts"
+      },
+      "focus-s12": {
+        "text": "У меня всё хорошо",
+        "file": "audio/ru/focus-s12.mp3",
+        "sha256": "f3295bd8650c8c258b9d9ab0904e38b229de65698354b4ba1ccb170ee02a27f3",
+        "provider": "gtts"
+      },
+      "focus-s19-en": {
+        "text": "Вы говорите по-английски?",
+        "file": "audio/ru/focus-s19-en.mp3",
+        "sha256": "bb9a092eafeb728bcb97b46af5337db9a2111511ad0857389b111fb85912c163",
+        "provider": "gtts"
+      },
+      "focus-s16": {
+        "text": "Что это значит?",
+        "file": "audio/ru/focus-s16.mp3",
+        "sha256": "332d39e10b6f7b9c1984398ede0330b4c26a5aade15c20b58f5f6aeaa6b25703",
+        "provider": "gtts"
+      },
+      "basic100-072": {
+        "text": "Я не знаю",
+        "file": "audio/ru/focus-s17.mp3",
+        "sha256": "ce4ac94d146c96d59e2382d2930984e84df1f7a235fc596a410a4d3a526643cd",
+        "provider": "gtts"
+      },
+      "focus-s27": {
+        "text": "Можно здесь сесть?",
+        "file": "audio/ru/focus-s27.mp3",
+        "sha256": "d8ca0e9ac6fadcd2e3e9d6aec1fa9894e864518723a0092a4464c1e8d4f12419",
+        "provider": "gtts"
+      },
+      "focus-s28": {
+        "text": "Вы можете мне помочь?",
+        "file": "audio/ru/focus-s28.mp3",
+        "sha256": "b5164b2b0191ec4ac4d0f66aa4b0de14bd7085ac397800f0ca709a19a11fb831",
+        "provider": "gtts"
+      },
+      "focus-a11": {
+        "text": "Сколько это стоит?",
+        "file": "audio/ru/focus-a11.mp3",
+        "sha256": "865515f87a2980434b251dd893b98344b59dc78a9a46dcdd2d6713f47cbe2c24",
+        "provider": "gtts"
+      },
+      "focus-s41": {
+        "text": "Где туалет?",
+        "file": "audio/ru/focus-s41.mp3",
+        "sha256": "20bab7df118bdf19442162b48ccdfd844ee3f0d9b4df613ecdc0dd3e4b49394d",
+        "provider": "gtts"
+      },
+      "vocab-0071": {
+        "text": "налево",
+        "file": "audio/ru/vocab-0071.mp3",
+        "sha256": "e9b12e97760d930a5a8f5f5f8150c6acefbe1dbc1b81b3d0846b9d58fe4388d0",
+        "provider": "gtts"
+      },
+      "vocab-0072": {
+        "text": "направо",
+        "file": "audio/ru/vocab-0072.mp3",
+        "sha256": "67fbfc4b9689fba51dbed1efc0d6733f5b765712a6d5afec6e19e37f2138c89a",
+        "provider": "gtts"
+      },
+      "vocab-0073": {
+        "text": "прямо",
+        "file": "audio/ru/vocab-0073.mp3",
+        "sha256": "7a7368449070ca22e20f1f471bfad4259515e5344738ce9f53c11ede10feed99",
+        "provider": "gtts"
+      },
+      "vocab-0305": {
+        "text": "сегодня",
+        "file": "audio/ru/vocab-0305.mp3",
+        "sha256": "2a632e07e39332df256e5d4f88b992141dfff22b72d1c3da1ef7ecf1634ffb81",
+        "provider": "gtts"
+      },
+      "vocab-0306": {
+        "text": "завтра",
+        "file": "audio/ru/vocab-0306.mp3",
+        "sha256": "dec9de0a094bc58939c48a1f1eecff6a8f96b1fd3e42b590f5407af11c1b8b39",
+        "provider": "gtts"
+      },
+      "vocab-0021": {
+        "text": "один",
+        "file": "audio/ru/vocab-0021.mp3",
+        "sha256": "082d8e39af4c50980c0667bbdf9e0c501055b48f83203248d3fcc24621b1b1a6",
+        "provider": "gtts"
+      },
+      "vocab-0022": {
+        "text": "два",
+        "file": "audio/ru/vocab-0022.mp3",
+        "sha256": "9b70a641f41554bd52ff610a1f4ee28e75d4fcafa44d341b4c441ae676cca091",
+        "provider": "gtts"
+      },
+      "vocab-0023": {
+        "text": "три",
+        "file": "audio/ru/vocab-0023.mp3",
+        "sha256": "a0ebeafd72dae2fc47f40e0c45371f30732721d5744de2a865c9e4b976dd8486",
+        "provider": "gtts"
+      },
+      "vocab-0024": {
+        "text": "четыре",
+        "file": "audio/ru/vocab-0024.mp3",
+        "sha256": "d81ceec2d00727b8ab74e3d7a7f065e040f21cc61b0ad09181ffa7d0a1f44568",
+        "provider": "gtts"
+      },
+      "vocab-0025": {
+        "text": "пять",
+        "file": "audio/ru/vocab-0025.mp3",
+        "sha256": "7324f1b43578c5fab2240806c82c52ed09273bba32be9d6d488117f33d5b86a5",
+        "provider": "gtts"
+      },
+      "vocab-0026": {
+        "text": "шесть",
+        "file": "audio/ru/vocab-0026.mp3",
+        "sha256": "2039ee10029468496642c578c7bedc5fc08bceb3169b0e100152656ceb25083d",
+        "provider": "gtts"
+      },
+      "vocab-0027": {
+        "text": "семь",
+        "file": "audio/ru/vocab-0027.mp3",
+        "sha256": "47857842b5741d62ea28a01e764ac35ab694686bcdda7a18191dc3dbb302877f",
+        "provider": "gtts"
+      },
+      "vocab-0028": {
+        "text": "восемь",
+        "file": "audio/ru/vocab-0028.mp3",
+        "sha256": "198e5149508b3221d34ac6d404d0acf02b7bb538bbcdeada78c206fad3a08163",
+        "provider": "gtts"
+      },
+      "vocab-0029": {
+        "text": "девять",
+        "file": "audio/ru/vocab-0029.mp3",
+        "sha256": "dd01d11e43db201f19d4e1c37a093dfa1a8085b621149151ec239feaa9f59aed",
+        "provider": "gtts"
+      },
+      "vocab-0030": {
+        "text": "десять",
+        "file": "audio/ru/vocab-0030.mp3",
+        "sha256": "b6f28e57f16980b9c1077aaf250348e743aee7edc952d62f6868a2b20cb92533",
+        "provider": "gtts"
+      },
+      "focus-s39": {
+        "text": "Ещё, пожалуйста",
+        "file": "audio/ru/focus-s39.mp3",
+        "sha256": "6e3ff2161e70b3b510a7e7c2cb9d818794847b89abb4eaa129d081b4f361d16c",
+        "provider": "gtts"
+      },
+      "focus-s40": {
+        "text": "Хватит, спасибо",
+        "file": "audio/ru/focus-s40.mp3",
+        "sha256": "1c08236dbda139568881862824bae1df01071c50fb8f485f102b379feff0f3fe",
+        "provider": "gtts"
+      },
+      "focus-s73": {
+        "text": "Я этого не хочу",
+        "file": "audio/ru/focus-s73.mp3",
+        "sha256": "cefdc77c8338b89fcbfd478a2eabd943ce9e8617ba8135491ac0c78b4c611660",
+        "provider": "gtts"
+      },
+      "focus-s76": {
+        "text": "Я плохо себя чувствую",
+        "file": "audio/ru/focus-s76.mp3",
+        "sha256": "23b889cf297c0f2b32bbe6a04cb2ad258a3ea78eb85b10ccea102c8d9647957f",
+        "provider": "gtts"
+      },
+      "focus-s75": {
+        "text": "У меня травма",
+        "file": "audio/ru/focus-s75.mp3",
+        "sha256": "3e0dda8fe3465c8dea314c13c53d2157630e12a8f417e445d88ee3f43b064d7b",
+        "provider": "gtts"
+      },
+      "vocab-0505": {
+        "text": "пожалуйста вызовите скорую помощь",
+        "file": "audio/ru/vocab-0505.mp3",
+        "sha256": "a1619a29197b9e41b6a8cf6953200c6ca235bd78e1ddca5c07d85d2e8ce051dd",
+        "provider": "gtts"
+      },
+      "vocab-0506": {
+        "text": "пожалуйста вызовите полицию",
+        "file": "audio/ru/vocab-0506.mp3",
+        "sha256": "de0d96d89bd9a0ba05ef84bdc75512ab61e267ce448e985c0ea2b7793a63cd34",
+        "provider": "gtts"
+      },
+      "focus-s71": {
+        "text": "Помогите",
+        "file": "audio/ru/focus-s71.mp3",
+        "sha256": "08c8c014631f7e22b112cac7c0ed6ff8df117ee0483ad79e07e637578fc92835",
+        "provider": "gtts"
+      },
+      "basic100-021": {
+        "text": "Подойдите сюда",
+        "file": "audio/basic100/ru/basic100-021.mp3",
+        "sha256": "eb6b03a4a52dbf10d4f7886519ba58c87306681cd7e812102990579bd3f56780",
+        "provider": "gtts"
+      },
+      "basic100-022": {
+        "text": "Идите туда",
+        "file": "audio/basic100/ru/basic100-022.mp3",
+        "sha256": "85ab19a7216a5e747d163d358a137dabef76dca0ef0a137179d0d2355998cf0b",
+        "provider": "gtts"
+      },
+      "basic100-023": {
+        "text": "Возьмите это",
+        "file": "audio/basic100/ru/basic100-023.mp3",
+        "sha256": "6e0002ea6aa52843ba6fd0c4787eed14a381c5788724e3a27ed78e0ce1bf64a2",
+        "provider": "gtts"
+      },
+      "basic100-024": {
+        "text": "Положите это туда",
+        "file": "audio/basic100/ru/basic100-024.mp3",
+        "sha256": "f2960cb16bf27674cb22d823b58951e62042a0714bfe4c2cb566a16be0385b7b",
+        "provider": "gtts"
+      },
+      "basic100-025": {
+        "text": "Садитесь",
+        "file": "audio/basic100/ru/basic100-025.mp3",
+        "sha256": "3226af9c35d672be71c38eb44be97784a36ccab71d51a9f9af3b8e9311ac3848",
+        "provider": "gtts"
+      },
+      "basic100-026": {
+        "text": "Встаньте",
+        "file": "audio/basic100/ru/basic100-026.mp3",
+        "sha256": "289e766bccde757577df139124722dc75fabcb1a70f8f65d83e0b40e17bbdeee",
+        "provider": "gtts"
+      },
+      "basic100-029": {
+        "text": "Посмотрите",
+        "file": "audio/basic100/ru/basic100-029.mp3",
+        "sha256": "b1f4314cf852496961c0978efb192697a7e178b2aeb90e021fc8bf975738cc87",
+        "provider": "gtts"
+      },
+      "basic100-030": {
+        "text": "Послушайте",
+        "file": "audio/basic100/ru/basic100-030.mp3",
+        "sha256": "5c45db2d708575614461e783b8d6aec7452385440897dadc0d15189c4c5047bc",
+        "provider": "gtts"
+      },
+      "basic100-031": {
+        "text": "Дайте мне это",
+        "file": "audio/basic100/ru/basic100-031.mp3",
+        "sha256": "379fbce54ce89225d349865d84a500e5723bb7210842c9e307c13db1d8e5d400",
+        "provider": "gtts"
+      },
+      "basic100-033": {
+        "text": "Откройте это",
+        "file": "audio/basic100/ru/basic100-033.mp3",
+        "sha256": "da631521649ea30055270a8bc97252a004ced74282fa80153a988506abb0da0a",
+        "provider": "gtts"
+      },
+      "basic100-034": {
+        "text": "Закройте это",
+        "file": "audio/basic100/ru/basic100-034.mp3",
+        "sha256": "c4daa4c26dcc421269142f49132f216c70aae1a17a8b0386e5683df429f436e8",
+        "provider": "gtts"
+      },
+      "basic100-035": {
+        "text": "Идите за мной",
+        "file": "audio/basic100/ru/basic100-035.mp3",
+        "sha256": "bb2d312a52e1c444d05945240b8ff307a8efc0a831fffb56539c5d02eee2d363",
+        "provider": "gtts"
+      },
+      "basic100-037": {
+        "text": "Позвоните мне",
+        "file": "audio/basic100/ru/basic100-037.mp3",
+        "sha256": "249f8a37199b418dcf7f2ee81dc7137ed68b3964015da5b5392cbf42e645296b",
+        "provider": "gtts"
+      },
+      "basic100-040": {
+        "text": "Напишите это, пожалуйста",
+        "file": "audio/basic100/ru/basic100-040.mp3",
+        "sha256": "2f892cfa7f37a67957fd3a16e7e4136a4cebb4a4885cff07f2f18a86aa1bb2a1",
+        "provider": "gtts"
+      },
+      "basic100-041": {
+        "text": "Мне нужно идти",
+        "file": "audio/basic100/ru/basic100-041.mp3",
+        "sha256": "a807e5c91cabd15ac63636362df1135336a7af651507207da3bb83e79e659f13",
+        "provider": "gtts"
+      },
+      "basic100-043": {
+        "text": "Мне нужно в туалет",
+        "file": "audio/basic100/ru/basic100-043.mp3",
+        "sha256": "d2b61e00a218faedcaf442bb8d92d742f4bde0b91511021f6742911a81498d11",
+        "provider": "gtts"
+      },
+      "basic100-046": {
+        "text": "Я хочу спать",
+        "file": "audio/basic100/ru/basic100-046.mp3",
+        "sha256": "881769601e27b84a940126277d9220d74b0450f33239147dcc7972d3f46ca7a2",
+        "provider": "gtts"
+      },
+      "basic100-047": {
+        "text": "Я хочу домой",
+        "file": "audio/basic100/ru/basic100-047.mp3",
+        "sha256": "0c8d6ab34098b9e68c73eaad882edc9b5775ac1efffd278e5047f7b1bf5e3fe3",
+        "provider": "gtts"
+      },
+      "basic100-070": {
+        "text": "Я понимаю",
+        "file": "audio/basic100/ru/basic100-070.mp3",
+        "sha256": "44af6c9f63a80fa2c98aad3bcfc32a5d61a63d3f4f9a92251a663f1e2dac8886",
+        "provider": "gtts"
+      },
+      "basic100-094": {
+        "text": "Я хочу это",
+        "file": "audio/basic100/ru/basic100-094.mp3",
+        "sha256": "daba15dd51e1343a9e0b9d89708b7ba28314c3505a3146c0d2f92ca4ae5c973b",
+        "provider": "gtts"
+      }
+    },
+    "ja": {
+      "vocab-0006": {
+        "text": "はい",
+        "file": "audio/ja/vocab-0006.mp3",
+        "sha256": "0342f866032ecb1ed278c09628146f2341de8facd11926540b1933f33fed0d03",
+        "provider": "gtts"
+      },
+      "vocab-0007": {
+        "text": "いいえ",
+        "file": "audio/ja/vocab-0007.mp3",
+        "sha256": "f5e97f27a057dfa6e787c2df1424743be43590995bb5385c0f1d512e23413d69",
+        "provider": "gtts"
+      },
+      "vocab-0033": {
+        "text": "ここ",
+        "file": "audio/ja/vocab-0033.mp3",
+        "sha256": "f8606d3354626f2a460394c427d1b673db926f6c4583087b1eac53c5999f95ae",
+        "provider": "gtts"
+      },
+      "vocab-0034": {
+        "text": "そこ",
+        "file": "audio/ja/vocab-0034.mp3",
+        "sha256": "bc12a509c2f9b05bf4a006fc6d6ab20dc3d54845911184e46c03c4242c7190be",
+        "provider": "gtts"
+      },
+      "vocab-0491": {
+        "text": "私",
+        "file": "audio/ja/vocab-0491.mp3",
+        "sha256": "c6a8b0d2b447e59cdff33d918ad77fa2418b3132022aececf572610212d4f92d",
+        "provider": "gtts"
+      },
+      "vocab-0492": {
+        "text": "あなた",
+        "file": "audio/ja/vocab-0492.mp3",
+        "sha256": "0cab43b79be9a0259ef4006ed6a37ac56533074be603521e5b6358d41a56308b",
+        "provider": "gtts"
+      },
+      "vocab-0112": {
+        "text": "男性",
+        "file": "audio/ja/vocab-0112.mp3",
+        "sha256": "21a5ea12a61e476476ebf093349ff27e9575d88b9873ccfa97d96aa1d42d4b74",
+        "provider": "gtts"
+      },
+      "vocab-0111": {
+        "text": "女性",
+        "file": "audio/ja/vocab-0111.mp3",
+        "sha256": "973d31a393dc492d01b943760885cab436917e20d16a9314aabfa82d7ec0002c",
+        "provider": "gtts"
+      },
+      "focus-s07": {
+        "text": "アンナです",
+        "file": "audio/ja/focus-s07.mp3",
+        "sha256": "5e7ca9b0ef5cf5715a97f582b56534d2adb16b9c8720617977ada3082065afc0",
+        "provider": "gtts"
+      },
+      "vocab-0068": {
+        "text": "先生",
+        "file": "audio/ja/vocab-0068.mp3",
+        "sha256": "86622b1bd515ffaa7f4c186309ae7ab6a201865a3a31f3c9710af0e885209c90",
+        "provider": "gtts"
+      },
+      "vocab-0086": {
+        "text": "医者",
+        "file": "audio/ja/vocab-0086.mp3",
+        "sha256": "a9f14eb8b44722a2032537c1a9b90cdaa283ad3788b647dfa3e0d7662ecd69ae",
+        "provider": "gtts"
+      },
+      "focus-s29": {
+        "text": "これ",
+        "file": "audio/ja/focus-s29.mp3",
+        "sha256": "9d1f2423701e582b83a925cde83cf420928f3f490566bb0faf0b62ce85da5c0b",
+        "provider": "gtts"
+      },
+      "vocab-0498": {
+        "text": "それ",
+        "file": "audio/ja/vocab-0498.mp3",
+        "sha256": "c327a4e413ae6a362dc7e8532eed9aaa13832828bcdf65554b43471d2b2df3a0",
+        "provider": "gtts"
+      },
+      "vocab-0092": {
+        "text": "何",
+        "file": "audio/ja/vocab-0092.mp3",
+        "sha256": "2d4bfe7ac9cb60c516a02b4b059f3ff609717e08ee4ad60d24459af02a85d944",
+        "provider": "gtts"
+      },
+      "vocab-0093": {
+        "text": "どこ",
+        "file": "audio/ja/vocab-0093.mp3",
+        "sha256": "72c6e530a5e4382f2f1d77b6ef50581454a5eff8bbcabfd538b90eeaf34d168a",
+        "provider": "gtts"
+      },
+      "vocab-0091": {
+        "text": "誰",
+        "file": "audio/ja/vocab-0091.mp3",
+        "sha256": "79086fcb62cae4e24021dc002bd8de85a63a6abda6958e6ce4191d9efa4dc09c",
+        "provider": "gtts"
+      },
+      "vocab-0094": {
+        "text": "いつ",
+        "file": "audio/ja/vocab-0094.mp3",
+        "sha256": "b95469d03624036ca2bf4e6130f4be784d7d18b2468df820999327e3cf852791",
+        "provider": "gtts"
+      },
+      "vocab-0096": {
+        "text": "どうやって",
+        "file": "audio/ja/vocab-0096.mp3",
+        "sha256": "3e6c72e6133e20b8ca95c9fc1b677a8fa9a34b3a1ad9bc65b57483b30993175c",
+        "provider": "gtts"
+      },
+      "vocab-0035": {
+        "text": "今",
+        "file": "audio/ja/vocab-0035.mp3",
+        "sha256": "ee345bc49a2f42d09ed67a36fbe82b3c46782bb6d24616cf426e43f3c09e6f06",
+        "provider": "gtts"
+      },
+      "vocab-0036": {
+        "text": "後で",
+        "file": "audio/ja/vocab-0036.mp3",
+        "sha256": "2f333cfde562391c149c6392bd2246e7323d199c3906f1ca35b2367f7b010053",
+        "provider": "gtts"
+      },
+      "focus-s50": {
+        "text": "少し待ってください",
+        "file": "audio/ja/focus-s50.mp3",
+        "sha256": "888910ad3d24928f56cad10af6d21e064664f41f19d2cbd327a174a9bd199c2b",
+        "provider": "gtts"
+      },
+      "focus-s72": {
+        "text": "やめてください",
+        "file": "audio/ja/focus-s72.mp3",
+        "sha256": "39526b560cbe90ecb3035f076b6385419852e7dc2529b4f92d9e6cb1cdbe1a42",
+        "provider": "gtts"
+      },
+      "focus-s20": {
+        "text": "見せてください",
+        "file": "audio/ja/focus-s20.mp3",
+        "sha256": "ac92867c87010e04f5c210c29b9e2cd7e62468a8f9695163985644ea40fd6dda",
+        "provider": "gtts"
+      },
+      "focus-s49": {
+        "text": "行きましょう",
+        "file": "audio/ja/focus-s49.mp3",
+        "sha256": "c85ff01ee4e55dfa67728744f8fb894fbbdb53f070dc9165e9b6175a8aab9369",
+        "provider": "gtts"
+      },
+      "focus-s15": {
+        "text": "もっとゆっくり話してください",
+        "file": "audio/ja/focus-s15.mp3",
+        "sha256": "4d85ba06b33bfda17a1f450cb9ffd00d51605036634e7fc6a7fa2f3c8f2451f2",
+        "provider": "gtts"
+      },
+      "focus-s14": {
+        "text": "もう一度お願いします",
+        "file": "audio/ja/focus-s14.mp3",
+        "sha256": "2050b47e9de649a23ce2730b51689c1b8aeedc6ca376b95a5babb0401f7706a4",
+        "provider": "gtts"
+      },
+      "vocab-0504": {
+        "text": "分かりません",
+        "file": "audio/ja/vocab-0504.mp3",
+        "sha256": "06e81b6a2f9710b73d8b896e8a7c83f6467708fc480eb840705d62486cb96e8a",
+        "provider": "gtts"
+      },
+      "focus-s74": {
+        "text": "道に迷いました",
+        "file": "audio/ja/focus-s74.mp3",
+        "sha256": "6e6534a8182f564840ac23c5fd16787f18961ad9d35b29f66f9763b2c2cdfaec",
+        "provider": "gtts"
+      },
+      "vocab-0501": {
+        "text": "助けが必要です",
+        "file": "audio/ja/vocab-0501.mp3",
+        "sha256": "8014930f1fb5aeecfe1d494905cfbab028762e7bb4512b3b36b5328c93ce8553",
+        "provider": "gtts"
+      },
+      "vocab-0503": {
+        "text": "医者が必要です",
+        "file": "audio/ja/vocab-0503.mp3",
+        "sha256": "29e8746b67bd42abf7ce3b17852c8744b82f19e0adcacf79a11b9ac16fd26fb6",
+        "provider": "gtts"
+      },
+      "vocab-0051": {
+        "text": "水",
+        "file": "audio/ja/vocab-0051.mp3",
+        "sha256": "12667ad48e8aa0900ebe9e58ae1decc5c9f5350037ee1a00bcef9c0fcf6a5d7d",
+        "provider": "gtts"
+      },
+      "focus-s32": {
+        "text": "食べ物",
+        "file": "audio/ja/focus-s32.mp3",
+        "sha256": "1b46376aff04b6240b1c2ea78398f79db37481db254eaa9d8140c9432bd845fc",
+        "provider": "gtts"
+      },
+      "vocab-0041": {
+        "text": "家",
+        "file": "audio/ja/vocab-0041.mp3",
+        "sha256": "13e3da61d93cba57ba8755b2f341d00b62050e856348c043111480354e8085ab",
+        "provider": "gtts"
+      },
+      "vocab-0049": {
+        "text": "トイレ",
+        "file": "audio/ja/vocab-0049.mp3",
+        "sha256": "4b8df28273a3e5037735c9f53b25b6a8f5b82a7baab88953c5a8f827776d1b9f",
+        "provider": "gtts"
+      },
+      "vocab-0171": {
+        "text": "電話",
+        "file": "audio/ja/vocab-0171.mp3",
+        "sha256": "21a677a00c218eca548316371ad87c5e61161d060fb47f0868bbed7e00385bdb",
+        "provider": "gtts"
+      },
+      "vocab-0271": {
+        "text": "お金",
+        "file": "audio/ja/vocab-0271.mp3",
+        "sha256": "0675b32d38aeed70ea7c65b6fac393269de196a6b9663d61fd575a30cf8a4293",
+        "provider": "gtts"
+      },
+      "vocab-0146": {
+        "text": "薬",
+        "file": "audio/ja/vocab-0146.mp3",
+        "sha256": "9d12b1723798f33c25cacf71fbaf47516952edd87887a1df63f312545d871b92",
+        "provider": "gtts"
+      },
+      "vocab-0015": {
+        "text": "友達",
+        "file": "audio/ja/vocab-0015.mp3",
+        "sha256": "3810000f9e0726ffcad433fe583bbb6e07b724b1efdeefc64cfa2a9a7b907eed",
+        "provider": "gtts"
+      },
+      "vocab-0016": {
+        "text": "家族",
+        "file": "audio/ja/vocab-0016.mp3",
+        "sha256": "0ba0a1ad1e289254a9920170d0ba119f5422ec69fc614162e89c41a09a6fd494",
+        "provider": "gtts"
+      },
+      "vocab-0012": {
+        "text": "子供",
+        "file": "audio/ja/vocab-0012.mp3",
+        "sha256": "22a4b3790999cbacc43045ca0b1fd95d87476c23a0bf850b7298eb77d9086633",
+        "provider": "gtts"
+      },
+      "vocab-0001": {
+        "text": "こんにちは",
+        "file": "audio/ja/vocab-0269.mp3",
+        "sha256": "b44c100608fd6df1312953ca097faebb50681973fc403a2e74dd97109ebb8718",
+        "provider": "gtts"
+      },
+      "vocab-0002": {
+        "text": "さようなら",
+        "file": "audio/ja/vocab-0002.mp3",
+        "sha256": "989a09926f64bf3f0371abeb7c3c053f3af1b6b8c5e2f9b9f3997f747203839c",
+        "provider": "gtts"
+      },
+      "vocab-0003": {
+        "text": "お願いします",
+        "file": "audio/ja/vocab-0003.mp3",
+        "sha256": "3032b8b03a076e41581449b31713dd341f37b790dea376c7b165c7b098f578a3",
+        "provider": "gtts"
+      },
+      "vocab-0004": {
+        "text": "ありがとうございます",
+        "file": "audio/ja/vocab-0004.mp3",
+        "sha256": "1cb4ae653b003901151598f505a17a4731525530603a15bc9d1ce591d0e3611f",
+        "provider": "gtts"
+      },
+      "vocab-0005": {
+        "text": "ごめんなさい",
+        "file": "audio/ja/vocab-0005.mp3",
+        "sha256": "af226814b0a522bd39359769ddbe4042583ccdb8e5f7194cd984718d9a692e20",
+        "provider": "gtts"
+      },
+      "focus-s08": {
+        "text": "名前は何ですか",
+        "file": "audio/ja/focus-s08.mp3",
+        "sha256": "7bb7f688a2e0dd6d6fa7053c70cf6e984e4d1f336d6bb66617a0198ecf97ba99",
+        "provider": "gtts"
+      },
+      "focus-s11": {
+        "text": "元気ですか",
+        "file": "audio/ja/focus-s11.mp3",
+        "sha256": "651554a5421f7ef336fef86d2658340617adfd33a453bc2105fab0e7c4f5b37e",
+        "provider": "gtts"
+      },
+      "focus-s12": {
+        "text": "元気です",
+        "file": "audio/ja/focus-s12.mp3",
+        "sha256": "f4c25bc0361a5006d6e1e66c828207644189841444642c58dfd2438886623068",
+        "provider": "gtts"
+      },
+      "focus-s19-en": {
+        "text": "英語を話せますか",
+        "file": "audio/ja/focus-s19-en.mp3",
+        "sha256": "94167a95db211852030423e9e5ede9d7bf48e96eed5889014be9433bca804f66",
+        "provider": "gtts"
+      },
+      "focus-s16": {
+        "text": "これはどういう意味ですか",
+        "file": "audio/ja/focus-s16.mp3",
+        "sha256": "f6c9b55aa9a8f4ce882556b2a0e6327cd4cfd427698e78f1fd74940e42447142",
+        "provider": "gtts"
+      },
+      "focus-s27": {
+        "text": "ここに座ってもいいですか",
+        "file": "audio/ja/focus-s27.mp3",
+        "sha256": "c5c6d335d4e05d15aec08705a8f92726ea8ba18791e9001e57422e811e8fce79",
+        "provider": "gtts"
+      },
+      "focus-s28": {
+        "text": "手伝ってもらえますか",
+        "file": "audio/ja/focus-s28.mp3",
+        "sha256": "1ac49901073f36c32552fdc3ed6327b95dcf8fe55a4ed3ba9fde5626faa881d5",
+        "provider": "gtts"
+      },
+      "focus-a11": {
+        "text": "これはいくらですか",
+        "file": "audio/ja/focus-a11.mp3",
+        "sha256": "99acb78f3a902aaf673e5dacbc3f407c9b0fb89cee98dc44115480325ea6c0b7",
+        "provider": "gtts"
+      },
+      "focus-s41": {
+        "text": "トイレはどこですか",
+        "file": "audio/ja/focus-s41.mp3",
+        "sha256": "3556c41eee768b60054589b146a2a3783089cfe85ae8ea9f33df8f18f2948d74",
+        "provider": "gtts"
+      },
+      "vocab-0071": {
+        "text": "左",
+        "file": "audio/ja/vocab-0071.mp3",
+        "sha256": "26d9238d7a9f47abdee32a7fb8defd945c4b1ab6aee50b3d741d94ff77421276",
+        "provider": "gtts"
+      },
+      "vocab-0072": {
+        "text": "右",
+        "file": "audio/ja/vocab-0072.mp3",
+        "sha256": "f85e984fc9a57398c56d3f40b1533046320157488da9f89afeb4466bd551aab9",
+        "provider": "gtts"
+      },
+      "vocab-0073": {
+        "text": "まっすぐ",
+        "file": "audio/ja/vocab-0073.mp3",
+        "sha256": "e2ca785c317a8a5a9133e94d82dbba6e0d834bfd719163a68e88c2d0845f30fa",
+        "provider": "gtts"
+      },
+      "vocab-0305": {
+        "text": "今日",
+        "file": "audio/ja/vocab-0305.mp3",
+        "sha256": "840fa3a4074777fbc33f6b631dcd6b3b30f95f8535d054e4467d10d9ffe059f3",
+        "provider": "gtts"
+      },
+      "vocab-0306": {
+        "text": "明日",
+        "file": "audio/ja/vocab-0306.mp3",
+        "sha256": "fb4a3f0b14d2040430820fb5355e3dd18703ede7a30b8ddfacc9fcff1a1d7361",
+        "provider": "gtts"
+      },
+      "vocab-0021": {
+        "text": "一",
+        "file": "audio/ja/vocab-0021.mp3",
+        "sha256": "249685bf57764a16f7aefe3db2356a2c9cd26574a92281fbb084161225af1d29",
+        "provider": "gtts"
+      },
+      "vocab-0022": {
+        "text": "二",
+        "file": "audio/ja/vocab-0022.mp3",
+        "sha256": "eb5d0ade993df18aceeb1a663a644b10534d82a8bf51f6e88c7bc4b5d3f412f3",
+        "provider": "gtts"
+      },
+      "vocab-0023": {
+        "text": "三",
+        "file": "audio/ja/vocab-0023.mp3",
+        "sha256": "9efdc6996b9004b0735e9ab5f31d17ba7f9b8f61dc3f270e8a37fb08d8354836",
+        "provider": "gtts"
+      },
+      "vocab-0024": {
+        "text": "四",
+        "file": "audio/ja/vocab-0024.mp3",
+        "sha256": "1636f045b792272f1be0d97fd84e0068529381b095041c34293533f56f2b77cd",
+        "provider": "gtts"
+      },
+      "vocab-0025": {
+        "text": "五",
+        "file": "audio/ja/vocab-0025.mp3",
+        "sha256": "ddacdd763af65be76a6749575c2daca6f833d812891f47bb33e930f63f636780",
+        "provider": "gtts"
+      },
+      "vocab-0026": {
+        "text": "六",
+        "file": "audio/ja/vocab-0026.mp3",
+        "sha256": "ab0b38b551be802e55cdf6bbc1412d77ddb3d090964acb683793c0a3fce3814f",
+        "provider": "gtts"
+      },
+      "vocab-0027": {
+        "text": "七",
+        "file": "audio/ja/vocab-0027.mp3",
+        "sha256": "c977d33c2ffa4136c7500f876b59a68ae0fe80f226f731048b37ffbce51eae7a",
+        "provider": "gtts"
+      },
+      "vocab-0028": {
+        "text": "八",
+        "file": "audio/ja/vocab-0028.mp3",
+        "sha256": "6e6828624c8cd3a7a9fad89e9d2a849ec6d70d8781fbc5f81fd2984e255d3470",
+        "provider": "gtts"
+      },
+      "vocab-0029": {
+        "text": "九",
+        "file": "audio/ja/vocab-0029.mp3",
+        "sha256": "61ce4cc1a70e110feb99bc9846d5a9618d329601a9dd77057b04ed86bc1d2e07",
+        "provider": "gtts"
+      },
+      "vocab-0030": {
+        "text": "十",
+        "file": "audio/ja/vocab-0030.mp3",
+        "sha256": "473a9bb39f6e127c1072488883bd0cd7cea167f44a90a98a70beaf41bcaa074e",
+        "provider": "gtts"
+      },
+      "focus-s39": {
+        "text": "もう少しお願いします",
+        "file": "audio/ja/focus-s39.mp3",
+        "sha256": "f5cec7dc289b47e2d5e8f232318224abd5f620a3b3d69721ed5d8193b0d29e65",
+        "provider": "gtts"
+      },
+      "focus-s40": {
+        "text": "もう十分です",
+        "file": "audio/ja/focus-s40.mp3",
+        "sha256": "b2e524ac86bba063858460df9de35c735f589191d5e63a5462a6f98f99064529",
+        "provider": "gtts"
+      },
+      "focus-s73": {
+        "text": "それは欲しくないです",
+        "file": "audio/ja/focus-s73.mp3",
+        "sha256": "49a4ce929d8257d24155e5704b34d5c473a751f44ef1a6871465e21cb8248ab0",
+        "provider": "gtts"
+      },
+      "focus-s76": {
+        "text": "具合が悪いです",
+        "file": "audio/ja/focus-s76.mp3",
+        "sha256": "ccec2e04b640458072b5a3c7adfc39bc893e84ee9b8ed565860c2d29af1ae564",
+        "provider": "gtts"
+      },
+      "focus-s75": {
+        "text": "けがをしました",
+        "file": "audio/ja/focus-s75.mp3",
+        "sha256": "af3dcc94b6211e0f6e6cdaeb5db6176a191af84e5f100b4426b164cf9eeb7900",
+        "provider": "gtts"
+      },
+      "vocab-0505": {
+        "text": "救急車を呼んでください",
+        "file": "audio/ja/vocab-0505.mp3",
+        "sha256": "a076dfb0d921f64ec111a73c8eee922ef55922c709f2e3972f8cc2946e7419b1",
+        "provider": "gtts"
+      },
+      "vocab-0506": {
+        "text": "警察を呼んでください",
+        "file": "audio/ja/vocab-0506.mp3",
+        "sha256": "5663f4b79d188d2000be116c21dd33f0bfb6e3b905800c4d8264601052d7d65c",
+        "provider": "gtts"
+      },
+      "focus-s71": {
+        "text": "助けて",
+        "file": "audio/ja/focus-s71.mp3",
+        "sha256": "9299123104bc7bc665559ec78edbd3f5f5f68642fd532a2dc1f411a7d3fc378d",
+        "provider": "gtts"
+      },
+      "basic100-021": {
+        "text": "こっちに来てください",
+        "file": "audio/basic100/ja/basic100-021.mp3",
+        "sha256": "7e25a27f9b1e0887e3566ae62fe171196b138fe7f316e2065676c26afee6748e",
+        "provider": "gtts"
+      },
+      "basic100-022": {
+        "text": "そこに行ってください",
+        "file": "audio/basic100/ja/basic100-022.mp3",
+        "sha256": "413c0cece6fb1539f1656a69ae930be4cff28c07d6cffd589b3a62da6fa9d92e",
+        "provider": "gtts"
+      },
+      "basic100-023": {
+        "text": "これを取ってください",
+        "file": "audio/basic100/ja/basic100-023.mp3",
+        "sha256": "9814b9695309f4946c012dbc562e9949ba8b4a2b4117a8e9cb9b10d2756b0804",
+        "provider": "gtts"
+      },
+      "basic100-024": {
+        "text": "そこに置いてください",
+        "file": "audio/basic100/ja/basic100-024.mp3",
+        "sha256": "a47186622e604326d852bb4509556dee3cc5bd4cd99a4309dae9862edc55c879",
+        "provider": "gtts"
+      },
+      "basic100-025": {
+        "text": "座ってください",
+        "file": "audio/basic100/ja/basic100-025.mp3",
+        "sha256": "c58cf5288e9f440abfef53106d6596deb274a01018fd1f41004ba914ab4fbf1f",
+        "provider": "gtts"
+      },
+      "basic100-026": {
+        "text": "立ってください",
+        "file": "audio/basic100/ja/basic100-026.mp3",
+        "sha256": "1008fa37da9b17c96392770ec35f1ed4ff659e7bfb91152029af5f2c959d4048",
+        "provider": "gtts"
+      },
+      "basic100-029": {
+        "text": "見てください",
+        "file": "audio/basic100/ja/basic100-029.mp3",
+        "sha256": "e84e8b924664e8b49ac2e6563a22b6a4eb9f8170faf7a86469ec3f483bad0f48",
+        "provider": "gtts"
+      },
+      "basic100-030": {
+        "text": "聞いてください",
+        "file": "audio/basic100/ja/basic100-030.mp3",
+        "sha256": "d1bc6eacfb0d73f955730916de6e2334d2238abdcbfbf1e86b2e8063d1fcbe1c",
+        "provider": "gtts"
+      },
+      "basic100-031": {
+        "text": "これをください",
+        "file": "audio/basic100/ja/basic100-031.mp3",
+        "sha256": "6455592de373a95073514caaaa5de54dca1b5770d4882e7869ef7fcd7d5b0577",
+        "provider": "gtts"
+      },
+      "basic100-033": {
+        "text": "これを開けてください",
+        "file": "audio/basic100/ja/basic100-033.mp3",
+        "sha256": "c182cbfa5b10d391094017430a6bb9aac28b26493a8ce4686c86fd2868065648",
+        "provider": "gtts"
+      },
+      "basic100-034": {
+        "text": "これを閉めてください",
+        "file": "audio/basic100/ja/basic100-034.mp3",
+        "sha256": "003c90f81f541e6a4c5657d77c49bd0c1467dbd902a94116fe27833a066959ce",
+        "provider": "gtts"
+      },
+      "basic100-035": {
+        "text": "ついて来てください",
+        "file": "audio/basic100/ja/basic100-035.mp3",
+        "sha256": "72e426bfac5a5c68782667721c7c2996d2d711fc132e175844d36e3e0d101c7e",
+        "provider": "gtts"
+      },
+      "basic100-037": {
+        "text": "電話してください",
+        "file": "audio/basic100/ja/basic100-037.mp3",
+        "sha256": "d1310d219c1448b77f40e7725ed464b858c8364f6ec3570d45e89d0805919f0f",
+        "provider": "gtts"
+      },
+      "basic100-040": {
+        "text": "書いてください",
+        "file": "audio/basic100/ja/basic100-040.mp3",
+        "sha256": "7b7630b7232526203fdc84d60de830949b987601d9f4b8ab3ce402d0f999972f",
+        "provider": "gtts"
+      },
+      "basic100-041": {
+        "text": "もう行かないといけません",
+        "file": "audio/basic100/ja/basic100-041.mp3",
+        "sha256": "e848562d8e5ca40e1d8ad1fd2c90024ffec6fdb4f9418a79be6a554ff55f539c",
+        "provider": "gtts"
+      },
+      "basic100-043": {
+        "text": "トイレに行きたいです",
+        "file": "audio/basic100/ja/basic100-043.mp3",
+        "sha256": "fd42366aa0491b9b03b794aceb3d701d84f99d6224115411a6b1d08cb18c7ff7",
+        "provider": "gtts"
+      },
+      "basic100-044": {
+        "text": "食べたいです",
+        "file": "audio/basic100/ja/basic100-044.mp3",
+        "sha256": "82763097e8f1b3fe10079949199cece9be390b17f7290fcd95198ee1b03f98b6",
+        "provider": "gtts"
+      },
+      "basic100-045": {
+        "text": "飲みたいです",
+        "file": "audio/basic100/ja/basic100-045.mp3",
+        "sha256": "2548e2ab8890adafb215601c3a786f98d30398648b66b12ca24538836dc24a98",
+        "provider": "gtts"
+      },
+      "basic100-046": {
+        "text": "寝たいです",
+        "file": "audio/basic100/ja/basic100-046.mp3",
+        "sha256": "1230c1c26fdf0d7e0616337e5f5f5625e1e5207b56b9ce2083d3e3185e18de36",
+        "provider": "gtts"
+      },
+      "basic100-047": {
+        "text": "家に帰りたいです",
+        "file": "audio/basic100/ja/basic100-047.mp3",
+        "sha256": "9b036a4383cf281d351bf686851c2e8687692c20456a8719cc447d8f4d6afba0",
+        "provider": "gtts"
+      },
+      "basic100-070": {
+        "text": "分かりました",
+        "file": "audio/basic100/ja/basic100-070.mp3",
+        "sha256": "73b36f9becb8de758c0877b9d37ca151482baca11dd61c7d369193d5c1b314ad",
+        "provider": "gtts"
+      },
+      "basic100-072": {
+        "text": "知りません",
+        "file": "audio/basic100/ja/basic100-072.mp3",
+        "sha256": "a93ca7d512d63e03cb10cd2bab5e25f25ce8da4261523d0f62f06980e292409c",
+        "provider": "gtts"
+      },
+      "basic100-094": {
+        "text": "これが欲しいです",
+        "file": "audio/basic100/ja/basic100-094.mp3",
+        "sha256": "cd792d8b729c995ec22881ec084b6f2c2d432f6a1661005220bc6fa226c942d5",
+        "provider": "gtts"
+      }
+    }
+  }
+}

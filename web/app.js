@@ -8,8 +8,7 @@
     const locales = JSON.parse($('ui-data').textContent);
     const writingNode=$('writing-data'),writingData=writingNode?.textContent?JSON.parse(writingNode.textContent):null;
     const audioPack=JSON.parse($('audio-data').textContent);
-    for(const [direction,pack] of Object.entries(writingData?.courses||{})){
-      const language=direction.split('-')[1];
+    for(const [language,pack] of Object.entries(writingData?.targets||{})){
       for(const [reading,clip] of Object.entries(pack.clips||{})){
         (audioPack.clips[language]??={})['writing:'+reading]=clip;
       }
@@ -41,9 +40,9 @@
     let pending = null;
     let advanceTimer = null;
     let generation = 0;
-    let mode='listening';
+    let mode='listening',alphabet=null;
     const writing=writingData&&globalThis.LanguageWriting?.create(document,writingData,{
-      playWord:question=>audio?.writingWord(question)??Promise.resolve(false),
+      playWord:question=>(question.alphabet?audio?.writingReading(question.target,question.reading):audio?.writingWord(question))??Promise.resolve(false),
       playReading:(language,reading)=>audio?.writingReading(language,reading)??Promise.resolve(false),
       stopAudio:()=>audio?.reset(),onComplete:completeWriting
     });
@@ -78,7 +77,8 @@
       for (const [id, value] of Object.entries(messages.static)) $(id).textContent = value;
       if (activeCourses) {
         $('direction-caption').textContent = 'Choose a course';
-        $('intro').textContent = 'Choose Russian for kids or Japanese for adults. Each course has 100 essential words and short phrases.';
+        $('alphabet-start').hidden=false;
+        $('intro').textContent = 'Each direction uses the same 100 essential words and short phrases.';
         $('outline-note').textContent = 'Ten short lessons in each course.';
       }
       for (const option of $('direction').options) {
@@ -149,7 +149,8 @@
     }
     function setup() {
       cancelAdvance();
-      writing?.reset();mode='listening';state = null; shown = null; pending = null;
+      writing?.reset();mode='listening';alphabet=null;state = null; shown = null; pending = null;
+        $('mode-listening').hidden=false;$('mode-writing').hidden=false;$('alphabet-exit').hidden=true;
       screen('setup'); $('direction').focus();
     }
     function begin() {
@@ -177,9 +178,25 @@
         $('finished-intro').textContent=t('finishedSummary',{total:course.lessons.length});
         screen('finished');$('finished-title').focus();
       }else render(false);
-      if(speaking&&completedUnit)speaking.offer(previousIndex,state.phase==='complete');
+      if(speaking&&completedUnit&&!activeCourses)speaking.offer(previousIndex,state.phase==='complete');
+      // A growing sticky completion banner can cover the already focused question.
+      if(activeCourses&&result.lessonChanged&&state.phase==='learning'&&mode==='listening')$('question').scrollIntoView({block:'center'});
     }
+    function renderAlphabet(){
+      const target=alphabet.direction.split('-')[1],pack=writingData.targets[target],id=pack.alphabetOrder[alphabet.index],entry=pack.alphabetEntries[id];
+      if(!entry){setup();$('alphabet-status').hidden=false;$('alphabet-status').textContent='Alphabet completed.';return;}
+      const q={alphabet:true,direction:alphabet.direction,target,source:alphabet.direction.split('-')[0],promptId:id,revision:alphabet.index,correctId:id,text:entry.groups[0][1],reading:entry.groups[0][1],options:[{id,text:entry.text}]};
+      $('writing-mode').hidden=false;$('mode-listening').hidden=true;$('mode-writing').hidden=true;$('alphabet-exit').hidden=false;$('writing-panel').hidden=false;document.body.classList.add('writing-active');
+      if(!writing.show(q,{alphabetCount:pack.alphabetOrder.length,promptIndex:alphabet.index})){setup();$('alphabet-status').hidden=false;$('alphabet-status').textContent='Alphabet unavailable.';}
+    }
+    function beginAlphabet(){
+      const direction=$('direction').value;if(!writing?.available(direction))return;
+      cancelAdvance();writing.reset();state=null;shown=null;pending=null;mode='writing';alphabet={direction,index:0};$('alphabet-status').hidden=true;screen('practice');renderAlphabet();
+    }
+    $('alphabet-start').addEventListener('click',beginAlphabet);$('alphabet-exit').addEventListener('click',setup);
     function completeWriting(question){
+      if(alphabet&&question.alphabet&&question.revision===alphabet.index&&question.direction===alphabet.direction){alphabet.index++;renderAlphabet();return;}
+
       if(mode!=='writing'||pending||!shown||question.revision!==shown.revision||question.promptId!==shown.promptId)return;
       finishTransition(E.answer(course,state,shown,shown.correctId));
     }
@@ -190,8 +207,18 @@
       const result=pending;cancelAdvance();writing.hide();mode=next;
       if(result)finishTransition(result);else render();
     }
-    $('mode-listening').addEventListener('click',()=>changeMode('listening'));
-    $('mode-writing').addEventListener('click',()=>changeMode('writing'));
+    for(const next of ['listening','writing']){
+      const button=$('mode-'+next);let touch=null;
+      button.addEventListener('pointerdown',e=>{
+        if(e.pointerType==='touch'&&e.isPrimary&&e.button===0)touch={id:e.pointerId,x:e.clientX,y:e.clientY};
+      });
+      button.addEventListener('pointercancel',e=>{if(touch?.id===e.pointerId)touch=null;});
+      button.addEventListener('pointerup',e=>{
+        if(touch?.id!==e.pointerId)return;const start=touch;touch=null;
+        if(e.target===button&&Math.hypot(e.clientX-start.x,e.clientY-start.y)<=10)changeMode(next);
+      });
+      button.addEventListener('click',()=>changeMode(next));
+    }
     function render(clearFeedback = true) {
       const lesson = course.lessons[state.lessonIndex];
       shown = E.question(course, state);
