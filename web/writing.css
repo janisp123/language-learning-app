@@ -34,3 +34,7 @@
  .writing-panel{padding:6px}
  .writing-character{margin:2px 0 3px}
 }
+
+/* Russian school-cursive writing paper only; Japanese guide and layout are unchanged. */
+.writing-guides .cursive-rule{stroke:#dbe4ed;stroke-width:.7;stroke-dasharray:3 3}
+.writing-guides .cursive-rule.baseline{stroke:#a8bed6;stroke-width:1;stroke-dasharray:none}
