@@ -7,7 +7,7 @@
     "copyright": "Original vector line drawings created for this project",
     "license": "Original project material; no separate public reuse license",
     "source": "Original project artwork; standard handwritten forms independently authored, not traced from a font or worksheet",
-    "modifications": "Four additional uppercase school-cursive centerlines for Basic100. Independently authored; not traced from font or worksheet. Ordered isolated letters, same ruled baseline and ascender guides as prior project material."
+    "modifications": "Nineteen additional Russian school-cursive centerlines for Basic100 and the full 33-letter alphabet in both cases. Independently authored; not traced from font or worksheet. Ordered isolated letters, same ruled baseline and ascender guides as prior project material."
   },
   "glyphs": {
     "И": [
@@ -23,6 +23,64 @@
       "M17 25 Q29 15 42 21 L24 76",
       "M36 49 Q53 38 70 48",
       "M83 20 L65 64 Q58 81 75 75 Q86 70 94 63"
+    ],
+    "Б": [
+      "M17 25 Q42 13 83 21",
+      "M46 20 L28 72 Q24 81 47 77 C71 76 86 55 67 46 Q56 40 41 47"
+    ],
+    "Ж": [
+      "M18 22 C40 12 48 32 41 44 Q34 55 20 75",
+      "M58 19 L42 76",
+      "M89 22 C71 14 60 32 62 45 Q77 49 81 67 Q84 79 96 65"
+    ],
+    "Й": [
+      "M20 24 Q30 16 42 21 L27 64 Q20 81 36 76 Q62 66 81 20 L63 63 Q58 80 74 75 Q85 71 94 63",
+      "M49 9 Q58 21 70 8"
+    ],
+    "Р": [
+      "M42 20 L23 76",
+      "M20 26 C36 12 74 14 80 30 C89 50 61 63 44 53 Q38 49 42 45"
+    ],
+    "Ф": [
+      "M51 18 L36 86",
+      "M51 30 C19 22 13 64 37 69 Q49 72 52 65",
+      "M52 30 C84 23 98 49 77 63 Q62 73 46 65"
+    ],
+    "Ц": [
+      "M20 24 Q30 16 42 21 L27 64 Q20 81 36 76 Q62 66 81 20 L63 63 Q58 81 75 76 Q87 73 86 83 Q82 97 76 98 Q70 97 79 85 L95 68"
+    ],
+    "Ш": [
+      "M12 25 Q23 16 35 21 L21 65 Q17 82 32 76 Q48 70 62 21 L49 65 Q45 82 60 76 Q76 69 89 21 L76 65 Q71 83 89 75 Q97 70 101 65"
+    ],
+    "Щ": [
+      "M12 25 Q23 16 35 21 L21 65 Q17 82 32 76 Q48 70 62 21 L49 65 Q45 82 60 76 Q76 69 89 21 L76 65 Q71 83 87 76 Q97 72 95 83 Q90 98 84 98 Q78 96 86 85 L100 69"
+    ],
+    "Ъ": [
+      "M12 27 Q26 16 48 20 L33 66 C28 81 50 82 66 70 C84 56 70 44 50 48 Q39 51 35 60 Q57 83 92 66"
+    ],
+    "Ы": [
+      "M21 22 L12 65 C8 80 30 82 47 70 C64 56 48 44 31 48 Q20 51 17 61",
+      "M82 20 L65 64 Q61 81 76 76 Q87 72 96 64"
+    ],
+    "Ь": [
+      "M35 21 L20 65 C15 81 40 82 56 70 C75 56 60 44 43 48 Q28 52 25 61 Q48 84 86 66"
+    ],
+    "Э": [
+      "M24 28 C43 13 70 15 79 34 C90 57 70 82 44 80 Q29 79 16 70",
+      "M35 48 Q58 42 81 48"
+    ],
+    "Ю": [
+      "M24 22 L10 76",
+      "M19 48 Q34 42 50 48",
+      "M79 21 C58 13 43 34 41 54 C39 73 57 83 73 76 C93 67 101 44 91 29 Q87 22 79 21"
+    ],
+    "ъ": [
+      "M18 49 Q30 38 45 40 L37 65 C31 81 52 84 68 70 C83 58 67 46 52 51 Q42 55 39 64 Q61 84 91 65"
+    ],
+    "Ё": [
+      "M79 25 C67 11 43 18 38 31 C35 42 49 47 61 44 C43 43 27 55 31 67 C35 81 63 80 85 66",
+      "M43 7 L43 11",
+      "M66 7 L66 11"
     ]
   }
 }
