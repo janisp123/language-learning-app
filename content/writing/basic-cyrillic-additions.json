@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "viewBox": 109,
+  "attribution": {
+    "title": "Original Russian school-cursive handwriting guides",
+    "author": "Language Learning App project contributors",
+    "copyright": "Original vector line drawings created for this project",
+    "license": "Original project material; no separate public reuse license",
+    "source": "Original project artwork; standard handwritten forms independently authored, not traced from a font or worksheet",
+    "modifications": "Four additional uppercase school-cursive centerlines for Basic100. Independently authored; not traced from font or worksheet. Ordered isolated letters, same ruled baseline and ascender guides as prior project material."
+  },
+  "glyphs": {
+    "И": [
+      "M20 24 Q30 16 42 21 L27 64 Q20 81 36 76 Q62 66 81 20 L63 63 Q58 80 74 75 Q85 71 94 63"
+    ],
+    "С": [
+      "M83 29 C70 12 49 15 34 31 C17 48 18 70 36 78 Q58 85 86 65"
+    ],
+    "З": [
+      "M24 28 Q41 14 60 19 C77 24 72 40 52 47 C73 45 84 58 74 70 Q60 88 37 78 Q27 73 31 64 Q37 57 47 64"
+    ],
+    "Н": [
+      "M17 25 Q29 15 42 21 L24 76",
+      "M36 49 Q53 38 70 48",
+      "M83 20 L65 64 Q58 81 75 75 Q86 70 94 63"
+    ]
+  }
+}
