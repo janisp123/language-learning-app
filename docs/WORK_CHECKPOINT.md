@@ -2,7 +2,7 @@
 
 ## Current checkpoint — 2027-01-01
 
-Live source `9b7a0fb69f3e2c8321e86668bbd409b4103c4800`, 108 content entries; active EN→RU and EN→JA only. Russian cursive, Japanese hiragana-first, handwriting and alphabet, Google pronunciation/listening already delivered. Preserve current shared sequence and other directions disabled, no learner-state expansion. No new task selected. Sole open #21 is held older reading guide draft; #43 closed unmerged, L-019/020/021 merged. Prior “current task L-010” is historical; human pronunciation/content decisions stay held. No fresh audio playback, product test or publication in docs reconciliation.
+Live source `9b7a0fb69f3e2c8321e86668bbd409b4103c4800`, 108 content entries; active EN→RU, EN→JA and RU→EN only, through one shared Basic projection. Russian cursive, Japanese hiragana-first, handwriting and alphabet, Google pronunciation/listening already delivered. Preserve current shared sequence and other directions disabled, no learner-state expansion. No new task selected. Sole open #21 is held older reading guide draft; #43 closed unmerged, L-019/020/021 merged. Prior “current task L-010” is historical; human pronunciation/content decisions stay held. No fresh audio playback, product test or publication in docs reconciliation.
 
 ## Prior record — historical (preserved verbatim)
 
