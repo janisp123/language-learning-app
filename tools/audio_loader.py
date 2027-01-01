@@ -74,5 +74,5 @@ def load_active_course_audio(root, course, focused, required, *, source_for_clip
     manifest={**manifest,'clips':{l:manifest['clips'][l] for l in required}}
     bank={**course,'contentVersion':focused['contentVersion']}
     result=load_audio(root,bank,{**manifest,'directions':course['directions']},source_for_clip=source_for_clip)
-    result['ui']={l:result['ui'][l] for l in {d.split('-')[0] for d in course['directions']}}
+    result['ui']={l:result['ui'][l] for l in dict.fromkeys(d.split('-')[0] for d in course['directions'])}
     return result

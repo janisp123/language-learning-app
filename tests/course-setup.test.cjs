@@ -2,7 +2,7 @@ const {test}=require('node:test');const assert=require('node:assert/strict');con
 test('built active allowlist includes only exact existing 100-item courses with complete audio',()=>{
  const html=fs.readFileSync('dist/language-learning-test.html','utf8');const data=id=>JSON.parse(html.match(new RegExp('id="'+id+'">([\\s\\S]*?)<\\/script>'))[1]);
  const active=data('active-courses'),legacy=data('course-data'),focused=data('focused-data'),audio=data('audio-data');
- assert.deepEqual(active,Object.fromEntries(['en-ru','en-ja','ru-en'].map(d=>[d,'basic'])));assert.deepEqual(legacy.lessons,[]);assert.deepEqual(audio.directions,Object.keys(active));assert.deepEqual(Object.keys(audio.clips).sort(),['en','ja','ru']);assert.deepEqual([...html.matchAll(/<option id="direction-[^"]+" value="([^"]+)"/g)].map(m=>m[1]),Object.keys(active));
+ assert.deepEqual(active,Object.fromEntries(['en-ru','en-ja','ru-en'].map(d=>[d,'basic'])));assert.deepEqual(legacy.lessons,[]);assert.deepEqual(audio.directions,Object.keys(active));assert.deepEqual(Object.keys(audio.ui),[...new Set(Object.keys(active).map(d=>d.split('-')[0]))]);assert.deepEqual(Object.keys(audio.clips).sort(),['en','ja','ru']);assert.deepEqual([...html.matchAll(/<option id="direction-[^"]+" value="([^"]+)"/g)].map(m=>m[1]),Object.keys(active));
  const E=require('../core/engine.js'),S=require('../core/course-selection.js');
  assert.throws(()=>S.select(legacy,focused,'adults','en-ru'));assert.throws(()=>S.select(legacy,focused,'kids','en-ja'));for(const disabled of ['en-lv','lv-en','lv-ru','ru-lv'])assert.throws(()=>S.select(legacy,focused,'basic',disabled));
  assert.deepEqual(Object.keys(data('writing-data').targets).sort(),['en','ja','ru']);assert.ok(legacy.phrases.every(p=>!Object.hasOwn(p,'lv')));
