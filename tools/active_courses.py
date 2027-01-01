@@ -2,7 +2,7 @@
 from pathlib import Path
 from content_loader import require,read_module
 
-ACTIVE_COURSES = {d:'basic' for d in ('en-ru','en-ja')}
+ACTIVE_COURSES = {d:'basic' for d in ('en-ru','en-ja','ru-en')}
 LANGUAGES=tuple(dict.fromkeys(l for d in ACTIVE_COURSES for l in d.split('-')))
 ROOT=Path(__file__).resolve().parents[1]
 

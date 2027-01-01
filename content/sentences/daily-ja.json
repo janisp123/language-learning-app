@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "tip": "Use です to introduce yourself politely; in casual greetings, おなまえは？ is a short way to ask a name. Add からきました to say where you are from.",
+      "items": [
+        [
+          "Hi! What’s your name?",
+          "こんにちは！|お名前は|何ですか？",
+          "こんにちは！|おなまえは|なんですか？"
+        ],
+        [
+          "My name is Anna. I’m from Latvia.",
+          "アンナです。|ラトビアから|来ました。",
+          "あんなです。|らとびあから|きました。"
+        ],
+        [
+          "Hello! My name is Max.",
+          "こんにちは！|マックスです。",
+          "こんにちは！|まっくすです。"
+        ],
+        [
+          "What’s your name?",
+          "お名前は|何ですか？",
+          "おなまえは|なんですか？"
+        ],
+        [
+          "Hi! My name is Anna.",
+          "こんにちは！|アンナです。",
+          "こんにちは！|あんなです。"
+        ],
+        [
+          "My name is Max. I’m from Latvia.",
+          "マックスです。|ラトビアから|来ました。",
+          "まっくすです。|らとびあから|きました。"
+        ]
+      ]
+    },
+    {
+      "tip": "わかります means ‘understand’. Its polite negative is わかりません. Use ください to ask someone to do something.",
+      "items": [
+        [
+          "Do you understand?",
+          "分かりますか？",
+          "わかりますか？"
+        ],
+        [
+          "I don’t understand. Please repeat that.",
+          "分かりません。|もう一度|お願いします。",
+          "わかりません。|もういちど|おねがいします。"
+        ],
+        [
+          "Please speak more slowly.",
+          "もっと|ゆっくり|話してください。",
+          "もっと|ゆっくり|はなしてください。"
+        ],
+        [
+          "Thank you. Now I understand.",
+          "ありがとうございます。|分かりました。",
+          "ありがとうございます。|わかりました。"
+        ],
+        [
+          "I don’t understand. Please speak more slowly.",
+          "分かりません。|もっとゆっくり|話してください。",
+          "わかりません。|もっとゆっくり|はなしてください。"
+        ],
+        [
+          "Please repeat that more slowly.",
+          "もう一度|ゆっくり|お願いします。",
+          "もういちど|ゆっくり|おねがいします。"
+        ]
+      ]
+    },
+    {
+      "tip": "もらってもいいですか asks if you may have something. してもいいですか asks if you may do something.",
+      "items": [
+        [
+          "May I have some water, please?",
+          "お水を|もらっても|いいですか？",
+          "おみずを|もらっても|いいですか？"
+        ],
+        [
+          "Yes, of course. Here you go.",
+          "はい、|もちろんです。|どうぞ。",
+          "はい、|もちろんです。|どうぞ。"
+        ],
+        [
+          "May I have an apple?",
+          "りんごを|もらっても|いいですか？",
+          "りんごを|もらっても|いいですか？"
+        ],
+        [
+          "May I sit here?",
+          "ここに|座っても|いいですか？",
+          "ここに|すわっても|いいですか？"
+        ],
+        [
+          "May I have an apple, please?",
+          "りんごを|一つ|お願いします。",
+          "りんごを|ひとつ|おねがいします。"
+        ],
+        [
+          "May I sit here, please?",
+          "ここに|座っても|よろしいですか？",
+          "ここに|すわっても|よろしいですか？"
+        ]
+      ]
+    },
+    {
+      "tip": "いかがですか is a polite offer. ほしいです expresses what you want; すきです describes what you like.",
+      "items": [
+        [
+          "Do you want some milk?",
+          "牛乳は|いかがですか？",
+          "ぎゅうにゅうは|いかがですか？"
+        ],
+        [
+          "No, thank you. I don’t like milk.",
+          "いいえ、|結構です。|牛乳は|好きではありません。",
+          "いいえ、|けっこうです。|ぎゅうにゅうは|すきではありません。"
+        ],
+        [
+          "I want bread and an apple.",
+          "パンと|りんごが|欲しいです。",
+          "ぱんと|りんごが|ほしいです。"
+        ],
+        [
+          "I like apples.",
+          "りんごが|好きです。",
+          "りんごが|すきです。"
+        ],
+        [
+          "Do you want an apple?",
+          "りんごは|いかがですか？",
+          "りんごは|いかがですか？"
+        ],
+        [
+          "Yes, thank you. I like apples.",
+          "はい、|ありがとうございます。|りんごが|好きです。",
+          "はい、|ありがとうございます。|りんごが|すきです。"
+        ]
+      ]
+    },
+    {
+      "tip": "Use どこですか to ask where something is. まっすぐ means straight, ひだり means left, and みぎ means right.",
+      "items": [
+        [
+          "Excuse me, where is the toilet?",
+          "すみません、|トイレは|どこですか？",
+          "すみません、|といれは|どこですか？"
+        ],
+        [
+          "Go straight, then turn left.",
+          "まっすぐ行って、|それから|左に曲がってください。",
+          "まっすぐいって、|それから|ひだりにまがってください。"
+        ],
+        [
+          "Where is the school?",
+          "学校は|どこですか？",
+          "がっこうは|どこですか？"
+        ],
+        [
+          "The school is there, on the right.",
+          "学校は|あそこです。|右側にあります。",
+          "がっこうは|あそこです。|みぎがわにあります。"
+        ],
+        [
+          "Excuse me, where is the school?",
+          "すみません、|学校は|どこですか？",
+          "すみません、|がっこうは|どこですか？"
+        ],
+        [
+          "The toilet is there, on the right.",
+          "トイレは|あそこです。|右側にあります。",
+          "といれは|あそこです。|みぎがわにあります。"
+        ]
+      ]
+    },
+    {
+      "tip": "Use いくつ for ‘how many?’ and the native counters ひとつ, ふたつ, みっつ, いつつ, むっつ for small objects.",
+      "items": [
+        [
+          "How many apples do you have?",
+          "りんごを|いくつ|持っていますか？",
+          "りんごを|いくつ|もっていますか？"
+        ],
+        [
+          "I have two apples.",
+          "りんごを|二つ|持っています。",
+          "りんごを|ふたつ|もっています。"
+        ],
+        [
+          "I have one apple.",
+          "りんごを|一つ|持っています。",
+          "りんごを|ひとつ|もっています。"
+        ],
+        [
+          "I have five apples.",
+          "りんごを|五つ|持っています。",
+          "りんごを|いつつ|もっています。"
+        ],
+        [
+          "I have three apples.",
+          "りんごを|三つ|持っています。",
+          "りんごを|みっつ|もっています。"
+        ],
+        [
+          "I have six apples.",
+          "りんごを|六つ|持っています。",
+          "りんごを|むっつ|もっています。"
+        ]
+      ]
+    },
+    {
+      "tip": "なんじ asks ‘what time?’ Use に after a time, and ましょう to suggest doing something together.",
+      "items": [
+        [
+          "What time shall we meet tomorrow?",
+          "明日、|何時に|会いましょうか？",
+          "あした、|なんじに|あいましょうか？"
+        ],
+        [
+          "Let’s meet by the school at three.",
+          "学校の近くで|三時に|会いましょう。",
+          "がっこうのちかくで|さんじに|あいましょう。"
+        ],
+        [
+          "Shall we meet today?",
+          "今日、|会いましょうか？",
+          "きょう、|あいましょうか？"
+        ],
+        [
+          "Let’s meet tomorrow at four.",
+          "明日、|四時に|会いましょう。",
+          "あした、|よじに|あいましょう。"
+        ],
+        [
+          "What time shall we meet today?",
+          "今日、|何時に|会いましょうか？",
+          "きょう、|なんじに|あいましょうか？"
+        ],
+        [
+          "Let’s meet by the school at four.",
+          "学校の近くで|四時に|会いましょう。",
+          "がっこうのちかくで|よじに|あいましょう。"
+        ]
+      ]
+    },
+    {
+      "tip": "だいじょうぶですか is a polite way to check if someone is all right. たすけてください asks for help; ひつようです means something is needed.",
+      "items": [
+        [
+          "Are you all right?",
+          "大丈夫|ですか？",
+          "だいじょうぶ|ですか？"
+        ],
+        [
+          "I feel unwell. I need help.",
+          "具合が悪いです。|助けが必要です。",
+          "ぐあいがわるいです。|たすけがひつようです。"
+        ],
+        [
+          "I need to call Mum.",
+          "お母さんに|電話しないと|いけません。",
+          "おかあさんに|でんわしないと|いけません。"
+        ],
+        [
+          "Please help me. I need a doctor.",
+          "助けてください。|お医者さんが|必要です。",
+          "たすけてください。|おいしゃさんが|ひつようです。"
+        ],
+        [
+          "I feel unwell. I need to call Mum.",
+          "具合が悪いです。|お母さんに|電話しないといけません。",
+          "ぐあいがわるいです。|おかあさんに|でんわしないといけません。"
+        ],
+        [
+          "I need help. I need a doctor.",
+          "助けが必要です。|お医者さんが|必要です。",
+          "たすけがひつようです。|おいしゃさんが|ひつようです。"
+        ]
+      ]
+    },
+    {
+      "tip": "わたしの means ‘my’. Ask どこですか to find an object. みつかりません means you cannot find it.",
+      "items": [
+        [
+          "Where is my schoolbag?",
+          "私の|通学かばんは|どこですか？",
+          "わたしの|つうがくかばんは|どこですか？"
+        ],
+        [
+          "Your schoolbag is here, on the chair.",
+          "通学かばんは|ここです。|椅子の上にあります。",
+          "つうがくかばんは|ここです。|いすのうえにあります。"
+        ],
+        [
+          "Where is my pen?",
+          "私の|ペンは|どこですか？",
+          "わたしの|ぺんは|どこですか？"
+        ],
+        [
+          "I can’t find my book.",
+          "私の本が|見つかりません。",
+          "わたしのほんが|みつかりません。"
+        ],
+        [
+          "Where is my book?",
+          "私の|本は|どこですか？",
+          "わたしの|ほんは|どこですか？"
+        ],
+        [
+          "I can’t find my pen.",
+          "私のペンが|見つかりません。",
+          "わたしのぺんが|みつかりません。"
+        ]
+      ]
+    },
+    {
+      "tip": "いっしょに means together. てもいいですか asks for permission, and ましょう suggests an activity.",
+      "items": [
+        [
+          "Hi! Can I play with you?",
+          "こんにちは！|一緒に|遊んでもいいですか？",
+          "こんにちは！|いっしょに|あそんでもいいですか？"
+        ],
+        [
+          "Of course. It’s your turn.",
+          "もちろんです。|あなたの|番です。",
+          "もちろんです。|あなたの|ばんです。"
+        ],
+        [
+          "Wait for me, please.",
+          "ちょっと|待ってください。",
+          "ちょっと|まってください。"
+        ],
+        [
+          "Let’s play after the lesson.",
+          "授業の後で|遊びましょう。",
+          "じゅぎょうのあとで|あそびましょう。"
+        ],
+        [
+          "Hi! Let’s play tomorrow at three.",
+          "こんにちは！|明日、|三時に|遊びましょう。",
+          "こんにちは！|あした、|さんじに|あそびましょう。"
+        ],
+        [
+          "Wait for me, please. I can’t find my schoolbag.",
+          "待ってください。|通学かばんが|見つかりません。",
+          "まってください。|つうがくかばんが|みつかりません。"
+        ]
+      ]
+    }
+  ]
+}

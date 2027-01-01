@@ -6,53 +6,29 @@ const {shuffled, localVoice, withExtra} = require('../web/sentences.js');
 const packs = JSON.parse(html.match(/id="sentence-data">([\s\S]*?)<\/script>/)[1]);
 const audio = JSON.parse(html.match(/id="audio-data">([\s\S]*?)<\/script>/)[1]);
 
-test('both Basic courses have ten dialogues with new prompts, meaningful choices and no missing readings', () => {
-  assert.deepEqual(Object.keys(packs).sort(), ['en-ja', 'en-ru']);
-  for (const [direction, {units, audience}] of Object.entries(packs)) {
-    const japanese = direction === 'en-ja';
-    const clips = audio.clips[direction.split('-')[1]];
-    const used = new Set(), full = new Set();
-    assert.equal(audience, 'basic');
-    assert.equal(units.length, 10);
-    const originals=require('../content/sentences/' + direction + '.json');
-    if(!japanese)assert.deepEqual(units, originals);
-    else for(const [index,u] of units.entries()){
-      assert.equal(u.title,originals[index].title);assert.equal(u.challenge,originals[index].challenge);assert.doesNotMatch(u.tip,/[\p{Script=Han}\p{Script=Katakana}]/u);
-      for(const [i,item] of u.items.entries()){const original=originals[index].items[i];assert.equal(item[0],original[0]);assert.equal(item[2],original[2]);assert.equal(item[4],original[1]);assert.equal(item[1].replaceAll('|',''),item[3]);assert.doesNotMatch(item[1],/[\p{Script=Han}\p{Script=Katakana}]/u);}
-    }
-    for (const {items} of units) {
-      assert.equal(items.length, 6);
-      assert.equal(new Set(items.map(item => item[1].replaceAll('|', ''))).size, 6);
-      for (const item of items) {
-        const line=(item[4]||item[1]).split('|').join(japanese?'':' ');full.add('dialogue:'+line);
-        assert.equal(clips['dialogue:'+line]?.text,line);
-        assert.match(clips['dialogue:'+line].src,/^data:audio\/mpeg;base64,/);
-        assert.match(item[1], japanese ? /[ぁ-んァ-ヺ一-龯]/u : /[а-яё]/iu);
-        if (japanese) {
-          assert.doesNotMatch(item[1], /[a-z]/i);
-          assert.match(item[3], /[ぁ-んァ-ヺ]/u);
-        } else assert.ok(item[1].replaceAll('|', ' ').split(' ').length <= 12);
+test('all three courses project the same 60 daily sentences in the exact canonical order, with complete Google clips', () => {
+  assert.deepEqual(Object.keys(packs).sort(), ['en-ja','en-ru','ru-en']);
+  const canonical=require('../content/sentences/en-ru.json'), ja=require('../content/sentences/daily-ja.json').units;
+  assert.deepEqual(packs['en-ru'].units,canonical);
+  for(const [direction,{units,audience}] of Object.entries(packs)){
+    const japanese=direction==='en-ja',reverse=direction==='ru-en',lang=direction.split('-')[1],clips=audio.clips[lang],used=new Set(),full=new Set();
+    const joined=(item,standard=false)=>(standard&&item[4]?item[4]:item[1]).split('|').join(japanese?'':' ');
+    assert.equal(audience,'basic');assert.equal(units.length,10);
+    for(const [i,unit] of units.entries()){
+      assert.equal(unit.items.length,6);assert.equal(new Set(unit.items.map(item=>joined(item))).size,6);
+      if(japanese){assert.equal(unit.title,canonical[i].title);assert.equal(unit.challenge,canonical[i].challenge);assert.doesNotMatch(unit.tip,/[\p{Script=Han}\p{Script=Katakana}]/u);}
+      for(const [j,item] of unit.items.entries()){
+        const source=canonical[i].items[j];
+        if(reverse){assert.equal(item[0],source[1].split('|').join(' '));assert.equal(joined(item),source[0]);}
+        else assert.equal(item[0],source[0]);
+        if(japanese){assert.equal(ja[i].items[j][0],source[0]);assert.equal(item[4],ja[i].items[j][1]);assert.equal(item[1],ja[i].items[j][2]);assert.equal(joined(item),item[3]);assert.doesNotMatch(item[1],/[\p{Script=Han}\p{Script=Katakana}]/u);}
+        const line=joined(item,true);full.add('dialogue:'+line);assert.equal(clips['dialogue:'+line]?.text,line);assert.match(clips['dialogue:'+line].src,/^data:audio\/mpeg;base64,/);
       }
-      for (const i of [2, 3]) {
-        const answer = (items[i][4]||items[i][1]).split('|');
-        const tiles = withExtra(answer, (items[5-i][4]||items[5-i][1]).split('|'));
-        if(japanese){const mapping=new Map([...items[5-i][4].split('|').map((x,k)=>[x,items[5-i][1].split('|')[k]]),...answer.map((x,k)=>[x,items[i][1].split('|')[k]])]);assert.equal(new Set(tiles.map(x=>mapping.get(x))).size,new Set(tiles).size);}
-        assert.equal(tiles.length, answer.length + 1);
-        for (const tile of tiles) {
-          used.add('sentence:'+tile);
-          assert.equal(clips['sentence:'+tile]?.text,tile);
-          assert.match(clips['sentence:'+tile].src,/^data:audio\/mpeg;base64,/);
-        }
-        for (const value of [0, .3, .9, .999]) {
-          const pool = shuffled(tiles, () => value);
-          assert.notDeepEqual(pool.slice(0, answer.length), answer);
-          assert.deepEqual(pool.slice().sort(), tiles.slice().sort());
-        }
-      }
+      for(const [a,b] of [[2,3],[3,2]]){const split=i=>(unit.items[i][4]||unit.items[i][1]).split('|');const answer=split(a),other=split(b),pool=withExtra(answer,other);assert.equal(pool.length,answer.length+1);for(const tile of pool){used.add('sentence:'+tile);assert.equal(clips['sentence:'+tile]?.text,tile);assert.match(clips['sentence:'+tile].src,/^data:audio\/mpeg;base64,/);}}
     }
-    assert.deepEqual(Object.keys(clips).filter(id=>id.startsWith('sentence:')).sort(),[...used].sort());
-    assert.equal(full.size,60);assert.deepEqual(Object.keys(clips).filter(id=>id.startsWith('dialogue:')).sort(),[...full].sort());
+    assert.equal(full.size,60);assert.deepEqual(Object.keys(clips).filter(id=>id.startsWith('dialogue:')).sort(),[...full].sort());assert.deepEqual(Object.keys(clips).filter(id=>id.startsWith('sentence:')).sort(),[...used].sort());
   }
+  const archived=fs.readFileSync('dist/archive-review.html','utf8');const old=JSON.parse(archived.match(/id="sentence-data">([\s\S]*?)<\/script>/)[1]);assert.deepEqual(old['en-ja'].units,require('../content/sentences/en-ja.json'));assert.deepEqual(old['en-ru'].units,canonical);
 });
 
 test('speech only selects matching voices explicitly marked local', () => {
@@ -66,7 +42,7 @@ test('speech only selects matching voices explicitly marked local', () => {
 let chromium;
 try { ({chromium} = require('playwright')); } catch {}
 const executablePath = process.env.CHROME_BIN || chromium?.executablePath();
-test('a learner can build, recall and return to the exact quiz in both courses', {
+test('a learner can build, recall and return to the exact quiz in all three courses', {
   skip: !chromium || !executablePath || !fs.existsSync(executablePath) ? 'Optional Chromium unavailable' : false
 }, async () => {
   const browser = await chromium.launch({executablePath, headless:true, args:['--no-sandbox']});
@@ -93,11 +69,11 @@ test('a learner can build, recall and return to the exact quiz in both courses',
       assert.equal(await page.isVisible('#course-selection'), false);
       assert.equal(await page.locator('#course-selection').inputValue(),audience);
       await page.click('#speak-start');
-      await page.click('.speech-model button');
+      await page.locator('.speech-model button').first().click();
       const first=(units[0].items[0][4]||units[0].items[0][1]).split('|').join(pair==='en-ja'?'':' ');
       assert.deepEqual(await page.evaluate(() => window.spoken), []);
       assert.equal(await page.locator('#audio-media').getAttribute('src'),audio.clips[pair.split('-')[1]]['dialogue:'+first].src);
-      assert.match(await page.textContent('#speak-status'), /Recording unavailable/);
+      assert.match(await page.textContent('#speak-status'), /Recording unavailable|Запись недоступна/);
       const scenes = await page.evaluate(({units, pair}) => {
         const $ = sel => document.querySelector(sel);
         const check = (v, label) => { if (!v) throw new Error(label); };

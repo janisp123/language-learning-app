@@ -7,7 +7,7 @@ test('flag/copy preserves exact item identity across presets, languages, navigat
  try{
   const context=await browser.newContext({viewport:{width:390,height:900},permissions:['clipboard-read','clipboard-write']});const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(String(e)));
   await page.goto('http://127.0.0.1:'+server.address().port);
-  const directions=await page.locator('#direction option').evaluateAll(es=>es.map(o=>o.value));assert.deepEqual(directions,['en-ru','en-ja']);
+  const directions=await page.locator('#direction option').evaluateAll(es=>es.map(o=>o.value));assert.deepEqual(directions,['en-ru','en-ja','ru-en']);
   for(const direction of directions){
    const preset='basic';await page.locator('#course-tile-'+direction).check();await page.click('#start');
    const question=await page.locator('#question').innerText();const options=await page.locator('.choice').evaluateAll(es=>es.map(e=>({id:e.dataset.optionId,text:e.textContent})));

@@ -59,13 +59,13 @@ class BuildTests(unittest.TestCase):
             self.assertNotIn('<!--NOSCRIPT-->',html)
             for forbidden in ['localStorage','sessionStorage','indexedDB','document.cookie','fetch(','XMLHttpRequest','<iframe','<form']:
                 self.assertNotIn(forbidden,html)
-            # Source UI is English only; target glyph/text language is set dynamically.
+            # English and Russian source UI; target glyph/text language is set dynamically.
             import re
             data=lambda ident: json.loads(re.search(f'id="{ident}">(.*?)</script>',html).group(1))
             self.assertEqual(data('course-data')['languages'], ['en','ru','ja'])
-            self.assertEqual(data('ui-data').keys(), {'en'})
-            self.assertEqual(data('active-courses'), {'en-ru':'basic','en-ja':'basic'})
-            self.assertEqual({i for i in page.ids if i.startswith('course-tile-')}, {'course-tile-en-ru','course-tile-en-ja'})
+            self.assertEqual(data('ui-data').keys(), {'en','ru'})
+            self.assertEqual(data('active-courses'), {'en-ru':'basic','en-ja':'basic','ru-en':'basic'})
+            self.assertEqual({i for i in page.ids if i.startswith('course-tile-')}, {'course-tile-en-ru','course-tile-en-ja','course-tile-ru-en'})
             self.assertNotIn('lang="lv"',html)
 
     def test_site_contains_only_public_files_with_identical_app_download(self):
@@ -73,7 +73,7 @@ class BuildTests(unittest.TestCase):
         from build_site import build_site
         with tempfile.TemporaryDirectory() as tmp:
             output=Path(tmp)/'site'; build_site(ROOT, output)
-            files={str(p.relative_to(output)) for p in output.rglob('*') if p.is_file()}
+            files={p.relative_to(output).as_posix() for p in output.rglob('*') if p.is_file()}
             self.assertEqual(files,{'index.html','learn/index.html','language-learning-test.html'})
             self.assertEqual((output/'learn/index.html').read_bytes(),(output/'language-learning-test.html').read_bytes())
             self.assertTrue('href="learn/"' in (output/'index.html').read_text())

@@ -15,7 +15,7 @@ class PoliteDefaultTests(unittest.TestCase):
   legacy,_=load_content(ROOT);focused=load_focused_content(ROOT,legacy)
   bank={p['id']:p for p in legacy['phrases']+focused['extensions']}
   audio=load_all_course_audio(ROOT,legacy,focused)
-  original_bytes={p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((ROOT/'audio').rglob('*.mp3')) if not p.relative_to(ROOT).as_posix().startswith(('audio/basic100/','audio/writing/basic100/','audio/sentences/dialogue/'))}
+  original_bytes={p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((ROOT/'audio').rglob('*.mp3')) if not p.relative_to(ROOT).as_posix().startswith(('audio/basic100/','audio/writing/basic100/','audio/sentences/dialogue/','audio/sentences/daily/'))}
   for e in approved['edits']:
    with self.subTest(id=e['id'],language=e['language']):
     self.assertEqual(bank[e['id']][e['language']],e['proposed'])
