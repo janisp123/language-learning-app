@@ -593,6 +593,13 @@
       "text": "むすこ",
       "file": "audio/writing/basic100/ja/771fac96ababdafc.mp3",
       "sha256": "3e435c2b7f633abcf564c988dadc302e838cdfca35d393812dee3d3f2e8809c1"
+    },
+    "いた": {
+      "text": "いた",
+      "file": "audio/writing/basic100/ja/0e9d9fbd1730a24c.mp3",
+      "sha256": "7b3650ec07a7305a0aa554ae2c3d2622b257b74cf4624fac6f8727212f06d3da",
+      "provider": "gtts",
+      "source": "Google Translate speech exact input"
     }
   }
 }

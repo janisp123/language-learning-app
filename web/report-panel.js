@@ -1,6 +1,6 @@
 (function(root){
  'use strict';
- const presets={kids:'Basic Kids',adults:'Basic Adults',basic:'Basic 100',full:'Full'};
+ const presets={kids:'Basic Kids',adults:'Basic Adults',basic:'Basic 108',full:'Full'};
  function createSnapshot(context){
   return Object.freeze({appVersion:context.appVersion,contentVersion:context.contentVersion,preset:context.preset,presetLabel:context.presetLabel||presets[context.preset],direction:context.direction,directionLabel:context.directionLabel,courseId:context.courseId,lessonId:context.lessonId,promptId:context.promptId,conceptId:context.conceptId,source:context.source,target:context.target,text:context.text,options:Object.freeze(context.options.map(o=>Object.freeze({id:o.id,text:o.text, ...(o.originalText&&o.originalText!==o.text?{originalText:o.originalText}:{})})))});
  }

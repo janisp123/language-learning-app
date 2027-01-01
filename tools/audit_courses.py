@@ -147,7 +147,7 @@ def audit(prior=None, readings=None, *, include_rows=False, archive_review=False
         require(prior is None and readings is None,'historical comparison requires explicit --archive-review')
         active,pack,required=project_active(course,focused)
         bank,rows=project(active,pack)
-        rows=[row for row in rows if row[0] in ACTIVE_COURSES and row[1] in ("basic","extras")]
+        rows=[row for row in rows if row[0] in ACTIVE_COURSES and row[1] in ("basic",)]
         speaking=project_daily(ROOT,speaking)
     by_key, usage, repeated, competing = indexes(rows)
     summary = {

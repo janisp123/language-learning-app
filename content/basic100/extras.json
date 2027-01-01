@@ -1,12 +1,235 @@
 {
   "schemaVersion": 1,
   "rows": [
-    {"id":"basic100-extra-price","en":"How much?","ru":"Сколько?","ja":"いくらですか？","jaGroups":[["い","い"],["く","く"],["ら","ら"],["で","で"],["す","す"],["か","か"]]},
-    {"id":"vocab-0264","en":"not now","ru":"не сейчас","ja":"今はだめ","jaGroups":[["今","いま"],["は","わ"],["だ","だ"],["め","め"]]},
-    {"id":"basic100-extra-maybe-later","en":"Sorry, maybe later.","ru":"Извините, может, позже.","ja":"すみません、また後で。","jaGroups":[["す","す"],["み","み"],["ま","ま"],["せ","せ"],["ん","ん"],["ま","ま"],["た","た"],["後","あと"],["で","で"]]},
-    {"id":"vocab-0461","en":"good","ru":"хороший","ja":"良い","jaGroups":[["良","よ"],["い","い"]]},
-    {"id":"vocab-0462","en":"bad","ru":"плохой","ja":"悪い","jaGroups":[["悪","わる"],["い","い"]]}
+    {
+      "id": "basic100-extra-price",
+      "en": "How much?",
+      "ru": "Сколько?",
+      "ja": "いくらですか？",
+      "jaGroups": [
+        [
+          "い",
+          "い"
+        ],
+        [
+          "く",
+          "く"
+        ],
+        [
+          "ら",
+          "ら"
+        ],
+        [
+          "で",
+          "で"
+        ],
+        [
+          "す",
+          "す"
+        ],
+        [
+          "か",
+          "か"
+        ]
+      ]
+    },
+    {
+      "id": "vocab-0264",
+      "en": "not now",
+      "ru": "не сейчас",
+      "ja": "今はだめ",
+      "jaGroups": [
+        [
+          "今",
+          "いま"
+        ],
+        [
+          "は",
+          "わ"
+        ],
+        [
+          "だ",
+          "だ"
+        ],
+        [
+          "め",
+          "め"
+        ]
+      ]
+    },
+    {
+      "id": "basic100-extra-maybe-later",
+      "en": "Sorry, maybe later.",
+      "ru": "Извините, может, позже.",
+      "ja": "すみません、また後で。",
+      "jaGroups": [
+        [
+          "す",
+          "す"
+        ],
+        [
+          "み",
+          "み"
+        ],
+        [
+          "ま",
+          "ま"
+        ],
+        [
+          "せ",
+          "せ"
+        ],
+        [
+          "ん",
+          "ん"
+        ],
+        [
+          "ま",
+          "ま"
+        ],
+        [
+          "た",
+          "た"
+        ],
+        [
+          "後",
+          "あと"
+        ],
+        [
+          "で",
+          "で"
+        ]
+      ]
+    },
+    {
+      "id": "vocab-0461",
+      "en": "good",
+      "ru": "хороший",
+      "ja": "良い",
+      "jaGroups": [
+        [
+          "良",
+          "よ"
+        ],
+        [
+          "い",
+          "い"
+        ]
+      ]
+    },
+    {
+      "id": "vocab-0462",
+      "en": "bad",
+      "ru": "плохой",
+      "ja": "悪い",
+      "jaGroups": [
+        [
+          "悪",
+          "わる"
+        ],
+        [
+          "い",
+          "い"
+        ]
+      ]
+    },
+    {
+      "id": "vocab-0419",
+      "en": "to eat",
+      "ru": "есть",
+      "ja": "食べる",
+      "jaGroups": [
+        [
+          "食",
+          "た"
+        ],
+        [
+          "べ",
+          "べ"
+        ],
+        [
+          "る",
+          "る"
+        ]
+      ]
+    },
+    {
+      "id": "vocab-0420",
+      "en": "to drink",
+      "ru": "пить",
+      "ja": "飲む",
+      "jaGroups": [
+        [
+          "飲",
+          "の"
+        ],
+        [
+          "む",
+          "む"
+        ]
+      ]
+    },
+    {
+      "id": "vocab-0085",
+      "en": "pain",
+      "ru": "боль",
+      "ja": "痛み",
+      "jaGroups": [
+        [
+          "痛",
+          "いた"
+        ],
+        [
+          "み",
+          "み"
+        ]
+      ]
+    }
   ],
-  "order": ["basic100-extra-price","vocab-0264","basic100-extra-maybe-later","vocab-0003","vocab-0461","vocab-0462","vocab-0036","vocab-0005","vocab-0035","focus-a11"],
-  "related": [["basic100-extra-price","focus-a11"],["basic100-extra-maybe-later","vocab-0264","vocab-0036","vocab-0005"]]
+  "order": [
+    "basic100-extra-price",
+    "vocab-0264",
+    "basic100-extra-maybe-later",
+    "vocab-0003",
+    "vocab-0461",
+    "vocab-0462",
+    "vocab-0036",
+    "vocab-0005",
+    "vocab-0035",
+    "focus-a11"
+  ],
+  "related": [
+    [
+      "basic100-extra-price",
+      "focus-a11"
+    ],
+    [
+      "basic100-extra-maybe-later",
+      "vocab-0264",
+      "vocab-0036",
+      "vocab-0005"
+    ]
+  ],
+  "earlyOrder": [
+    "vocab-0006",
+    "vocab-0007",
+    "focus-s71",
+    "vocab-0419",
+    "vocab-0420",
+    "vocab-0085",
+    "focus-s74",
+    "vocab-0271",
+    "vocab-0033",
+    "vocab-0034",
+    "vocab-0491",
+    "vocab-0492",
+    "basic100-extra-price",
+    "vocab-0264",
+    "basic100-extra-maybe-later",
+    "vocab-0003",
+    "vocab-0461",
+    "vocab-0462",
+    "basic100-family-mom",
+    "basic100-family-dad"
+  ]
 }

@@ -27,7 +27,7 @@
     }
     const ids = new Set(bank.keys());
     for (const lesson of course.lessons) {
-      if (!lesson || !text(lesson.id) || !text(lesson.title) || ids.has(lesson.id) || !Array.isArray(lesson.prompts) || lesson.prompts.length !== 10) fail('Expected a unique lesson with a ten-question block.');
+      if (!lesson || !text(lesson.id) || !text(lesson.title) || ids.has(lesson.id) || !Array.isArray(lesson.prompts) || (lesson.prompts.length !== 10 && !(course.audience==='basic' && lesson===course.lessons[course.lessons.length-1] && lesson.prompts.length>=4 && lesson.prompts.length<10))) fail('Expected ten questions, or a final short Basic lesson.');
       ids.add(lesson.id);
       for (const prompt of lesson.prompts) {
         if (!prompt || !text(prompt.id) || ids.has(prompt.id) || !Array.isArray(prompt.distractorIds) || prompt.distractorIds.length !== 3) fail('Invalid prompt.');
@@ -53,7 +53,7 @@
     if (!state || state.courseId !== course.id || !validDirection(course, state.direction) || state.phase !== 'learning') fail('No active learning session.');
     if (!Number.isInteger(state.lessonIndex) || state.lessonIndex < 0 || state.lessonIndex >= course.lessons.length) fail('Invalid lesson.');
     const lesson = course.lessons[state.lessonIndex];
-    if (!Number.isInteger(state.promptIndex) || state.promptIndex < 0 || state.promptIndex >= lesson.prompts.length || !Number.isInteger(state.consecutive) || state.consecutive < 0 || state.consecutive > 9 || !Number.isInteger(state.mistakes) || state.mistakes < 0 || state.mistakes > 2 || !Number.isSafeInteger(state.revision) || state.revision < 0) fail('Invalid session state.');
+    if (!Number.isInteger(state.promptIndex) || state.promptIndex < 0 || state.promptIndex >= lesson.prompts.length || !Number.isInteger(state.consecutive) || state.consecutive < 0 || state.consecutive >= lesson.prompts.length || !Number.isInteger(state.mistakes) || state.mistakes < 0 || state.mistakes > 2 || !Number.isSafeInteger(state.revision) || state.revision < 0) fail('Invalid session state.');
     return lesson.prompts[state.promptIndex];
   }
 
@@ -99,7 +99,7 @@
       }
     } else {
       next.consecutive++;
-      if (next.consecutive === 10) {
+      if (next.consecutive === course.lessons[state.lessonIndex].prompts.length) {
         next.mistakes = 0;
         if (state.lessonIndex === course.lessons.length - 1) next.phase = 'complete';
         else { next.lessonIndex++; next.promptIndex = 0; next.consecutive = 0; lessonChanged = true; }

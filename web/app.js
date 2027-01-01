@@ -42,7 +42,7 @@
     let pending = null;
     let advanceTimer = null;
     let generation = 0;
-    let mode='listening',alphabet=null,activePreset='basic';
+    let mode='listening',alphabet=null;
     const writing=writingData&&globalThis.LanguageWriting?.create(document,writingData,{
       playWord:question=>(question.alphabet?audio?.writingReading(question.target,question.reading):audio?.writingWord(question))??Promise.resolve(false),
       playReading:(language,reading)=>audio?.writingReading(language,reading)??Promise.resolve(false),
@@ -90,14 +90,12 @@
         const ru=source==='ru',copy=(en,ruText)=>ru?ruText:en;
         $('direction-caption').textContent=copy('Choose a course','Выберите курс');
         $('alphabet-start').textContent=copy('Learn alphabet','Учить алфавит');
-        $('extra-start').hidden=!focusedData?.courses?.extras;$('extra-start').textContent=copy('Extra daily phrases','Дополнительные фразы на каждый день');
-        if($('course-extras'))$('course-extras').textContent=$('extra-start').textContent;
         $('mode-listening').textContent=copy('Listening','Аудирование');$('mode-writing').textContent=copy('Writing','Письмо');$('alphabet-exit').textContent=copy('Back to courses','Назад к курсам');
         $('writing-mode').setAttribute('aria-label',copy('Practice mode','Режим занятия'));
         for(const tile of $('course-tiles').querySelectorAll('label')){const [from,to]=tile.querySelector('input').value.split('-');tile.querySelector('span').textContent=messages.names[from].label+' → '+messages.names[to].label;}
         $('alphabet-start').hidden=false;
-        $('intro').textContent=copy('The same 100 essential words and everyday phrases in every direction.','Одни и те же 100 основных слов и повседневных фраз в каждом направлении.');
-        $('outline-note').textContent=copy('Ten short lessons in each course.','Десять коротких уроков в каждом курсе.');
+        $('intro').textContent=copy('The same 108 essential words and everyday phrases in every direction.','Одни и те же 108 важных слов и повседневных фраз в каждом направлении.');
+        $('outline-note').textContent=copy('Eleven short lessons, including a final eight-question lesson.','Одиннадцать коротких уроков, в последнем восемь вопросов.');
       }
       for (const option of $('direction').options) {
         const [from, to] = option.value.split('-');
@@ -140,7 +138,7 @@
       if (activeCourses) {
         const audience=activeCourses[$('direction').value];
         if (!Object.hasOwn(activeCourses,$('direction').value) || !focusedData) throw new Error('Unsupported active course.');
-        $('course-selection').value=activePreset==='extras'?'extras':audience;
+        $('course-selection').value=audience;
       }
       course = focusedData && $('course-selection').value !== 'full'
         ? E.validateCourse(globalThis.LanguageCourseSelection.select(legacyCourse,focusedData,$('course-selection').value,$('direction').value))
@@ -168,7 +166,6 @@
       if(id!=='practice'){writing?.hide();$('writing-panel').hidden=true;document.body?.classList?.remove('writing-active');}
     }
     function setup() {
-      if(activeCourses&&activePreset==='extras'){activePreset='basic';selectCourse();localize();}
       cancelAdvance();
       writing?.reset();mode='listening';alphabet=null;state = null; shown = null; pending = null;
         $('mode-listening').hidden=false;$('mode-writing').hidden=false;$('alphabet-exit').hidden=true;
@@ -249,11 +246,11 @@
       $('instruction').textContent = t('instruction', {language:messages.names[shown.target].target});
       $('question').textContent = shown.text; $('question').lang = shown.source;
       const tracing=renderMode();
-      if(tracing){audio?.reset();if(!writing.show(shown,state)){mode='listening';render();}return;}
+      if(tracing){audio?.reset();if(!writing.show(shown,{...state,lessonPromptCount:lesson.prompts.length})){mode='listening';render();}return;}
       writing?.hide();audio?.question(shown);
-      $('progress').value = state.consecutive;
-      $('progress').textContent = t('progressValue', {n:state.consecutive});
-      $('progress-label').textContent = t('progress', {n:state.consecutive});
+      $('progress').max = lesson.prompts.length;$('progress').value = state.consecutive;
+      $('progress').textContent = t('progressValue', {n:state.consecutive,total:lesson.prompts.length});
+      $('progress-label').textContent = t('progress', {n:state.consecutive,total:lesson.prompts.length});
       $('mistakes').textContent = t('mistakes', {n:state.mistakes});
       if (clearFeedback) { $('feedback').textContent = ''; $('feedback').className = 'feedback'; }
       $('choices').replaceChildren();
@@ -321,16 +318,14 @@
         });
       } else advanceTimer = setTimeout(advance,500);
     }
-    $('start').addEventListener('click',()=>{activePreset='basic';begin();});
-    $('extra-start')?.addEventListener('click',()=>{if(activeCourses&&focusedData?.courses?.extras){activePreset='extras';begin();}});
-    for (const id of ['restart','again']) $(id).addEventListener('click', begin);
+    for (const id of ['start','restart','again']) $(id).addEventListener('click', begin);
     for (const id of ['change','choose']) $(id).addEventListener('click', setup);
     screen('setup');
   } catch (error) {
     loadFailed = true;
     $('error').textContent = messages?.messages.error || 'Neizdevās ielādēt mācību materiālu. Lejupielādē failu vēlreiz.';
     $('error').hidden = false;
-    $('start').disabled = true;if($('extra-start'))$('extra-start').disabled=true;
+    $('start').disabled = true;
     for (const id of ['practice','finished']) $(id).hidden = true;
     $('setup').hidden = false;
   }

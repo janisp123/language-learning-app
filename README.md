@@ -2,9 +2,9 @@
 
 **[Try the app](https://janisp123.github.io/language-learning-app/learn/)** · [Project website](https://janisp123.github.io/language-learning-app/)
 
-Three active directions share one practical Basic 100 curriculum: English to Russian, English to Japanese, and Russian to English. The same 100 concepts and order apply to all three. Choose **Extra daily phrases** for one immediately available ten-item lesson of additional common phrases and familiar review words. Older course definitions and recordings remain archived. Free to try in a browser, with pronunciation and no account or installation.
+Three active directions share one practical Basic 108 curriculum: English to Russian, English to Japanese, and Russian to English. The same 108 concepts and order apply to all three. The new everyday phrases are included near the start of the normal course; all earlier words remain. Older course definitions and recordings remain archived. Free to try in a browser, with pronunciation and no account or installation.
 
-**Source review build 0.7.2.** Publication is verified separately. The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
+**Source review build 0.7.3.** Publication is verified separately. The hosted app loads each pronunciation clip when it plays. The standalone download still contains the course and audio for offline use. [Verified release and remaining review work](docs/WORK_CHECKPOINT.md).
 
 I'm Janis. I wanted a simple way to practise useful everyday words and phrases, and a chance to see how far an idea could go with AI assistance. I use ChatGPT and Codex to help turn requirements into code, tests and working applications. This is a hobby project: I enjoy experimenting, checking the results and learning as I build.
 
@@ -18,7 +18,7 @@ Each of the ten conversations gives you a model, two lines to assemble and two m
 
 ## What works today
 
-- Three selectable learning directions share 100 items in ten short lessons, beginning with yes, no, here, there, I, you, mom, dad, son, brother (older), school and teacher.
+- Three selectable learning directions share 108 items in eleven short lessons, beginning with yes, no, Help!, to eat, to drink, pain, I am lost, money, here and there. The final lesson has eight prompts.
 - The former Full 510-item bank and the superseded curriculum remains in source/history, not normal selection, publication or routine updates. Stable IDs and existing recordings are unchanged.
 - Prompts and interface follow the course source language. Japanese beginner answers and conversation practice display hiragana first, including deliberate beginner hiragana spellings of loanwords; original Japanese spelling and recorded pronunciation remain preserved.
 - Recorded pronunciation for every item and answer choice in both directions. The current prompt attempts playback automatically; its speaker replays it if autoplay is blocked. Each answer has its own speaker, which plays without submitting an answer.
@@ -32,7 +32,7 @@ Each of the ten conversations gives you a model, two lines to assemble and two m
 
 ## How practice works
 
-Choose either Basic 100 direction and start. Select answer text to submit it, or tap any speaker just to listen. Use the flag beside a question to propose a question/answer correction and copy its exact text, course/direction and stable IDs for review. Nothing is submitted automatically or saved; clipboard failure offers selectable text. Choices reshuffle each time a prompt appears. Feedback is immediate. Correct selections play their pronunciation fully, then wait one more second before advancing. Playback timing follows the actual recording, so longer phrases get enough time. After a mistake, the current question and correct answer play in sequence three times before the app automatically steps back; no retry button is needed. If playback fails, the correct text/error is shown and navigation recovers automatically.
+Choose any Basic 108 direction and start. Select answer text to submit it, or tap any speaker just to listen. Use the flag beside a question to propose a question/answer correction and copy its exact text, course/direction and stable IDs for review. Nothing is submitted automatically or saved; clipboard failure offers selectable text. Choices reshuffle each time a prompt appears. Feedback is immediate. Correct selections play their pronunciation fully, then wait one more second before advancing. Playback timing follows the actual recording, so longer phrases get enough time. After a mistake, the current question and correct answer play in sequence three times before the app automatically steps back; no retry button is needed. If playback fails, the correct text/error is shown and navigation recovers automatically.
 
 Ten consecutive correct answers complete a lesson. A wrong answer steps back one prompt and resets the consecutive run. The third mistake within the same lesson restarts at lesson 1 after the three correction pairs, even if correct answers came between mistakes. Completing a lesson or restarting clears that lesson's mistake counter.
 

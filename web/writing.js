@@ -53,8 +53,8 @@ function create(document,data,{playWord,playReading,stopAudio,onComplete}){
   }else if(records[charIndex]?.done&&!records.every(r=>r.done)){
    const remaining=records.findIndex((r,i)=>i>charIndex&&!r.done);charIndex=remaining<0?records.findIndex(r=>!r.done):remaining;
   }
-  $('writing-step').textContent=question.alphabet?copy('Alphabet · ','Алфавит · ')+(state.promptIndex+1)+' / '+state.alphabetCount:copy('Lesson ','Урок ')+(state.lessonIndex+1)+copy(' · Word ',' · Слово ')+(state.promptIndex+1)+' / 10';
-  $('writing-progress').textContent=question.alphabet?copy('Writing practice','Практика письма'):state.consecutive+copy(' / 10 correct',' / 10 верно');
+  $('writing-step').textContent=question.alphabet?copy('Alphabet · ','Алфавит · ')+(state.promptIndex+1)+' / '+state.alphabetCount:copy('Lesson ','Урок ')+(state.lessonIndex+1)+copy(' · Word ',' · Слово ')+(state.promptIndex+1)+' / '+(state.lessonPromptCount||10);
+  $('writing-progress').textContent=question.alphabet?copy('Writing practice','Практика письма'):state.consecutive+' / '+(state.lessonPromptCount||10)+copy(' correct',' верно');
   $('writing-meaning').textContent=question.text;$('writing-audio').textContent=question.alphabet?copy('♪ Letter','♪ Буква'):copy('♪ Word','♪ Слово');
   const spoken=entry.groups.map(g=>g[1]).join('');
   $('writing-reading').textContent=question.target==='ja'?(spoken===entry.text?'':'Pronunciation: '+spoken):copy('Cursive practice · letter names','Пропись · названия букв');
