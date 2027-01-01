@@ -34,7 +34,7 @@ def generate(root, language, ident):
     temporary = path.with_suffix('.mp3.tmp')
     try:
         from gtts import gTTS
-        gTTS(phrase[language], lang=language, timeout=20).save(str(temporary))
+        gTTS(entry.get('spokenText',phrase[language]), lang=language, timeout=20).save(str(temporary))
         data = temporary.read_bytes()
         require(len(data) > 100 and (data.startswith(b'ID3') or data[0] == 255), 'invalid MP3 output')
         temporary.replace(path)

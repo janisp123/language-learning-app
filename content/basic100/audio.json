@@ -1906,9 +1906,11 @@
       },
       "vocab-0491": {
         "text": "私",
-        "file": "audio/ja/vocab-0491.mp3",
-        "sha256": "c6a8b0d2b447e59cdff33d918ad77fa2418b3132022aececf572610212d4f92d",
-        "provider": "gtts"
+        "file": "audio/writing/basic100/ja/53f24f734e7083e2.mp3",
+        "sha256": "98b41ad7bb6755ff54972ff55ed402ef310f91b8ff523d25e2172f9932bccefa",
+        "provider": "gtts",
+        "spokenText": "わたし",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0492": {
         "text": "あなた",
@@ -1918,15 +1920,19 @@
       },
       "vocab-0112": {
         "text": "男性",
-        "file": "audio/ja/vocab-0112.mp3",
-        "sha256": "21a5ea12a61e476476ebf093349ff27e9575d88b9873ccfa97d96aa1d42d4b74",
-        "provider": "gtts"
+        "file": "audio/writing/basic100/ja/23183988a035f611.mp3",
+        "sha256": "2d0656940043cff65ee6ff45ae24f6a4516610acded8516c8ded82a94d42d73a",
+        "provider": "gtts",
+        "spokenText": "だんせい",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0111": {
         "text": "女性",
-        "file": "audio/ja/vocab-0111.mp3",
-        "sha256": "973d31a393dc492d01b943760885cab436917e20d16a9314aabfa82d7ec0002c",
-        "provider": "gtts"
+        "file": "audio/writing/basic100/ja/6fcb29d5d640da3b.mp3",
+        "sha256": "0ff95b295eff7163c6090d7fd8529eca59dd7b8de50f2cfeaa826ad8fd8b7284",
+        "provider": "gtts",
+        "spokenText": "じょせい",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "focus-s07": {
         "text": "アンナです",
@@ -1936,15 +1942,19 @@
       },
       "vocab-0068": {
         "text": "先生",
-        "file": "audio/ja/vocab-0068.mp3",
-        "sha256": "86622b1bd515ffaa7f4c186309ae7ab6a201865a3a31f3c9710af0e885209c90",
-        "provider": "gtts"
+        "file": "audio/writing/basic100/ja/dacf3872be30e9ea.mp3",
+        "sha256": "a67d6ed7c90ca25e244ec0fa0d0652b6b73c0a2c624a900af60380429691aed1",
+        "provider": "gtts",
+        "spokenText": "せんせい",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0086": {
         "text": "医者",
-        "file": "audio/ja/vocab-0086.mp3",
-        "sha256": "a9f14eb8b44722a2032537c1a9b90cdaa283ad3788b647dfa3e0d7662ecd69ae",
-        "provider": "gtts"
+        "file": "audio/writing/ja-159e355a03f48265.mp3",
+        "sha256": "3b18dab31a11330537e7e9a666184599b7aba8e37e583b36d7f2097887bcedc2",
+        "provider": "gtts",
+        "spokenText": "いしゃ",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "focus-s29": {
         "text": "これ",
@@ -1960,9 +1970,11 @@
       },
       "vocab-0092": {
         "text": "何",
-        "file": "audio/ja/vocab-0092.mp3",
-        "sha256": "2d4bfe7ac9cb60c516a02b4b059f3ff609717e08ee4ad60d24459af02a85d944",
-        "provider": "gtts"
+        "file": "audio/writing/basic100/ja/55fbe2bf4ed6e1e5.mp3",
+        "sha256": "56efd7120256ab6eddfab545d0a48163b5f321fac9f794a21d0283183c8d62b7",
+        "provider": "gtts",
+        "spokenText": "なに",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0093": {
         "text": "どこ",
@@ -1972,9 +1984,11 @@
       },
       "vocab-0091": {
         "text": "誰",
-        "file": "audio/ja/vocab-0091.mp3",
-        "sha256": "79086fcb62cae4e24021dc002bd8de85a63a6abda6958e6ce4191d9efa4dc09c",
-        "provider": "gtts"
+        "file": "audio/writing/basic100/ja/2f18e8ff87ddea76.mp3",
+        "sha256": "9b73818c2c004c1cc920242ffb73f0d22e247f3597dfc0a1ae70b4ea26d8670a",
+        "provider": "gtts",
+        "spokenText": "だれ",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0094": {
         "text": "いつ",
@@ -1990,9 +2004,11 @@
       },
       "vocab-0035": {
         "text": "今",
-        "file": "audio/ja/vocab-0035.mp3",
-        "sha256": "ee345bc49a2f42d09ed67a36fbe82b3c46782bb6d24616cf426e43f3c09e6f06",
-        "provider": "gtts"
+        "file": "audio/writing/ja-91f3baf763cdc915.mp3",
+        "sha256": "cdc768eab18cd279c49c5644a60b1a38d544dfa016d9bbfdd83488089332641a",
+        "provider": "gtts",
+        "spokenText": "いま",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0036": {
         "text": "後で",
@@ -2056,9 +2072,11 @@
       },
       "vocab-0051": {
         "text": "水",
-        "file": "audio/ja/vocab-0051.mp3",
-        "sha256": "12667ad48e8aa0900ebe9e58ae1decc5c9f5350037ee1a00bcef9c0fcf6a5d7d",
-        "provider": "gtts"
+        "file": "audio/writing/ja-986430368256f18d.mp3",
+        "sha256": "11e5e95c5f945dbee32a291b05d96a64ba8fd3ce9daa2b893067cf3e4c4ed580",
+        "provider": "gtts",
+        "spokenText": "みず",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "focus-s32": {
         "text": "食べ物",
@@ -2068,9 +2086,11 @@
       },
       "vocab-0041": {
         "text": "家",
-        "file": "audio/ja/vocab-0041.mp3",
-        "sha256": "13e3da61d93cba57ba8755b2f341d00b62050e856348c043111480354e8085ab",
-        "provider": "gtts"
+        "file": "audio/writing/ja-cef7e4b1dd35429c.mp3",
+        "sha256": "50e2c6bd2466186b25c6b4f2ccca423c0f18faa3d1dd5284bb6c887aa1038ffd",
+        "provider": "gtts",
+        "spokenText": "いえ",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0049": {
         "text": "トイレ",
@@ -2080,9 +2100,11 @@
       },
       "vocab-0171": {
         "text": "電話",
-        "file": "audio/ja/vocab-0171.mp3",
-        "sha256": "21a677a00c218eca548316371ad87c5e61161d060fb47f0868bbed7e00385bdb",
-        "provider": "gtts"
+        "file": "audio/writing/ja-45b3fda8a8179411.mp3",
+        "sha256": "710b1d8ee9559d7b8202f8b9e379f3ca0a5135a95222a5f5434ee7229349611a",
+        "provider": "gtts",
+        "spokenText": "でんわ",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0271": {
         "text": "お金",
@@ -2092,27 +2114,35 @@
       },
       "vocab-0146": {
         "text": "薬",
-        "file": "audio/ja/vocab-0146.mp3",
-        "sha256": "9d12b1723798f33c25cacf71fbaf47516952edd87887a1df63f312545d871b92",
-        "provider": "gtts"
+        "file": "audio/writing/basic100/ja/abae38e0107e2af2.mp3",
+        "sha256": "f5e53c04d2697dd616ecb502c3d3a315f2868bb122c640d7cbfa13462b43e8d3",
+        "provider": "gtts",
+        "spokenText": "くすり",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0015": {
         "text": "友達",
-        "file": "audio/ja/vocab-0015.mp3",
-        "sha256": "3810000f9e0726ffcad433fe583bbb6e07b724b1efdeefc64cfa2a9a7b907eed",
-        "provider": "gtts"
+        "file": "audio/writing/basic100/ja/e3610f8de2ae1d22.mp3",
+        "sha256": "8c1a31068390ca52fee680ebe70be114066b8b7d7a4e1a4781dbf606e259af9b",
+        "provider": "gtts",
+        "spokenText": "ともだち",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0016": {
         "text": "家族",
-        "file": "audio/ja/vocab-0016.mp3",
-        "sha256": "0ba0a1ad1e289254a9920170d0ba119f5422ec69fc614162e89c41a09a6fd494",
-        "provider": "gtts"
+        "file": "audio/writing/basic100/ja/3fa19a8a47e72c29.mp3",
+        "sha256": "8853fd7af037f14764fc8693327f8ed85c11f17d5218fc39232e06fcbf80952f",
+        "provider": "gtts",
+        "spokenText": "かぞく",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0012": {
         "text": "子供",
-        "file": "audio/ja/vocab-0012.mp3",
-        "sha256": "22a4b3790999cbacc43045ca0b1fd95d87476c23a0bf850b7298eb77d9086633",
-        "provider": "gtts"
+        "file": "audio/writing/basic100/ja/df7239a81a72d3ec.mp3",
+        "sha256": "af0f7a4b2ba6d9531aaf21149155fc78f191bb40289cdde5b459f12ee4895c8a",
+        "provider": "gtts",
+        "spokenText": "こども",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0001": {
         "text": "こんにちは",
@@ -2200,15 +2230,19 @@
       },
       "vocab-0071": {
         "text": "左",
-        "file": "audio/ja/vocab-0071.mp3",
-        "sha256": "26d9238d7a9f47abdee32a7fb8defd945c4b1ab6aee50b3d741d94ff77421276",
-        "provider": "gtts"
+        "file": "audio/writing/ja-fce6964ad2878a94.mp3",
+        "sha256": "6bf9ed010ed34fe968c849e02ea7c4248a8043bc1d7c7a7f7bed9a0a29b82951",
+        "provider": "gtts",
+        "spokenText": "ひだり",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0072": {
         "text": "右",
-        "file": "audio/ja/vocab-0072.mp3",
-        "sha256": "f85e984fc9a57398c56d3f40b1533046320157488da9f89afeb4466bd551aab9",
-        "provider": "gtts"
+        "file": "audio/writing/ja-e7c11911d1b44d4b.mp3",
+        "sha256": "85c9457110918c84aa802de032adb9c5fcb422b88861a9e6ded2ee847734db38",
+        "provider": "gtts",
+        "spokenText": "みぎ",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0073": {
         "text": "まっすぐ",
@@ -2218,75 +2252,99 @@
       },
       "vocab-0305": {
         "text": "今日",
-        "file": "audio/ja/vocab-0305.mp3",
-        "sha256": "840fa3a4074777fbc33f6b631dcd6b3b30f95f8535d054e4467d10d9ffe059f3",
-        "provider": "gtts"
+        "file": "audio/writing/ja-131fb267428c1d94.mp3",
+        "sha256": "6cc1c42db4a93f2f8a8dd5bca7cc18a65f77a55f288793e52c73d34c9e9d9105",
+        "provider": "gtts",
+        "spokenText": "きょう",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0306": {
         "text": "明日",
-        "file": "audio/ja/vocab-0306.mp3",
-        "sha256": "fb4a3f0b14d2040430820fb5355e3dd18703ede7a30b8ddfacc9fcff1a1d7361",
-        "provider": "gtts"
+        "file": "audio/writing/ja-6fdd239788dafa3c.mp3",
+        "sha256": "f97fe1682f4e35dc21f0c59a4901b68f8eaa5d2f207fa7dd05fb2478073cec5e",
+        "provider": "gtts",
+        "spokenText": "あした",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0021": {
         "text": "一",
-        "file": "audio/ja/vocab-0021.mp3",
-        "sha256": "249685bf57764a16f7aefe3db2356a2c9cd26574a92281fbb084161225af1d29",
-        "provider": "gtts"
+        "file": "audio/writing/ja-6f649784b6e2de37.mp3",
+        "sha256": "6ee5c74b6fb5bf6a091dcb1acef3751c79133ffc52555119a29c1ca318317141",
+        "provider": "gtts",
+        "spokenText": "いち",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0022": {
         "text": "二",
-        "file": "audio/ja/vocab-0022.mp3",
-        "sha256": "eb5d0ade993df18aceeb1a663a644b10534d82a8bf51f6e88c7bc4b5d3f412f3",
-        "provider": "gtts"
+        "file": "audio/writing/ja-5f945f18ef589732.mp3",
+        "sha256": "45c98108191886d067c3b9cdab6523e57e6d91e3edacd4c374f089949d81db99",
+        "provider": "gtts",
+        "spokenText": "に",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0023": {
         "text": "三",
-        "file": "audio/ja/vocab-0023.mp3",
-        "sha256": "9efdc6996b9004b0735e9ab5f31d17ba7f9b8f61dc3f270e8a37fb08d8354836",
-        "provider": "gtts"
+        "file": "audio/writing/ja-93663a351728650f.mp3",
+        "sha256": "706ce127ddc438949bea6e1c8d419bb8cc9b75d711e54e60d37a9a5050743cae",
+        "provider": "gtts",
+        "spokenText": "さん",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0024": {
         "text": "四",
-        "file": "audio/ja/vocab-0024.mp3",
-        "sha256": "1636f045b792272f1be0d97fd84e0068529381b095041c34293533f56f2b77cd",
-        "provider": "gtts"
+        "file": "audio/writing/ja-308465d1f0ee014a.mp3",
+        "sha256": "338e5fb2442b59ef0c8db5fbb7c689ee167726a243d6a60d69d5e3e95c94f3ec",
+        "provider": "gtts",
+        "spokenText": "よん",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0025": {
         "text": "五",
-        "file": "audio/ja/vocab-0025.mp3",
-        "sha256": "ddacdd763af65be76a6749575c2daca6f833d812891f47bb33e930f63f636780",
-        "provider": "gtts"
+        "file": "audio/writing/ja-a01669e6ccf908c0.mp3",
+        "sha256": "6527e76b75ed38bc754b92c4a9ebb41363caf120e7c81657c2bde83786a94dbc",
+        "provider": "gtts",
+        "spokenText": "ご",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0026": {
         "text": "六",
-        "file": "audio/ja/vocab-0026.mp3",
-        "sha256": "ab0b38b551be802e55cdf6bbc1412d77ddb3d090964acb683793c0a3fce3814f",
-        "provider": "gtts"
+        "file": "audio/writing/ja-d0918ba51ee84a85.mp3",
+        "sha256": "2b5f3d995302e020b45bf49a25b41bb6a8d4dd1be3270b3706c40df57aa74120",
+        "provider": "gtts",
+        "spokenText": "ろく",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0027": {
         "text": "七",
-        "file": "audio/ja/vocab-0027.mp3",
-        "sha256": "c977d33c2ffa4136c7500f876b59a68ae0fe80f226f731048b37ffbce51eae7a",
-        "provider": "gtts"
+        "file": "audio/writing/ja-daff72dcd96b7501.mp3",
+        "sha256": "4ed7b955fcd0c8f93c6d83fabef2114efef5f62620dfaa8bd3b8232540b9d8eb",
+        "provider": "gtts",
+        "spokenText": "なな",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0028": {
         "text": "八",
-        "file": "audio/ja/vocab-0028.mp3",
-        "sha256": "6e6828624c8cd3a7a9fad89e9d2a849ec6d70d8781fbc5f81fd2984e255d3470",
-        "provider": "gtts"
+        "file": "audio/writing/ja-a6986525311afc11.mp3",
+        "sha256": "4d237c6ad93c447bbf9e363d3aa9c107d8f751efb0d1bea52a0a067116ab486b",
+        "provider": "gtts",
+        "spokenText": "はち",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0029": {
         "text": "九",
-        "file": "audio/ja/vocab-0029.mp3",
-        "sha256": "61ce4cc1a70e110feb99bc9846d5a9618d329601a9dd77057b04ed86bc1d2e07",
-        "provider": "gtts"
+        "file": "audio/writing/ja-af4c0bc14f5f5fac.mp3",
+        "sha256": "e15ad0246075a0846fa1795448167119b52b9924e76ccd799d9c0936807731d0",
+        "provider": "gtts",
+        "spokenText": "きゅう",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "vocab-0030": {
         "text": "十",
-        "file": "audio/ja/vocab-0030.mp3",
-        "sha256": "473a9bb39f6e127c1072488883bd0cd7cea167f44a90a98a70beaf41bcaa074e",
-        "provider": "gtts"
+        "file": "audio/writing/ja-c9997849191670ee.mp3",
+        "sha256": "79b7c0f8342119d8f63a2c8a29f66ecb81077b449a362a7f4a97d4e8662d506d",
+        "provider": "gtts",
+        "spokenText": "じゅう",
+        "source": "Existing Google contextual kana reading, reused exactly"
       },
       "focus-s39": {
         "text": "もう少しお願いします",
@@ -2466,24 +2524,27 @@
       },
       "vocab-0042": {
         "text": "学校",
-        "file": "audio/ja/vocab-0042.mp3",
-        "sha256": "67a4c3132a57183042ef285a127dd7f0c7cc179d2e5778a5db0838ae203fa1e9",
+        "file": "audio/writing/basic100/ja/95ec5cbb2da56780.mp3",
+        "sha256": "b1c5028b0b0796a3f3cf2141473f551f7fb3edff13ca9881a23cdaa32ea6cb63",
         "provider": "gtts",
-        "source": "Reused exact existing Google Translate recording."
+        "source": "Existing Google contextual kana reading, reused exactly",
+        "spokenText": "がっこう"
       },
       "basic100-family-son": {
         "text": "息子",
-        "file": "audio/basic100/ja/basic100-family-son.mp3",
-        "sha256": "44c9c62ffa829284f4a57bbb30a4fb39a47331059feadf7f55e7c0e8336d681b",
+        "file": "audio/writing/basic100/ja/771fac96ababdafc.mp3",
+        "sha256": "3e435c2b7f633abcf564c988dadc302e838cdfca35d393812dee3d3f2e8809c1",
         "provider": "gtts",
-        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+        "source": "Existing Google contextual kana reading, reused exactly",
+        "spokenText": "むすこ"
       },
       "basic100-family-brother": {
         "text": "兄",
-        "file": "audio/basic100/ja/basic100-family-brother.mp3",
-        "sha256": "aaa74eb516dfa2ed304b5079a6a23dff09b04e1733d01bf82955bf3f5544b193",
+        "file": "audio/writing/basic100/ja/9d2641bc636004da.mp3",
+        "sha256": "24a53b762230a408eb00aeaabdd70545bbb9a07abe6f32e11e93e4075e551f90",
         "provider": "gtts",
-        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+        "source": "Existing Google contextual kana reading, reused exactly",
+        "spokenText": "あに"
       }
     }
   }

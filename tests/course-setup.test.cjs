@@ -23,6 +23,15 @@ test('built active allowlist preserves the 100-item core and adds one separate t
  }
  for(const [language,ids] of Object.entries(required))assert.deepEqual(Object.keys(audio.clips[language]).filter(id=>!id.startsWith('sentence:')&&!id.startsWith('dialogue:')).sort(),[...ids].sort());
 });
+test('Japanese full-word audio uses the exact curated reading, not the last kana',()=>{
+ const html=fs.readFileSync('dist/language-learning-test.html','utf8');const read=id=>JSON.parse(html.match(new RegExp('id="'+id+'">([\\s\\S]*?)<\\/script>'))[1]);
+ const audio=read('audio-data'),writing=read('writing-data').targets.ja;
+ const entries=JSON.parse(fs.readFileSync('content/basic100/audio.json','utf8')).clips.ja,extra=JSON.parse(fs.readFileSync('content/basic100/extra-audio.json','utf8')).clips.ja;
+ const corrected=Object.entries({...entries,...extra}).filter(([,e])=>e.spokenText);
+ assert.equal(corrected.length,33);
+ for(const [id,e] of corrected){assert.equal(audio.clips.ja[id].text,writing.entries[id].text);const b=fs.readFileSync(e.file);assert.equal(audio.clips.ja[id].src,'data:audio/mpeg;base64,'+b.toString('base64'));if(e.file.startsWith('audio/writing/'))assert.equal(audio.clips.ja[id].src,writing.clips[e.spokenText].src);}
+ assert.equal(audio.clips.ja['vocab-0491'].text,'わたし');assert.notEqual(audio.clips.ja['vocab-0491'].src,writing.clips['し'].src);
+});
 test('setup exposes exactly three owner-selected courses, dark on fresh load with no saved preference',{skip:!chromium||!fs.existsSync('/usr/bin/chromium')?'Optional Chromium unavailable':false},async()=>{
  const server=http.createServer((_req,res)=>{res.setHeader('Content-Type','text/html; charset=utf-8');res.end(fs.readFileSync('dist/language-learning-test.html'));});await new Promise(r=>server.listen(0,'127.0.0.1',r));
  const browser=await chromium.launch({executablePath:'/usr/bin/chromium',headless:true,args:['--no-sandbox']});
