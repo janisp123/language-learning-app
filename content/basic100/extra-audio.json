@@ -35,6 +35,27 @@
         "sha256": "b7712cfad2b54334b1c11ef42e8b3c865f98b4328ed1875c075e3688ab434d9d",
         "text": "bad",
         "provider": "gtts"
+      },
+      "vocab-0419": {
+        "text": "to eat",
+        "file": "audio/basic100/extra/en/vocab-0419.mp3",
+        "sha256": "b7a959cef54000dd017fbb13889fa7956de9c5c3dd66a6fd0df6f10311dace5d",
+        "provider": "gtts",
+        "source": "Google Translate speech exact input"
+      },
+      "vocab-0420": {
+        "text": "to drink",
+        "file": "audio/basic100/extra/en/vocab-0420.mp3",
+        "sha256": "e6a9759f62d45f383c853190c263936b359c054738fee318186a5f4c5e32e8c1",
+        "provider": "gtts",
+        "source": "Google Translate speech exact input"
+      },
+      "vocab-0085": {
+        "text": "pain",
+        "file": "audio/basic100/extra/en/vocab-0085.mp3",
+        "sha256": "b19c114f0e8d576a1696c1d2a0e40f9917d791b5ff1c6804ff81916bb1357dd7",
+        "provider": "gtts",
+        "source": "Google Translate speech exact input"
       }
     },
     "ru": {
@@ -69,6 +90,27 @@
         "sha256": "3c3acfcfb3e20efc80a94fc36b6041e5ca815f09297dbc821c9a15ad2d5bf0b2",
         "text": "плохой",
         "provider": "gtts"
+      },
+      "vocab-0419": {
+        "text": "есть",
+        "file": "audio/ru/vocab-0419.mp3",
+        "sha256": "826a6b40e8d2f9139419a835d7cbcecceb26370987c393c176aa3a74004ae831",
+        "provider": "gtts",
+        "source": "Existing Google Translate TTS exact archive recording"
+      },
+      "vocab-0420": {
+        "text": "пить",
+        "file": "audio/ru/vocab-0420.mp3",
+        "sha256": "b93a6988bb4649535fd5502071d8630251553ab9a3528574f39c07464ba6bca2",
+        "provider": "gtts",
+        "source": "Existing Google Translate TTS exact archive recording"
+      },
+      "vocab-0085": {
+        "text": "боль",
+        "file": "audio/ru/vocab-0085.mp3",
+        "sha256": "6736ee938f468c6592d3f5b12d108032d4730ee0240b13f214f659e0a36747d4",
+        "provider": "gtts",
+        "source": "Existing Google Translate TTS exact archive recording"
       }
     },
     "ja": {
@@ -105,6 +147,30 @@
         "sha256": "3d2bf8031afca5fba7a6537c9008e2fc3d100dc878499cbde42b9010428c1189",
         "text": "悪い",
         "provider": "gtts"
+      },
+      "vocab-0419": {
+        "text": "食べる",
+        "file": "audio/basic100/extra/ja/vocab-0419.mp3",
+        "sha256": "aa3bb4c786cd9f8cebd465ae5dabc9a27f89c063919525a02b4f2997cced0a76",
+        "provider": "gtts",
+        "source": "Google Translate speech exact input",
+        "spokenText": "たべる"
+      },
+      "vocab-0420": {
+        "text": "飲む",
+        "file": "audio/basic100/extra/ja/vocab-0420.mp3",
+        "sha256": "1492af5b904221de104d5479c3ac069eea99af8016a83d8210981bef1d745ff8",
+        "provider": "gtts",
+        "source": "Google Translate speech exact input",
+        "spokenText": "のむ"
+      },
+      "vocab-0085": {
+        "text": "痛み",
+        "file": "audio/basic100/extra/ja/vocab-0085.mp3",
+        "sha256": "c6d8679f6244eb82c7fe83f23cf9e90445478c8de7a4fe2168f38714165c26b0",
+        "provider": "gtts",
+        "source": "Google Translate speech exact input",
+        "spokenText": "いたみ"
       }
     }
   }
