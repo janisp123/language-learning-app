@@ -1,8 +1,14 @@
 # Current working checkpoint
 
-Current task: L-010
+Current task: L-022
 
 ## Current state (replace, do not append)
+
+- Repository janisp123/language-learning-app; exact base main 4d247636199ce3f5c6190168d3270571e35a97cb. Owner-approved L-022 Speaking mode, local feature candidate only. Separate setup shortcut and third mode button; exact target display, recognition confidence threshold, source meaning audio after recognizer end, explicit Continue on blocked meaning audio; mode switch cancels pending operations. No content/recordings, share metadata, listening/writing behavior or learner storage changes. No remote writes or hosted checks.
+- Local proof: focused speaking tests, active-course and archive build/UI checks; isolated muted browser with synthetic recognition and media events confirms all three target/source bindings, ordered completion, blocked-audio recovery, mode cancellation, consent and mobile layout. Actual microphone quality and Android support NOT RUN. Required independent review, protected checks and release authorization pending.
+- Next: review exact local branch feat/speaking-mode-20270102 and run required protected checks only after approval. Keep separate held L-010 review, below.
+
+## Previous current-state evidence (L-010; held, unchanged)
 
 - **L-010 editorial review** · 23 December 2026 · codex. [Draft reading proposals](review/BASIC_READINGS.md) on `docs/l010-basic-reading-review`, based on `janisp123/language-learning-app` main `ba69851040ef5ca5819b9e1bb630a842344ae517`. The PR records the exact head and CI. The document and offline checker cover 183 missing and three stale reading entries across 1,242 option uses. The app does not load them.
 - **Next** · Have fluent speakers compare the draft readings with the recorded targets. Preserve #21 and #43 on hold, including the deferred Japanese F004 decision. No guide integration, content change or publication is authorized by this review.

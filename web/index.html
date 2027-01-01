@@ -34,13 +34,14 @@
         <select id="course-selection"><!--BASIC-OPTION--><option id="course-kids" value="kids" selected><!--TEXT:course-kids--></option><option id="course-adults" value="adults"><!--TEXT:course-adults--></option><option id="course-full" value="full"><!--TEXT:course-full--></option></select>
       </div>
       <button class="primary start" id="start" type="button"><!--TEXT:start--></button>
+      <button id="voice-start" class="quiet" type="button" hidden>Speaking practice</button>
       <button id="alphabet-start" class="quiet" type="button" hidden>Learn alphabet</button><p id="alphabet-status" class="small" role="status" hidden></p>
       <button id="speak-start" class="quiet" type="button" aria-haspopup="dialog" hidden></button>
       <div class="rules"><h2 id="rules-title"><!--TEXT:rules-title--></h2><ul><li id="rule-options"><!--TEXT:rule-options--></li><li id="rule-complete"><!--TEXT:rule-complete--></li><li id="rule-mistakes"><!--TEXT:rule-mistakes--></li><li id="rule-reset"><!--TEXT:rule-reset--></li></ul></div>
       <details class="course-outline"><summary id="outline-summary"><!--TEXT:outline-summary--></summary><ol id="lesson-list"></ol><p id="outline-note" class="small"><!--TEXT:outline-note--></p></details>
     </section>
     <section id="practice" aria-labelledby="lesson-title" hidden>
-      <div id="writing-mode" class="writing-mode" role="group" aria-label="Practice mode" hidden><button id="mode-listening" class="quiet" type="button" aria-pressed="true">Listening</button><button id="mode-writing" class="quiet" type="button" aria-pressed="false">Writing</button><button id="alphabet-exit" class="quiet" type="button" hidden>Back to courses</button></div>
+      <div id="writing-mode" class="writing-mode" role="group" aria-label="Practice mode" hidden><button id="mode-listening" class="quiet" type="button" aria-pressed="true">Listening</button><button id="mode-writing" class="quiet" type="button" aria-pressed="false">Writing</button><button id="mode-speaking" class="quiet" type="button" aria-pressed="false" hidden>Speaking</button><button id="alphabet-exit" class="quiet" type="button" hidden>Back to courses</button></div>
       <section id="writing-panel" class="writing-panel" aria-label="Handwriting practice" hidden>
         <div class="writing-top"><strong id="writing-step"></strong><small id="writing-progress"></small></div>
         <div class="writing-word-info"><div><p id="writing-meaning"></p><p id="writing-reading"></p></div><div id="writing-whole" class="writing-whole"></div></div>
@@ -50,6 +51,21 @@
         <div class="writing-navigation"><button id="writing-prev" type="button" class="quiet">‹ Previous</button><button id="writing-next" type="button" class="primary">Next ›</button></div>
         <p id="writing-status" class="writing-hint" role="status" aria-live="polite"></p>
         <p class="writing-credit"><span id="writing-stroke-credit"></span> <span id="writing-audio-credit"></span></p>
+      </section>
+      <section id="speaking-panel" class="speaking-panel" aria-labelledby="speaking-title" hidden>
+        <div class="speaking-top"><strong id="speaking-title">Speaking practice</strong><small id="speaking-progress"></small></div>
+        <p id="speaking-instruction" class="small"></p>
+        <p id="speaking-word" class="speaking-word"></p>
+        <div class="speaking-buttons"><button id="speaking-reference" type="button" class="quiet">Hear word</button><button id="speaking-record" type="button" class="primary">Speak now</button><button id="speaking-stop" type="button" class="quiet" disabled>Stop microphone</button></div>
+        <div class="speaking-result" aria-live="polite" aria-atomic="true">
+          <div class="speaking-top"><span id="speaking-score-label" class="small"></span><strong id="speaking-number">—</strong></div>
+          <p id="speaking-status"></p><p id="speaking-heard" class="small"></p><p id="speaking-meaning" class="speaking-meaning" hidden></p>
+          <button id="speaking-next" class="primary" type="button" hidden>Continue</button>
+        </div>
+        <div class="speaking-top"><label for="speaking-threshold" id="speaking-threshold-label"></label><output id="speaking-threshold-value" for="speaking-threshold">75%</output></div>
+        <input id="speaking-threshold" type="range" min="50" max="95" step="5" value="75">
+        <p id="speaking-explanation" class="small"></p><p id="speaking-local" class="small"></p>
+        <div id="speaking-cloud" hidden><label class="speaking-consent"><input id="speaking-consent" type="checkbox"><span id="speaking-consent-label"></span></label><p id="speaking-disclosure" class="small"></p></div>
       </section>
       <div id="unit-completion" class="unit-completion" hidden>
         <span class="unit-completion-icon" aria-hidden="true">✓</span>
@@ -133,6 +149,7 @@
   <!--SENTENCE-MODULE-->
   <script type="application/json" id="writing-data"><!--WRITING-DATA--></script>
   <!--WRITING-MODULE-->
+  <!--SPEAKING-MODULES-->
   <!--APP-->
 </body>
 </html>

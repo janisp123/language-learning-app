@@ -49,6 +49,15 @@
       stopAudio:()=>audio?.reset(),onComplete:completeWriting
     });
 
+    const voice=activeCourses&&globalThis.LanguageSpeakingView?.create(document,writingData,{
+      playMeaning:question=>audio?.speakingMeaning(question)??Promise.resolve(false),
+      playReference:question=>audio?.writingWord(question)??Promise.resolve(false),
+      stopAudio:()=>audio?.reset(),
+      onComplete:question=>{
+        if(mode!=='speaking'||pending||!shown||question!==shown||state?.phase!=='learning')return;
+        finishTransition(E.answer(course,state,shown,shown.correctId));
+      }
+    });
     function t(key, values = {}) {
       return messages.messages[key].replace(/\{(\w+)\}/g, (_, name) => String(values[name]));
     }
@@ -90,7 +99,7 @@
         const ru=source==='ru',copy=(en,ruText)=>ru?ruText:en;
         $('direction-caption').textContent=copy('Choose a course','Выберите курс');
         $('alphabet-start').textContent=copy('Learn alphabet','Учить алфавит');
-        $('mode-listening').textContent=copy('Listening','Аудирование');$('mode-writing').textContent=copy('Writing','Письмо');$('alphabet-exit').textContent=copy('Back to courses','Назад к курсам');
+        $('mode-listening').textContent=copy('Listening','Аудирование');$('mode-writing').textContent=copy('Writing','Письмо');$('mode-speaking').textContent=copy('Speaking','Говорение');$('voice-start').textContent=copy('Speaking practice','Разговорная практика');$('voice-start').hidden=!voice;$('alphabet-exit').textContent=copy('Back to courses','Назад к курсам');
         $('writing-mode').setAttribute('aria-label',copy('Practice mode','Режим занятия'));
         for(const tile of $('course-tiles').querySelectorAll('label')){const [from,to]=tile.querySelector('input').value.split('-');tile.querySelector('span').textContent=messages.names[from].label+' → '+messages.names[to].label;}
         $('alphabet-start').hidden=false;
@@ -155,7 +164,7 @@
     function cancelAdvance() {
       clearUnitCompletion();
       reports?.reset();
-      audio?.reset();
+      voice?.hide();audio?.reset();
       $('correction-status').textContent = '';
       if (advanceTimer !== null) clearTimeout(advanceTimer);
       advanceTimer = null; generation++; pending = null;
@@ -163,16 +172,16 @@
 
     function screen(id) {
       for (const name of ['setup','practice','finished']) $(name).hidden = name !== id;
-      if(id!=='practice'){writing?.hide();$('writing-panel').hidden=true;document.body?.classList?.remove('writing-active');}
+      if(id!=='practice'){writing?.hide();voice?.hide();$('writing-panel').hidden=true;document.body?.classList?.remove('writing-active');document.body?.classList?.remove('speaking-active');}
     }
     function setup() {
       cancelAdvance();
       writing?.reset();mode='listening';alphabet=null;state = null; shown = null; pending = null;
-        $('mode-listening').hidden=false;$('mode-writing').hidden=false;$('alphabet-exit').hidden=true;
+        $('mode-listening').hidden=false;$('mode-writing').hidden=false;$('mode-speaking').hidden=!voice;$('alphabet-exit').hidden=true;
       screen('setup'); (activeCourses&&$('course-tiles')?$('course-tiles').querySelector('input:checked'):$('direction'))?.focus();
     }
-    function begin() {
-      cancelAdvance();writing?.reset();mode='listening';
+    function begin(initialMode='listening') {
+      cancelAdvance();writing?.reset();mode=initialMode==='speaking'&&voice?'speaking':'listening';
       selectCourse(); localize();
       state = E.start(course, $('direction').value);
       pending = null; screen('practice'); render();
@@ -181,10 +190,13 @@
       const available=Boolean(activeCourses&&writing?.available(state?.direction));
       $('writing-mode').hidden=!available;
       if(!available)mode='listening';
-      const tracing=mode==='writing'&&available;
-      $('mode-listening').setAttribute('aria-pressed',String(!tracing));
+      const tracing=mode==='writing'&&available, talking=mode==='speaking'&&Boolean(voice)&&available;
+      $('mode-speaking').hidden=!voice;
+      $('mode-listening').setAttribute('aria-pressed',String(!tracing&&!talking));
       $('mode-writing').setAttribute('aria-pressed',String(tracing));
-      $('writing-panel').hidden=!tracing;
+      $('mode-speaking').setAttribute('aria-pressed',String(talking));
+      $('writing-panel').hidden=!tracing;$('speaking-panel').hidden=!talking;
+      document.body?.classList?.toggle('speaking-active',talking);
       document.body?.classList?.toggle('writing-active',tracing);
       return tracing;
     }
@@ -192,7 +204,7 @@
       const completedUnit=result.lessonChanged||result.completed,previousIndex=state.lessonIndex;
       state=result.state;pending=null;
       if(state.phase==='complete'){
-        writing?.hide();audio?.reset();
+        writing?.hide();voice?.hide();audio?.reset();
         $('finished-intro').textContent=t('finishedSummary',{total:course.lessons.length});
         screen('finished');$('finished-title').focus();
       }else render(false);
@@ -204,7 +216,7 @@
       const target=alphabet.direction.split('-')[1],pack=writingData.targets[target],id=pack.alphabetOrder[alphabet.index],entry=pack.alphabetEntries[id];
       if(!entry){setup();$('alphabet-status').hidden=false;$('alphabet-status').textContent=$('direction').value.startsWith('ru-')?'Алфавит пройден.':'Alphabet completed.';return;}
       const q={alphabet:true,direction:alphabet.direction,target,source:alphabet.direction.split('-')[0],promptId:id,revision:alphabet.index,correctId:id,text:entry.groups[0][1],reading:entry.groups[0][1],options:[{id,text:entry.text}]};
-      $('writing-mode').hidden=false;$('mode-listening').hidden=true;$('mode-writing').hidden=true;$('alphabet-exit').hidden=false;$('writing-panel').hidden=false;document.body.classList.add('writing-active');
+      $('writing-mode').hidden=false;$('mode-listening').hidden=true;$('mode-writing').hidden=true;$('mode-speaking').hidden=true;$('alphabet-exit').hidden=false;$('writing-panel').hidden=false;document.body.classList.add('writing-active');
       if(!writing.show(q,{alphabetCount:pack.alphabetOrder.length,promptIndex:alphabet.index})){setup();$('alphabet-status').hidden=false;$('alphabet-status').textContent=$('direction').value.startsWith('ru-')?'Алфавит недоступен.':'Alphabet unavailable.';}
     }
     function beginAlphabet(){
@@ -219,13 +231,13 @@
       finishTransition(E.answer(course,state,shown,shown.correctId));
     }
     function changeMode(next){
-      if(next===mode||!state||state.phase!=='learning'||!writing?.available(state.direction))return;
+      if(next===mode||!state||state.phase!=='learning'||!writing?.available(state.direction)||(next==='speaking'&&!voice))return;
       // An already submitted listening answer retains its real transition; only
       // the pending audio/timer is cancelled. Unsubmitted work stays on the same word.
       const result=pending;cancelAdvance();writing.hide();mode=next;
       if(result)finishTransition(result);else render();
     }
-    for(const next of ['listening','writing']){
+    for(const next of ['listening','writing','speaking']){
       const button=$('mode-'+next);let touch=null;
       button.addEventListener('pointerdown',e=>{
         if(e.pointerType==='touch'&&e.isPrimary&&e.button===0)touch={id:e.pointerId,x:e.clientX,y:e.clientY};
@@ -246,6 +258,8 @@
       $('instruction').textContent = t('instruction', {language:messages.names[shown.target].target});
       $('question').textContent = shown.text; $('question').lang = shown.source;
       const tracing=renderMode();
+      if(mode==='speaking'&&voice){writing?.hide();audio?.reset();if(!voice.show(shown,{...state,lessonPromptCount:lesson.prompts.length})){mode='listening';render();}return;}
+      voice?.hide();
       if(tracing){audio?.reset();if(!writing.show(shown,{...state,lessonPromptCount:lesson.prompts.length})){mode='listening';render();}return;}
       writing?.hide();audio?.question(shown);
       $('progress').max = lesson.prompts.length;$('progress').value = state.consecutive;
@@ -270,7 +284,7 @@
       $('question').focus();
     }
     function select(id) {
-      if (pending||mode==='writing') return;
+      if (pending||mode!=='listening') return;
       clearUnitCompletion();
       pending = E.answer(course, state, shown, id);
       for (const row of $('choices').children) {
@@ -318,6 +332,7 @@
         });
       } else advanceTimer = setTimeout(advance,500);
     }
+    $('voice-start').addEventListener('click',()=>begin('speaking'));
     for (const id of ['start','restart','again']) $(id).addEventListener('click', begin);
     for (const id of ['change','choose']) $(id).addEventListener('click', setup);
     screen('setup');

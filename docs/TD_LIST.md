@@ -13,6 +13,13 @@
 - Requested by Owner. Added by cw. [#64](https://github.com/janisp123/language-learning-app/pull/64) covers optional guided speaking for English to Russian in Kids and English to Japanese in Adults. Preserve every graded prompt and recording. [Audit, activities and checks](SENTENCES.md). Verify the release on the hosted learning route and the offline build.
 - Keep L-011 translation decisions and L-010 reading guides separate.
 
+### L-022 - Optional microphone speaking mode
+
+- Requested by Owner, recorded by ChatGPT (D2 worker); local candidate 0.7.4, not merged or deployed.
+- Existing three active directions and shared 108 concepts only; target word displayed, correct recognition above the configurable threshold, exact existing source-language meaning clip plays after recognition ends, then advance only after media ends. If blocked, explicitly continue. No audio/transcript/learner-state saves, automatic cloud fallback, new recordings, service dependency or content changes.
+- On-device recognition where available; separate informed opt-in for browser-service processing if unavailable. Browser confidence is recognition confidence, not an accent score. Unsupported/file permission issues handled visibly. Physical microphone/Android compatibility remains unverified.
+- Next: independent review and required checks; release separately authorized. Preserve held language review items.
+
 ## Existing backlog and historical context
 
 **Repository:** `janisp123/language-learning-app` • **Branch of record:** `main` • **Canonical path:** `docs/TD_LIST.md`  
