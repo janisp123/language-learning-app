@@ -75,6 +75,23 @@ def load_active_course_audio(root, course, focused, required, *, source_for_clip
     require(set(required)<=set(manifest['clips']) and set(extra['clips'])==set(required) and all(set(manifest['clips'][l])==ids-extra_ids and set(extra['clips'][l])==extra_ids for l,ids in required.items()),'Basic/extra audio coverage differs')
     require(all(e.get('provider')=='gtts' for clips in extra['clips'].values() for e in clips.values()),'extra pronunciation must use the active Google source')
     manifest={**manifest,'clips':{l:{**manifest['clips'][l],**extra['clips'][l]} for l in required}}
+    # A full-word clip may use a curated phonetic reading while preserving the canonical
+    # translation binding. A separate kana clip must never silently become a full word.
+    ja_readings=read_module(root/'content','basic100/writing-ja-readings.json')['entries']
+    ja_readings={**ja_readings,**{p['id']:{'text':p['ja'],'groups':p['jaGroups']} for p in read_module(root/'content','basic100/extras.json')['rows']}}
+    ja_context=read_module(root/'content','basic100/writing-ja-audio.json')['clips']
+    for language,entries in manifest['clips'].items():
+        for ident,entry in entries.items():
+            spoken=entry.get('spokenText')
+            if spoken is None:continue
+            require(language=='ja' and ident in ja_readings,'explicit reading must be canonical Japanese')
+            reading=''.join(g[1] for g in ja_readings[ident]['groups'])
+            require(spoken==reading and spoken!=entry['text'],'full-word reading differs from curated kana')
+            if str(entry['file']).startswith('audio/writing/'):
+                reused=ja_context.get(spoken,{})
+                require(reused.get('text')==spoken and reused.get('file')==entry['file'] and reused.get('sha256')==entry['sha256'],'reused whole-word reading mismatch')
+            else:
+                require(entry.get('provider')=='gtts' and str(entry['file']).startswith('audio/basic100/'),'explicit word reading must use active Google recording')
     bank={**course,'contentVersion':focused['contentVersion']}
     result=load_audio(root,bank,{**manifest,'directions':course['directions']},source_for_clip=source_for_clip)
     result['ui']={l:result['ui'][l] for l in dict.fromkeys(d.split('-')[0] for d in course['directions'])}

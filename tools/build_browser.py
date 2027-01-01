@@ -53,9 +53,9 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
         locales={l:locales[l] for l in dict.fromkeys(d.split('-')[0] for d in active)}
         titles=['Family & basics','People & school','Questions & actions','Instructions','Needs','Everyday things','Greetings','Questions & directions','Time & numbers','More essentials']
         locales['en']['static']['course-basic']='Basic 100'
-        locales['en']['static']['badge']='Basic 100 · 0.7.1'
+        locales['en']['static']['badge']='Basic 100 · 0.7.2'
         locales['ru']['static']['course-basic']='Базовые 100'
-        locales['ru']['static']['badge']='Базовые 100 · 0.7.1'
+        locales['ru']['static']['badge']='Базовые 100 · 0.7.2'
         locales['en']['focusedLessons']['extra-daily-phrases']='Extra daily phrases'
         locales['ru']['focusedLessons']['extra-daily-phrases']='Дополнительные фразы на каждый день'
         ru_titles=['Семья и основы','Люди и школа','Вопросы и действия','Указания','Потребности','Повседневные вещи','Приветствия','Вопросы и дорога','Время и числа','Другие основы']
