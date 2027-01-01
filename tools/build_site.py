@@ -7,6 +7,49 @@ import shutil
 from pathlib import Path
 from build_browser import build
 
+PUBLIC_BASE = 'https://janisp123.github.io/language-learning-app/'
+
+
+def add_public_share_metadata(root: Path, output: Path) -> None:
+    """Publish crawler-readable metadata only on the hosted site, never the download."""
+    assets = output / 'assets'
+    assets.mkdir()
+    for name in ('share-preview-v1.png', 'favicon-v1.png'):
+        shutil.copyfile(root / 'web/assets' / name, assets / name)
+    image = PUBLIC_BASE + 'assets/share-preview-v1.png'
+    title = 'Language learning'
+    description = 'Practise everyday words and phrases in English, Russian and Japanese. Listening, handwriting and alphabet practice; no account required.'
+    alt = 'Language learning: Listen. Write. Practice. Everyday words and phrases, with Yes in English, Russian and Japanese.'
+    for relative, url in [('index.html', PUBLIC_BASE), ('learn/index.html', PUBLIC_BASE + 'learn/')]:
+        page = output / relative
+        html = page.read_text(encoding='utf-8')
+        metadata = f"""<!--PUBLIC-SHARE-BEGIN-->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{url}">
+  <meta property="og:title" content="{title}">
+  <meta property="og:description" content="{description}">
+  <meta property="og:image" content="{image}">
+  <meta property="og:image:secure_url" content="{image}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{alt}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{title}">
+  <meta name="twitter:description" content="{description}">
+  <meta name="twitter:image" content="{image}">
+  <meta name="twitter:image:alt" content="{alt}">
+  <!--PUBLIC-SHARE-END-->"""
+        anchor = '<meta charset="utf-8">'
+        if html.count(anchor) != 1: raise ValueError(f'{relative}: expected one charset anchor')
+        html = html.replace(anchor, anchor + '\n  ' + metadata, 1)
+        inline_icon = r'<link rel="icon" type="image/svg\+xml" href="data:image/svg\+xml,[^"]+">'
+        static_icon = f'<link rel="icon" type="image/png" sizes="64x64" href="{PUBLIC_BASE}assets/favicon-v1.png">'
+        html, count = re.subn(inline_icon, static_icon, html)
+        if count != 1: raise ValueError(f'{relative}: expected one inline favicon')
+        page.write_text(html, encoding='utf-8')
+
+
 def build_site(root: Path, output: Path, tested_app: Path | None = None, *,
                on_demand_audio: bool = False) -> Path:
     if on_demand_audio and tested_app is not None:
@@ -34,6 +77,7 @@ def build_site(root: Path, output: Path, tested_app: Path | None = None, *,
             return './audio/' + name
 
         build(root, app, source_for_clip=clip_asset)
+        add_public_share_metadata(root, output)
         return output
     if tested_app is None:
         build(root, app)

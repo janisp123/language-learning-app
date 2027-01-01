@@ -25,6 +25,17 @@ class OnDemandAudioTest(unittest.TestCase):
             output = build_site(ROOT, Path(work) / 'site', on_demand_audio=True)
             fast_pack, fast_writing, fast_shell = audio_pack(output / 'learn/index.html')
             offline_pack, offline_writing, offline_shell = audio_pack(output / 'language-learning-test.html')
+            # The public-only sharing metadata is intentionally absent from the portable file.
+            share_block = r'\n  <!--PUBLIC-SHARE-BEGIN-->.*?<!--PUBLIC-SHARE-END-->'
+            fast_shell, count = re.subn(share_block, '', fast_shell, flags=re.DOTALL)
+            self.assertEqual(count, 1)
+            # Restore only the exact offline data icon for shell parity; hosted icon
+            # URL and exclusivity are asserted by test_share_preview.py.
+            offline_icon = re.findall(r'<link rel="icon" type="image/svg\+xml" href="data:image/svg\+xml,[^"]+">', offline_shell)
+            self.assertEqual(len(offline_icon), 1)
+            online_icon = '<link rel="icon" type="image/png" sizes="64x64" href="https://janisp123.github.io/language-learning-app/assets/favicon-v1.png">'
+            self.assertEqual(fast_shell.count(online_icon), 1)
+            fast_shell = fast_shell.replace(online_icon, offline_icon[0], 1)
             self.assertEqual(fast_shell, offline_shell)
             self.assertIn('<audio id="audio-media" preload="none"></audio>', fast_shell)
             self.assertEqual(fast_pack.keys(), offline_pack.keys())
