@@ -14,8 +14,8 @@ test('unit completion banner stays in the phone viewport before and after advanc
  try{
   browser=await chromium.launch({headless:true,args:['--no-sandbox']});
   for(const {width,height,direction,preset,remaining,light} of [
-   {width:320,height:568,direction:'en-ru',preset:'basic',remaining:9,light:false},
-   {width:390,height:720,direction:'en-ja',preset:'basic',remaining:9,light:true}
+   {width:320,height:568,direction:'en-ru',preset:'basic',remaining:10,light:false},
+   {width:390,height:720,direction:'en-ja',preset:'basic',remaining:10,light:true}
   ]){
    const page=await browser.newPage({viewport:{width,height}});const errors=[];page.on('pageerror',e=>errors.push(String(e)));
    await page.addInitScript(()=>{HTMLMediaElement.prototype.play=function(){return Promise.reject(new Error('Test: blocked audio'));};});

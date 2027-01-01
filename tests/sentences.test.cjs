@@ -146,9 +146,9 @@ test('a learner can build, recall and return to the exact quiz in all three cour
               await new Promise(resolve => setTimeout(resolve, 1));
             }
           }
-          const launch = $(i < 9 ? 'speak-unit' : 'speak-end');
+          const launch = $(i < active.lessons.length-1 ? 'speak-unit' : 'speak-end');
           if (!launch.hidden) throw new Error('Unrelated archived scene linked to Basic lesson ' + i);
-          if (i < 9) {
+          if (i < active.lessons.length-1) {
             const banner = $('unit-completion').getBoundingClientRect();
             const prompt = $('question').getBoundingClientRect();
             if (banner.bottom > prompt.top || prompt.bottom > innerHeight + 1) {
@@ -159,7 +159,7 @@ test('a learner can build, recall and return to the exact quiz in all three cour
         }
         return count;
       }, {pair, audience});
-      assert.equal(count, 10);
+      assert.equal(count, 11);
       await page.click('#again');
       assert.equal(await page.isVisible('#speak-unit'), false);
       assert.deepEqual(errors, []);
