@@ -1,3 +1,7 @@
+## 0.7.4 - L-022 - speaking practice (local candidate, 2 January 2027)
+
+Owner requested optional speaking recognition on the existing three directions. Target word is displayed without the source meaning; a matching recognised phrase at the chosen confidence threshold reveals and plays the existing source-language clip after recognition ends, then advances only after actual audio completion. Audio failure offers manual Continue. On-device recognition preferred; explicit opt-in before browser-service processing, no saved learner state or transcripts. Recognition confidence is not pronunciation quality. Local synthetic tests and muted mobile browser proof completed; physical mic, hosted checks, independent review and deployment pending. No new content or recordings.
+
 ## 23 December 2026 · L-010 · codex
 
 [Draft pronunciations](review/BASIC_READINGS.md) cover 183 missing Basic entries and three stale answers flagged by #65 on ba698510. The offline checker verified source and target bindings, all 1,242 uses, scripts, Japanese sound units and overlap with the pinned 153 modules. The app, recordings and held branches are unchanged. Listening and fluent-speaker approval remain pending.

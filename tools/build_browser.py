@@ -41,6 +41,7 @@ def load_sentences(root: Path, focused):
 def build(root: Path, output: Path, *, source_for_clip=None, archive_review=False) -> Path:
     course, locales = load_content(root)
     focused=load_focused_content(root, course) if (root/'content/focused/catalog.json').exists() else None
+    app_version=json.loads((root/'package.json').read_text())['version']
     archive_focused=focused
     if archive_review:
         audio = (load_all_course_audio(root, course, focused, source_for_clip=source_for_clip)
@@ -53,9 +54,9 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
         locales={l:locales[l] for l in dict.fromkeys(d.split('-')[0] for d in active)}
         titles=['Urgent essentials','Everyday words','Family & people','Questions & instructions','Actions','Needs & understanding','Everyday things & help','Greetings & questions','Everyday questions','Time & numbers','Requests & urgent help']
         locales['en']['static']['course-basic']='Basic 108'
-        locales['en']['static']['badge']='Basic 108 / 0.7.3'
+        locales['en']['static']['badge']='Basic 108 / '+app_version
         locales['ru']['static']['course-basic']='Базовый 108'
-        locales['ru']['static']['badge']='Базовый 108 / 0.7.3'
+        locales['ru']['static']['badge']='Базовый 108 / '+app_version
         locales['en']['static']['rule-complete']='Answer every question in a lesson correctly in a row: ten in most lessons, eight in the last.'
         locales['ru']['static']['rule-complete']='Ответьте правильно на все вопросы подряд: десять в большинстве уроков, восемь в последнем.'
         for loc in locales.values():
@@ -66,7 +67,7 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
     default_source = default_direction.split('-')[0]
     default_ui = locales[default_source]
     template = (root / 'web/index.html').read_text(encoding='utf-8')
-    css = (root / 'web/styles.css').read_text(encoding='utf-8') + '\n' + (root/'web/writing.css').read_text(encoding='utf-8')
+    css = (root / 'web/styles.css').read_text(encoding='utf-8') + '\n' + (root/'web/writing.css').read_text(encoding='utf-8') + '\n' + (root/'web/speaking.css').read_text(encoding='utf-8')
     writing = None if archive_review else load_writing(root,course,focused,source_for_clip=source_for_clip)
     if active:
         for phrase in course['phrases']:
@@ -79,7 +80,7 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
     html = template.replace('<!--BASIC-OPTION-->', '<option id="course-basic" value="basic">Basic 108</option>' if active else '').replace('<!--STYLE-->', '<style>\n' + css + '\n</style>')
     for key, value in default_ui['static'].items():
         html = html.replace('<!--TEXT:' + key + '-->', escape(value))
-    html = html.replace('<!--APP-VERSION-->', escape(json.loads((root/'package.json').read_text())['version']))
+    html = html.replace('<!--APP-VERSION-->', escape(app_version))
     html = html.replace('<!--TITLE-->', escape(default_ui['messages']['pageTitle']))
     html = html.replace('<!--DEFAULT-LANGUAGE-->', default_source)
     options = []
@@ -119,6 +120,7 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
     writing_data=json.dumps(writing,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     html=html.replace('<!--WRITING-DATA-->',writing_data)
     html=html.replace('<!--WRITING-MODULE-->', '<script>\n'+(root/'web/writing.js').read_text(encoding='utf-8').replace('</script','<\\/script')+'\n</script>')
+    html = html.replace('<!--SPEAKING-MODULES-->', ''.join('<script>\n' + (root/'web'/name).read_text(encoding='utf-8').replace('</script','<\\/script') + '\n</script>' for name in ('speaking-core.js','speaking-view.js')) if active else '')
     html = html.replace('<!--APP-->', '<script>\n' + app.replace('</script', '<\\/script') + '\n</script>')
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(html, encoding='utf-8')

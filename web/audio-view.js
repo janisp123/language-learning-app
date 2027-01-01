@@ -96,6 +96,12 @@
       const id=clips[generated]?.text===reading?generated:Object.keys(clips).find(key=>clips[key].text===reading);
       return id?player.playToEnd(id,language,reading):Promise.resolve(false);
     }
+    // Speech practice hears the exact pinned source-side meaning only after
+    // recognition has ended. The caller advances only on playToEnd true.
+    function speakingMeaning(shown) {
+      if(!shown||!pack.directions.includes(shown.direction))return Promise.resolve(false);
+      return player.playToEnd(shown.conceptId,shown.source,shown.text);
+    }
     function conversationTile(language,text,onError) {
       return player.play('sentence:'+text,language,text,onError);
     }
@@ -104,7 +110,7 @@
     }
     function stopConversation() { player.stop(); }
     $('question-replay').addEventListener('click', replay);
-    return {localize, question, option, selected, correct, reset, writingWord, writingReading, conversationTile, conversationLine, stopConversation};
+    return {localize, question, option, selected, correct, reset, writingWord, writingReading, speakingMeaning, conversationTile, conversationLine, stopConversation};
   }
   const api = {create};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
