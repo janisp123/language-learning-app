@@ -1,0 +1,2434 @@
+{
+  "attribution": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use). Exact archived recordings reused.",
+  "languages": {
+    "en": {
+      "Are you all right?": {
+        "file": "audio/sentences/daily/en/d88f1e6bf0b9c431.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "d89fa2cb1cbceb2fe292c1b4142b4b6ec56b6a189faa38361864b0cd5ad91458",
+        "text": "Are you all right?"
+      },
+      "Do you understand?": {
+        "file": "audio/sentences/daily/en/83c029d7c8ffa296.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "5cd05fee943ee66711384b87e8915c27b906f8019136a414bcf6a2fcdbf1262e",
+        "text": "Do you understand?"
+      },
+      "Do you want an apple?": {
+        "file": "audio/sentences/daily/en/8b020e868277cbff.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "75c24e2d26b19dd32cebb78b363195649c2971e56cdf28343f527ef05bff825c",
+        "text": "Do you want an apple?"
+      },
+      "Do you want some milk?": {
+        "file": "audio/sentences/daily/en/dcdc7ef8925196b9.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "d7f4ac1b92b2e22f32536372e28cecba16027269a6e90dbbdfad2eed9b964ebf",
+        "text": "Do you want some milk?"
+      },
+      "Excuse me, where is the school?": {
+        "file": "audio/sentences/daily/en/ceb8f9f83cae6236.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "a40f6eb6b87d1809c0b65f31e39118411adec380b2d0bd3bb19abac3376900f5",
+        "text": "Excuse me, where is the school?"
+      },
+      "Excuse me, where is the toilet?": {
+        "file": "audio/sentences/daily/en/b5b75ead6f9e5b2b.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "abc5f554f6505a3113de975fd91eb0e063b9cab7857d798d8c61d8b0fe6a737a",
+        "text": "Excuse me, where is the toilet?"
+      },
+      "Go straight, then turn left.": {
+        "file": "audio/sentences/daily/en/09c8b887425b1e3b.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "15a0d66c38351690e1f1dd162d988fd71a7cb4abe533567a222fe6343fbf6a4a",
+        "text": "Go straight, then turn left."
+      },
+      "Hello!": {
+        "file": "audio/sentences/daily/en/334d016f755cd6dc.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "01b1e748e45aed293654c130cc26c228f2364c25a676777f33c78670e44b21ae",
+        "text": "Hello!"
+      },
+      "Hello! My name is Max.": {
+        "file": "audio/sentences/daily/en/ce4a34ed8699975b.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "8a3cc1ad546a3f9a3fdef9b37702758fb4c58802197ef6859e5e50edd167b11a",
+        "text": "Hello! My name is Max."
+      },
+      "Hi! Can I play with you?": {
+        "file": "audio/sentences/daily/en/e1dae7e9c3f81451.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "1a675334357078e0ed0bee485992e4ada0d945fdf8f2a4b045fc11b0bd170d8a",
+        "text": "Hi! Can I play with you?"
+      },
+      "Hi! Let’s play tomorrow at three.": {
+        "file": "audio/sentences/daily/en/1185d6bb2374fea4.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "76a7001b86925d82124fda1f68438adee21476095ba0ce6a6da3dc9fc06536ce",
+        "text": "Hi! Let’s play tomorrow at three."
+      },
+      "Hi! My name is Anna.": {
+        "file": "audio/sentences/daily/en/a76020924c328591.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "a23867e2cf6edba1d8bbc05769fdc558cfc4890ae5750b883079cb76e4e346cc",
+        "text": "Hi! My name is Anna."
+      },
+      "Hi! What’s your name?": {
+        "file": "audio/sentences/daily/en/52c9c3927e58cb71.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "d696264c2f211594a0eaaac685f08dc1fc2b4b975ad187286823023126119e09",
+        "text": "Hi! What’s your name?"
+      },
+      "How many apples do you have?": {
+        "file": "audio/sentences/daily/en/9a71d40b5b83f4fe.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "c010eeaee9e0fcc5595862f5a87d43b45b68b856ea52dec005d8f6437ce90e00",
+        "text": "How many apples do you have?"
+      },
+      "I": {
+        "file": "audio/basic100/en/vocab-0491.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "1e35816e9e0773340de9b07645a393a1160179038ea0eaaf0014eb4dc48ecfae",
+        "text": "I"
+      },
+      "I can’t find my book.": {
+        "file": "audio/sentences/daily/en/359519c23deaa3e4.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "8d4850b31ecf10c87d04265db37cde1cc6c07db28e81485f1885ab190ec449f8",
+        "text": "I can’t find my book."
+      },
+      "I can’t find my pen.": {
+        "file": "audio/sentences/daily/en/6ff1b5a3365c7e14.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "8476c64ab5ce09d2f2b4d20c97d2eef944c212f4dfec2b6c31effd3e75ce4a5a",
+        "text": "I can’t find my pen."
+      },
+      "I don’t understand. Please repeat that.": {
+        "file": "audio/sentences/daily/en/c826cbe5accf57ff.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "a332e85338bfbcaa6617ace441c9c1bcf0a0fd09935a7ff1299eb0e5991ac72b",
+        "text": "I don’t understand. Please repeat that."
+      },
+      "I don’t understand. Please speak more slowly.": {
+        "file": "audio/sentences/daily/en/e3a41bdf43227d37.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "0998b2e6fdb9302517eacaee58392d72653d29a6ea9915bf529b907482e2b601",
+        "text": "I don’t understand. Please speak more slowly."
+      },
+      "I feel unwell. I need help.": {
+        "file": "audio/sentences/daily/en/ceb240255556eadc.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "ded58c483fbd62657f097c6464f87c030256eb298b8f76a016e9a2f03234a789",
+        "text": "I feel unwell. I need help."
+      },
+      "I feel unwell. I need to call Mum.": {
+        "file": "audio/sentences/daily/en/3078c725ca4451c1.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "816114f095136bfa9d73bdd95077cb401f79768185f146606e605e960b88bd74",
+        "text": "I feel unwell. I need to call Mum."
+      },
+      "I have five apples.": {
+        "file": "audio/sentences/daily/en/5ac44b4d9d684b46.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "d3ed11c35822f75c5187193b4c36c0c966148b63727047b471fcc01bc1317b4a",
+        "text": "I have five apples."
+      },
+      "I have one apple.": {
+        "file": "audio/sentences/daily/en/554cc243f93a532f.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "5211bdb80e020c33dbfe9b7beceef73e220298ec6e962eefb8fc4f92bff72f4c",
+        "text": "I have one apple."
+      },
+      "I have six apples.": {
+        "file": "audio/sentences/daily/en/d14a58d6f288cf91.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "7a47f2bdbf10bc71cf25f1a424bf7ff31978a5e90beec52c857dd71ecced7aae",
+        "text": "I have six apples."
+      },
+      "I have three apples.": {
+        "file": "audio/sentences/daily/en/513a8c251059b236.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "b9906b93812377a3a2b961f946edf753913e4b0e30dae5e1b36fae9596477db1",
+        "text": "I have three apples."
+      },
+      "I have two apples.": {
+        "file": "audio/sentences/daily/en/726b1a3756495fc5.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "832a3027d4f0f349f91a79fc73d9aa91317b9aeda97f9a3eb12bd6eb93fb657e",
+        "text": "I have two apples."
+      },
+      "I like apples.": {
+        "file": "audio/sentences/daily/en/e737ffb65484ea1f.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "64f82e75f7a48fee1038aea2ce5875b179cc496e7c3a089b1459cb94b7f37eb2",
+        "text": "I like apples."
+      },
+      "I need help. I need a doctor.": {
+        "file": "audio/sentences/daily/en/e43605ae8ac8fb1b.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "36dd3f144b6f3a59ef9d240b25f2c1e5ec30c72183874800b015ce06080a50a1",
+        "text": "I need help. I need a doctor."
+      },
+      "I need to call Mum.": {
+        "file": "audio/sentences/daily/en/625b9f2e1baeaa6d.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "ba6f299aaa51043bb1582df9a63a0bb791a1d2ef3c67d7ad7073eb7ff823e1b8",
+        "text": "I need to call Mum."
+      },
+      "I want": {
+        "file": "audio/sentences/daily/en/70ab804de194072f.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "20d7196b0922ae2557e08d359745930649087a0790412bbfc808575a48352dc8",
+        "text": "I want"
+      },
+      "I want bread and an apple.": {
+        "file": "audio/sentences/daily/en/8453cdfd2130ad8e.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "4e916e992664650cb89bbc9b2a84cd39bf797963a65f27ffba46767abc49f020",
+        "text": "I want bread and an apple."
+      },
+      "Let’s": {
+        "file": "audio/sentences/daily/en/d99aa2d1c990dbe4.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "1b33576cfc51e27f7f1f1f19b7a5c145472ce08600abbc8ce59533238e8d9586",
+        "text": "Let’s"
+      },
+      "Let’s meet by the school at four.": {
+        "file": "audio/sentences/daily/en/7006034cfc1070d9.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "c721712f4f168250538d62bc08e17c09ad0558d248d6fb1c6e562aa5aec45419",
+        "text": "Let’s meet by the school at four."
+      },
+      "Let’s meet by the school at three.": {
+        "file": "audio/sentences/daily/en/518aa4ec9dce28c2.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "0421098c36237b675c3235e11c7f0dab2b54e79078291cffb86807705fe9feaf",
+        "text": "Let’s meet by the school at three."
+      },
+      "Let’s meet tomorrow at four.": {
+        "file": "audio/sentences/daily/en/6579fe25dc47ce67.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "65bf85060b58a42633f5fe1d02e9fa3a3e2f4e2ed066e9730719f5fb1395872c",
+        "text": "Let’s meet tomorrow at four."
+      },
+      "Let’s play after the lesson.": {
+        "file": "audio/sentences/daily/en/cc4f3d7bc5abb66e.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "776f8a9e98684c622b60225f5324dd8c2ae3a7fb51f6694612903b80cc7d7606",
+        "text": "Let’s play after the lesson."
+      },
+      "Max.": {
+        "file": "audio/sentences/daily/en/03d642054b4f6976.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "490995750c93567ae6df96dc4b4c0482e159a38b992b02b1d9c23cad46c4c5f8",
+        "text": "Max."
+      },
+      "May": {
+        "file": "audio/sentences/daily/en/8c78fe5b9936488c.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "09fe18418d6ac55be19b071df139f302fabda3f6a04ef41dec22a89a7a925ff5",
+        "text": "May"
+      },
+      "May I have an apple, please?": {
+        "file": "audio/sentences/daily/en/2a994d4583b1daaa.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "3d4b30ac3338867812ce43592daefff32ec60eec30ec3239b6d9ccfc014ef69a",
+        "text": "May I have an apple, please?"
+      },
+      "May I have an apple?": {
+        "file": "audio/sentences/daily/en/a63f3f1cdf667329.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "158cd5c9530e3b27e7d092ef230c58000d638dcdde3c85efd33b7a42674483b2",
+        "text": "May I have an apple?"
+      },
+      "May I have some water, please?": {
+        "file": "audio/sentences/daily/en/2108f1997155aeea.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "16134f73bad9f8ca2eb6fefa3f6ccf22072e3aea2d66f2236e0a4b0de28db9a2",
+        "text": "May I have some water, please?"
+      },
+      "May I sit here, please?": {
+        "file": "audio/sentences/daily/en/d52915f4332ed1a3.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "6c723a3099e8d2132c9d324133f4011a961916aade43ce666d04d12c1e6ab7ad",
+        "text": "May I sit here, please?"
+      },
+      "May I sit here?": {
+        "file": "audio/sentences/daily/en/4d119e56a6b8e2e8.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "aec748f17227f1e3a74d23d033bb8bc3e9aaa91f6041595466a0ff22f72a22bd",
+        "text": "May I sit here?"
+      },
+      "Mum.": {
+        "file": "audio/sentences/daily/en/2756674e703ffe5a.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "757ba097ecee581d026f88eb0d38df8cfef25fa5115a6fcb8bfaa84cebe779b1",
+        "text": "Mum."
+      },
+      "My": {
+        "file": "audio/sentences/daily/en/8ed6791bdf3d61a1.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "baf902e08715251368fd5ac52999104e768b8ab7bcd32654b4f3ff7954df76d0",
+        "text": "My"
+      },
+      "My name is Anna. I’m from Latvia.": {
+        "file": "audio/sentences/daily/en/86894204d3974562.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "6a332afd2cc85f6854a58b3a74d35ecdee37a034e78f6c242ed0fbe2f606ebdc",
+        "text": "My name is Anna. I’m from Latvia."
+      },
+      "My name is Max. I’m from Latvia.": {
+        "file": "audio/sentences/daily/en/98784031c68d3665.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "0e12af3228eebcb4c0bdc8e74203e737d3ef8659b19cbef5ecd41b0acc976a84",
+        "text": "My name is Max. I’m from Latvia."
+      },
+      "No, thank you. I don’t like milk.": {
+        "file": "audio/sentences/daily/en/e9643794f2cd33ce.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "96f05d9a12a5746ab41f95698bbfaee28f787502abca6c64b3079de46c6f27b7",
+        "text": "No, thank you. I don’t like milk."
+      },
+      "Now": {
+        "file": "audio/sentences/daily/en/fe18013d93d22f4f.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "d5d0a0d9784ffd6fa428f5d4c5fb3408b237d0028d9783258f246e16f05e1250",
+        "text": "Now"
+      },
+      "Of course. It’s your turn.": {
+        "file": "audio/sentences/daily/en/24c96692a61fcfb3.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "4d8ab4cbf8c0ea7e029abb6b08e1a2dda770d4223f6c831a753d1c8d720c1492",
+        "text": "Of course. It’s your turn."
+      },
+      "Please": {
+        "file": "audio/sentences/daily/en/907d4883cd4a82ba.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "f7a33800dc9c8bb921f759ede10024fbf05a609f32de65c29a82e6c1679e3e7b",
+        "text": "Please"
+      },
+      "Please help": {
+        "file": "audio/sentences/daily/en/9f628a45b3758748.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "741dd0331502be8e27b905406a4c0912cfa16a9e8155edc51a70588a0e896acd",
+        "text": "Please help"
+      },
+      "Please help me. I need a doctor.": {
+        "file": "audio/sentences/daily/en/64fd736aed641dbf.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "b91540a06752ecc149e6518bff83563034a7006241d2cc67ecaff7344b484d88",
+        "text": "Please help me. I need a doctor."
+      },
+      "Please repeat that more slowly.": {
+        "file": "audio/sentences/daily/en/ca15f1c085785355.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "858c5db5941a348bbf5269002415de6b368f40e42f1c795420d1f52fb8a51a8c",
+        "text": "Please repeat that more slowly."
+      },
+      "Please speak more slowly.": {
+        "file": "audio/sentences/daily/en/4c8e6b7346d91927.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "0584537ae827328055e560949fadfb64a3abe1edee7c941d3548b3fdd83947e9",
+        "text": "Please speak more slowly."
+      },
+      "Shall": {
+        "file": "audio/sentences/daily/en/69e9124b5ff7f259.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "32a3837ac614027838402ebec26d044883b60c72a745ddd112e04a811946efc0",
+        "text": "Shall"
+      },
+      "Shall we meet today?": {
+        "file": "audio/sentences/daily/en/3a5e365755e20361.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "4114b62ca8651d0a55eb89f5940560d5b514538d03f989c9f7846cfe3c677c3a",
+        "text": "Shall we meet today?"
+      },
+      "Thank": {
+        "file": "audio/sentences/daily/en/a608cabd9188bee4.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "06e206081aad76dd39461e86ddc2006917b03b7e676cc2cf281e4de1bc46c03b",
+        "text": "Thank"
+      },
+      "Thank you. Now I understand.": {
+        "file": "audio/sentences/daily/en/b4c6734ea8afb795.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "d009fc6cbb495ea54118b18d2b4494a597c6b6e4e7cb28871ad86faffb640cc6",
+        "text": "Thank you. Now I understand."
+      },
+      "The school": {
+        "file": "audio/sentences/daily/en/da9e6c93b080fafa.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "eac65d3e2b9b74af0eb05e6f43be9c2fe79dca0aec14477a18e457bf538f1149",
+        "text": "The school"
+      },
+      "The school is there, on the right.": {
+        "file": "audio/sentences/daily/en/755a59154f650a95.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "8b3cb79dee541ddd227d5135b9e71c02be0d98b9c2f0f38bc0436ee4bf52ea9c",
+        "text": "The school is there, on the right."
+      },
+      "The toilet is there, on the right.": {
+        "file": "audio/sentences/daily/en/a991b91697b96168.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "041a4e3a90e18c6c367951d27a445a9b74b41e61ebdbde63295f444424e3d522",
+        "text": "The toilet is there, on the right."
+      },
+      "Wait": {
+        "file": "audio/sentences/daily/en/26b83994dca8b4b4.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "872c8adb44fc0591efff8d2212a284d0d87a951cddc5665ba323cb4a34f98576",
+        "text": "Wait"
+      },
+      "Wait for me, please.": {
+        "file": "audio/sentences/daily/en/5d94329eb2f600d5.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "36ac32065f4501d130689cf82a13b1643b63b899ab053c547413fedbaeee7d46",
+        "text": "Wait for me, please."
+      },
+      "Wait for me, please. I can’t find my schoolbag.": {
+        "file": "audio/sentences/daily/en/9718e472db4431a4.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "bef5044befca6817b0a035fb18e6ffae92733d9bcc3bd0c6c6cd745d8ff30ef6",
+        "text": "Wait for me, please. I can’t find my schoolbag."
+      },
+      "What time shall we meet today?": {
+        "file": "audio/sentences/daily/en/3611c7c60c2c79de.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "79be447483523615d831be5d43532cf852c5d035904ff50c932950b78d726cdb",
+        "text": "What time shall we meet today?"
+      },
+      "What time shall we meet tomorrow?": {
+        "file": "audio/sentences/daily/en/04cf4e88dedfe32d.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "493d488d34e31a0f0297a47d50abf80e54ba030d18aa7a40a4f83497f1636454",
+        "text": "What time shall we meet tomorrow?"
+      },
+      "What’s": {
+        "file": "audio/sentences/daily/en/c2934cb79ce3a357.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "a5742d0f641c764ff3bf94cf356df16b4180312dc3e0de21b738a51a5a75531c",
+        "text": "What’s"
+      },
+      "What’s your name?": {
+        "file": "audio/sentences/daily/en/f1308ce0cf77aa9d.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "9a24fc8372988377f98bf1e3817538ab0632fa369f0c646e1263b1e50e0ce2c9",
+        "text": "What’s your name?"
+      },
+      "Where": {
+        "file": "audio/sentences/daily/en/1daaa38f33cd860e.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "a0301f4a583a18667370ac82ee97f1fc4d84a6a8b78d00d30f3b2322b2ad342b",
+        "text": "Where"
+      },
+      "Where is my book?": {
+        "file": "audio/sentences/daily/en/3e63fb99de8bdb76.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "2fae725389e1ab24e1fdb411b13db8788c244b4860a9380263fd25f2fdee5a23",
+        "text": "Where is my book?"
+      },
+      "Where is my pen?": {
+        "file": "audio/sentences/daily/en/cb3ff05a859f5a50.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "f7ec9d44e78348bbb3447e87d7ad6bb185254f35fe086e2b3df11ef9e2b5c26c",
+        "text": "Where is my pen?"
+      },
+      "Where is my schoolbag?": {
+        "file": "audio/sentences/daily/en/2ea15380a31de4bb.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "3993a4ec6da30aee7b4637da7cd89f548adb958cc9c47c9fc16527ba4f6cf5c6",
+        "text": "Where is my schoolbag?"
+      },
+      "Where is the school?": {
+        "file": "audio/sentences/daily/en/4b6c77205f6c43eb.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "5aca3ccbb672a3284a8550dc9b1d003a5a708ccced1f2319f29e25a3f46fd3fa",
+        "text": "Where is the school?"
+      },
+      "Yes, of course. Here you go.": {
+        "file": "audio/sentences/daily/en/5e14a92514fdcf3f.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "9301feb4f819283a94a0c67e2f3acb3e1a247a4d640940e78e6b2e8f25de1c9d",
+        "text": "Yes, of course. Here you go."
+      },
+      "Yes, thank you. I like apples.": {
+        "file": "audio/sentences/daily/en/061c903b0f16a791.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "06a78e187c5dcdbe967544c0d0b2ac09a9bec1c200132b5b06b00f6075ec5921",
+        "text": "Yes, thank you. I like apples."
+      },
+      "Your schoolbag is here, on the chair.": {
+        "file": "audio/sentences/daily/en/2693302aabba8ec2.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "205fb63ce5279f073876d732435c09c73ebd92530ce67e8992399f81bd64953a",
+        "text": "Your schoolbag is here, on the chair."
+      },
+      "after": {
+        "file": "audio/sentences/daily/en/f39592393ef0859c.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "3ff89e6744762136eb98802de7424d6648e644c0805c706e186db00701542d94",
+        "text": "after"
+      },
+      "an": {
+        "file": "audio/sentences/daily/en/ea325d761f98c6b7.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "611269ed5742e96d69264c9eeaf4c0f7208c41dfd7f41e5154dfb1857b7e6529",
+        "text": "an"
+      },
+      "an apple.": {
+        "file": "audio/sentences/daily/en/97d5653ae4cde538.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "19446fc6ca8cd35e617e9226b46a573d3669da13db21c16570bf32f7ba0d0dcc",
+        "text": "an apple."
+      },
+      "apple.": {
+        "file": "audio/sentences/daily/en/7e3bbfadcce61acb.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "047bf007f596074a9ea23486bf5da8a92efd00c807c7eb669da3cf036aea6afa",
+        "text": "apple."
+      },
+      "apple?": {
+        "file": "audio/sentences/daily/en/24a77708057aab97.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "403b99ecfeb2fbee00a0cfa0dca3ac11d068a051f4cacbd231da60219b547a49",
+        "text": "apple?"
+      },
+      "apples.": {
+        "file": "audio/sentences/daily/en/fa8fb98b909de23e.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "d4fb90c86b462a9f3a26183156be60a5a19aae238d62026598434dd05d219c7f",
+        "text": "apples."
+      },
+      "at": {
+        "file": "audio/sentences/daily/en/b1d6b91b67c2afa5.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "1a6c308bb660ccba9ad6b3e86945f918d621109ba9e6e1375f6f50187ce06dfb",
+        "text": "at"
+      },
+      "book.": {
+        "file": "audio/sentences/daily/en/aa0e78fe8debde94.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "ab877c9f050c3e2e89df8608f3c878f761b498d2437f6c711a92767456768b63",
+        "text": "book."
+      },
+      "bread and": {
+        "file": "audio/sentences/daily/en/afe1c340afba463c.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "c01cbf3f72b5cd30e38cd41b4424f959172915e03f9359fd6765d3c61f581582",
+        "text": "bread and"
+      },
+      "call": {
+        "file": "audio/sentences/daily/en/7edb360f06acaef2.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "8e87a552111a890b02fad4ad3e22b733e6dae9d767f5753c1239020b178fb01a",
+        "text": "call"
+      },
+      "can’t": {
+        "file": "audio/sentences/daily/en/9aedc7739e02251e.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "fe5cab9db1cd4aaf13b96a38682a26ecbdd6711cf0a90fd1f86f5876e3e402b9",
+        "text": "can’t"
+      },
+      "doctor.": {
+        "file": "audio/sentences/daily/en/9fda03d11c5db748.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "20613424cd17efa18f8b6615d533e6f380e9b58d4d68b8e6aa9cd852638e6759",
+        "text": "doctor."
+      },
+      "find": {
+        "file": "audio/sentences/daily/en/e6640de835ad09fb.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "f6c3e7b9386e09bd2f3381e75ac8fac41aa44882a5fa2c96d8b4ae68d4d5f3d3",
+        "text": "find"
+      },
+      "five": {
+        "file": "audio/en/vocab-0025.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "53a4b27d418854f2c3252928cc9a60b60707717f53ea4b1f06f8594f43cba6ba",
+        "text": "five"
+      },
+      "for": {
+        "file": "audio/sentences/daily/en/10c22bcf4c768b51.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "5f790eeba56bfbc45519cedac51558349dddf9ab13dae7acac68ae6d72482c59",
+        "text": "for"
+      },
+      "four.": {
+        "file": "audio/sentences/daily/en/835b9963d7d01450.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "418eb2136543412d97540ad093e3135e41fc16b5b3ff12c5bf12a5d501daf6a8",
+        "text": "four."
+      },
+      "have": {
+        "file": "audio/sentences/daily/en/193c45b5281908d2.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "5de90c0d288063e3bc7d1d58d05c9ca1c94b9425f12f8d73d3193dc299273d56",
+        "text": "have"
+      },
+      "here?": {
+        "file": "audio/sentences/daily/en/1ac7bce0f690c0b3.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "9b948c205cf3f2002d5281368858b7351a45799a4af156d1b468a63138cd024c",
+        "text": "here?"
+      },
+      "is": {
+        "file": "audio/sentences/daily/en/fa51fd49abf67705.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "80c8678006f6633c9027e4f6ba8b4f8f296b7e015cda2e88a6a87ad281187a81",
+        "text": "is"
+      },
+      "is there,": {
+        "file": "audio/sentences/daily/en/666955e05dd6dd78.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "cbe16c98a463a55a3e2c43b210ef8a47440420fae46d50efaf7e7eafe415cd72",
+        "text": "is there,"
+      },
+      "lesson.": {
+        "file": "audio/sentences/daily/en/5f05b1efb7c5efad.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "99b0f13a506afff2568216f1826bc62c4b55a4e88ccb1fa669b5da3721f5cd00",
+        "text": "lesson."
+      },
+      "like": {
+        "file": "audio/sentences/daily/en/cab2644828bcc1f2.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "0b7bf3ab1bfd05516bc150aeb84f6d06636f4ccd05446d6aa05b39b069dfc413",
+        "text": "like"
+      },
+      "me,": {
+        "file": "audio/sentences/daily/en/46c3182cbfe71fb0.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "13fc71836a322ca4741d587ed5164341b018334668135c240755bfa596ddac5c",
+        "text": "me,"
+      },
+      "me. I": {
+        "file": "audio/sentences/daily/en/ed4abd86781d35ce.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "f37f0f50fc6f24f5b224c110d12b0a33a46b1c2a841a3024eb5e475db121e0fa",
+        "text": "me. I"
+      },
+      "meet": {
+        "file": "audio/sentences/daily/en/8ccb033c0e48b27f.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "cbe1f38605c163285ede380421401255ccb91b4ad977c8479f5313e332971f7c",
+        "text": "meet"
+      },
+      "more": {
+        "file": "audio/sentences/daily/en/187897ce0afcf20b.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "f3d3b65f860d8f78d1f53f87df0f0cf5bb162da478cfb68044e42144d8e28e0e",
+        "text": "more"
+      },
+      "my": {
+        "file": "audio/sentences/daily/en/038468518ad8122e.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "3777c45e82dae8e8be8bdcf844e4db1ef91d872e2fb2fa8b1dc36f0fa90a8e91",
+        "text": "my"
+      },
+      "name": {
+        "file": "audio/sentences/daily/en/82a3537ff0dbce7e.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "b0c0a2b37986e677feac7afad0842bcaa7c130a8c1d27178f056a61a5c49d057",
+        "text": "name"
+      },
+      "name?": {
+        "file": "audio/sentences/daily/en/215493a4228bae7e.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "fcaf0ccd63343ccc8ca3f2395260740af4dd10227c2b192af5cb65f51f6a94b1",
+        "text": "name?"
+      },
+      "need": {
+        "file": "audio/sentences/daily/en/be8dff00b0d468b2.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "7ea045541d3d2fd89301c8c633042410ae9621c3fd946ca93de2f7f0bd39a2dd",
+        "text": "need"
+      },
+      "need a": {
+        "file": "audio/sentences/daily/en/01a6279395e2c0be.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "028f35d2aaeaeeedb2794b94039cba866088dfe66dc96beb5899b6b7044d4fb6",
+        "text": "need a"
+      },
+      "on the": {
+        "file": "audio/sentences/daily/en/51baf1bef5d301e2.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "c1df9db1779f863e553546bf6bd606c6d15b347b2797c5b5635d2e7b51ed9a68",
+        "text": "on the"
+      },
+      "one": {
+        "file": "audio/en/vocab-0021.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "e33900d2adbf684e32d6cff6e83c7bb6f5238751cbe27e9f51d59426f5d68b6d",
+        "text": "one"
+      },
+      "pen?": {
+        "file": "audio/sentences/daily/en/0655baf20552671a.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "3ffb465435693fe373928c6c4b1cc279442ec69d101e328514ec4cfdb2d282de",
+        "text": "pen?"
+      },
+      "play": {
+        "file": "audio/sentences/daily/en/aba4cc9b8af82df5.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "53b432207a1cd8562d506328c565ac3289b61d4324a7ae4a399f9103ef6ca46c",
+        "text": "play"
+      },
+      "please.": {
+        "file": "audio/sentences/daily/en/042fc066a584771f.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "ca4bd01dc34691f7938b7e122ae402714b2a386c08727fa6c525bcfedf28ed9f",
+        "text": "please."
+      },
+      "right.": {
+        "file": "audio/sentences/daily/en/af5ed736db16d204.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "c9a3ba25bf6fe641014f1ae42a6ba2fa0654b0dd1f3ce5365d0e897fa198a78b",
+        "text": "right."
+      },
+      "school?": {
+        "file": "audio/sentences/daily/en/5482b59e54044169.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "c34294b6725f18ed69ce768b49b596736ba029e2f227f9386a02d52cac23861d",
+        "text": "school?"
+      },
+      "sit": {
+        "file": "audio/sentences/daily/en/584178e5e3517ddc.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "5356dfb9e0d6de0b896d9b93012bc871d459a29cd94b42dcf42903dbdbb6f666",
+        "text": "sit"
+      },
+      "slowly.": {
+        "file": "audio/sentences/daily/en/56c134492d64ef06.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "c1a3155a8640fe5a7193073a530bcc1d11747d2f32f704b70e9b1d9822cfbae2",
+        "text": "slowly."
+      },
+      "speak": {
+        "file": "audio/sentences/daily/en/21e5205f73d9edbf.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "aad3412a35fd5ea77dc0f8df8970376797b8cfd95dd18331ce21aaddf984f9d8",
+        "text": "speak"
+      },
+      "the": {
+        "file": "audio/sentences/daily/en/b9776d7ddf459c9a.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "a3cb9a45875ff3927d0e631a25ba74946e58f35985b644640f1bd6403b69969a",
+        "text": "the"
+      },
+      "to": {
+        "file": "audio/sentences/daily/en/663ea1bfffe5038f.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "b52d9f1e9970d18ba3041f25c95d4586c3d73ba34541602252ab0ff500784f68",
+        "text": "to"
+      },
+      "today?": {
+        "file": "audio/sentences/daily/en/3f985a1ae5fa6943.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "2c928bc9d347c9fde3f2b486569fcd402cc43321846b3dd28c43686bf16e3fc5",
+        "text": "today?"
+      },
+      "tomorrow": {
+        "file": "audio/en/vocab-0306.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "6690d8963a2079bb499b68d313d92ba27b8c9cb6e6fba349b11f8fd16fce393b",
+        "text": "tomorrow"
+      },
+      "understand.": {
+        "file": "audio/sentences/daily/en/40aa500397a6931e.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "fdd36d3dc9c6c40932977e07c9f8ce1216555ead745a24b55a66415fb2dad7e7",
+        "text": "understand."
+      },
+      "we": {
+        "file": "audio/sentences/daily/en/dc7c811b9561739d.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "0402b36eabe3aab5a6ab32c7604b78916289e8c2773a97d8cfdb8e220b928bbd",
+        "text": "we"
+      },
+      "you.": {
+        "file": "audio/sentences/daily/en/d7015676f4294d5a.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "8c95347fbfcba6e22343b79c302ead9a56a8f65fc797bb50371645cfe0e309b4",
+        "text": "you."
+      },
+      "your": {
+        "file": "audio/sentences/daily/en/4d040d3f6466018c.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "024ecb4cdc12de0a5866a3a5ed2a30f64ecde74c212ce6d339595d084c8b8081",
+        "text": "your"
+      }
+    },
+    "ja": {
+      "あそこです。": {
+        "file": "audio/sentences/daily/ja/51aea395b6101f9e.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "98f812d5bfce1636cfe206dfe2b146028c9acb3311cc278262e01877705d3249",
+        "text": "あそこです。"
+      },
+      "ありがとうございます。": {
+        "file": "audio/sentences/daily/ja/1749b2e403ed4869.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "a8cd7fcb6d5adce7b793c67aa9402896454a5211d18d92f0bbf963b4deb9325d",
+        "text": "ありがとうございます。"
+      },
+      "ありがとうございます。分かりました。": {
+        "file": "audio/sentences/daily/ja/56cf52a8bdfb6052.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "063114b09c3419cb9384f2419998db9f7ea1c1c37a6c12179a9293260cb6bb9e",
+        "text": "ありがとうございます。分かりました。"
+      },
+      "いいえ、結構です。牛乳は好きではありません。": {
+        "file": "audio/sentences/daily/ja/3c92bf397ba55fae.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "395d784d5cd888320420af2e1926002e326b6360091321849536ccd7a704a04c",
+        "text": "いいえ、結構です。牛乳は好きではありません。"
+      },
+      "いいですか？": {
+        "file": "audio/sentences/daily/ja/754c91db9726766d.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "00788e89b55208002b6dfce979b8b3e50c0fec48e6e03230b04c26004901c7fe",
+        "text": "いいですか？"
+      },
+      "いけません。": {
+        "file": "audio/sentences/daily/ja/e31a611fa0be35a4.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "bff995a07152a63dcd17c3a9c2ead7c94ddb7f1d76b1faa4e120b4add01faa49",
+        "text": "いけません。"
+      },
+      "お医者さんが": {
+        "file": "audio/sentences/daily/ja/5025a30dfc601b17.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "9cf886ba051cd4070020929785840d6b016b000f61263c83283280dda783e9e4",
+        "text": "お医者さんが"
+      },
+      "お名前は": {
+        "file": "audio/sentences/daily/ja/b366e8b0c072ccda.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "282c90ac994bdbdfe8f90638f576ee2115743682aa4d9fa52646158501a2e6ef",
+        "text": "お名前は"
+      },
+      "お名前は何ですか？": {
+        "file": "audio/sentences/daily/ja/2d4032d6f17c3dd6.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "d80e74aafd992d390f03447b410be34cfb3a1537c32f192ea1e28614a1c423ea",
+        "text": "お名前は何ですか？"
+      },
+      "お母さんに": {
+        "file": "audio/sentences/daily/ja/601e34f2226c1fdd.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "7e92c9525ace70f7e7be4d2b0c0bdc6710d447d8ddb3e33d61b73ee27eae1659",
+        "text": "お母さんに"
+      },
+      "お母さんに電話しないといけません。": {
+        "file": "audio/sentences/daily/ja/944cd1433de70274.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "ccaadac335c880dfea10eb3806be68d4a1db08150b66d0ba6f5e32c935bd212a",
+        "text": "お母さんに電話しないといけません。"
+      },
+      "お水をもらってもいいですか？": {
+        "file": "audio/sentences/daily/ja/045c7f7f83ae7bf2.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "a69fa2a5abb5853ea01b8d395032c50ef68e20c634807f0ba909188e3d1732b7",
+        "text": "お水をもらってもいいですか？"
+      },
+      "ここに": {
+        "file": "audio/sentences/daily/ja/4d262d2d8ce73de3.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "7ec1895b718abf2dcbcb065c68a31a44d2ccc5cacd7b404123bfccdf49b5e63d",
+        "text": "ここに"
+      },
+      "ここに座ってもいいですか？": {
+        "file": "audio/sentences/daily/ja/3132b7e1a57a069b.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "f993678eda1d035c3148f631f0270f506e3056e4881f2c864d53e3bc3111ccd7",
+        "text": "ここに座ってもいいですか？"
+      },
+      "ここに座ってもよろしいですか？": {
+        "file": "audio/sentences/daily/ja/47eacad25692748d.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "81862caa6c151fcc32855aef9944a70f7847baed02f884f4b8d40bf6a952efc6",
+        "text": "ここに座ってもよろしいですか？"
+      },
+      "こんにちは！": {
+        "file": "audio/sentences/daily/ja/4427d0b0e72940e3.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "e4833e95c325713bd234cdfdfd141d68c60269810a124c3551d1ba8378b1f1db",
+        "text": "こんにちは！"
+      },
+      "こんにちは！お名前は何ですか？": {
+        "file": "audio/sentences/daily/ja/a6db3967abe7697d.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "c2cef9747fe25c84fb6d91dd6d165434351698ed0ec179955fffcc3669526f8b",
+        "text": "こんにちは！お名前は何ですか？"
+      },
+      "こんにちは！アンナです。": {
+        "file": "audio/sentences/daily/ja/7916cd1bbe442313.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "3ce6f0a057d572cf4ab1cb15a97cd2a865944dff22d7f3558dab4d2e76097edb",
+        "text": "こんにちは！アンナです。"
+      },
+      "こんにちは！マックスです。": {
+        "file": "audio/sentences/daily/ja/be59db22f829d7df.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "eaf5765100d865580d2f4b7d413ef70de91b67ed9c930ca6be664d4d6024b3da",
+        "text": "こんにちは！マックスです。"
+      },
+      "こんにちは！一緒に遊んでもいいですか？": {
+        "file": "audio/sentences/daily/ja/cd8c24e4a94f5b27.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "67b803a4ceb71eb7918db3655500cbc4fe8525d0ced51f3f0d2a8af37a572e66",
+        "text": "こんにちは！一緒に遊んでもいいですか？"
+      },
+      "こんにちは！明日、三時に遊びましょう。": {
+        "file": "audio/sentences/daily/ja/318187c5dcb0b3c6.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "3a7d2d176bce0ab7fafa1c763552389fd4aec5e837f0b089050c0622cb328757",
+        "text": "こんにちは！明日、三時に遊びましょう。"
+      },
+      "すみません、トイレはどこですか？": {
+        "file": "audio/sentences/daily/ja/98e2e06a053deeb4.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "56810b139a63e709daea1d047c6d2537dce07095cceed3df43b360ed881d1880",
+        "text": "すみません、トイレはどこですか？"
+      },
+      "すみません、学校はどこですか？": {
+        "file": "audio/sentences/daily/ja/73c03bc1cd28f3f8.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "3c943f2a4d2212b8421e6b06c01bc7945d0d4bd57b912189751c05d429d4a1f1",
+        "text": "すみません、学校はどこですか？"
+      },
+      "ちょっと": {
+        "file": "audio/sentences/ja-35c96e698019be4d.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "0162c91f4cafc036c63bdba114bb1be681d5f826040ad2370fdda9b0653248ad",
+        "text": "ちょっと"
+      },
+      "ちょっと待ってください。": {
+        "file": "audio/sentences/daily/ja/71fbc840b2624741.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "fa1074ed4221da545e2e17ebf5cf269e6a0385298cc25991d0e1ae817214eff4",
+        "text": "ちょっと待ってください。"
+      },
+      "どこですか？": {
+        "file": "audio/sentences/daily/ja/7d5272881849dcb3.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "6c703f951a9ed5da71ac676bf29c9f472cbd77a9cb227d63357de8f4007c2153",
+        "text": "どこですか？"
+      },
+      "はい、ありがとうございます。りんごが好きです。": {
+        "file": "audio/sentences/daily/ja/ee6e682786269af4.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "f2d05ab6695797e1c63219242e4db36c8ea09a0b050a55662f1fa07da270adbf",
+        "text": "はい、ありがとうございます。りんごが好きです。"
+      },
+      "はい、もちろんです。どうぞ。": {
+        "file": "audio/sentences/daily/ja/a8a91a7d7b1aade6.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "dd7a8c836dd2ee1374bbe9cc5283b52017eef68d009b044b4bc3f688127560f4",
+        "text": "はい、もちろんです。どうぞ。"
+      },
+      "まっすぐ行って、それから左に曲がってください。": {
+        "file": "audio/sentences/daily/ja/ee4f54fbf2098702.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "5bb91a26a48df3cd9c4d7903b155f4b71e0149e9b80499edbe7b4d556f18a4c6",
+        "text": "まっすぐ行って、それから左に曲がってください。"
+      },
+      "もう一度ゆっくりお願いします。": {
+        "file": "audio/sentences/daily/ja/ec1f9eba85fcdfc1.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "b130b5e86fb0e6dd31641dfc3b78052d7fec18e1c08c4e052e908a39b611388e",
+        "text": "もう一度ゆっくりお願いします。"
+      },
+      "もちろんです。あなたの番です。": {
+        "file": "audio/sentences/daily/ja/6bc9ef58de00c86a.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "cf9e38d01a9406522cd65879d4534471bddd613d2449b3828936a2e922b3ccdc",
+        "text": "もちろんです。あなたの番です。"
+      },
+      "もっと": {
+        "file": "audio/sentences/daily/ja/77e1f59c6a7c1730.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "65c3cc26786b17704f2f59d15cf5de6a3926aef595efe13d7a3f8fd6253b8fc6",
+        "text": "もっと"
+      },
+      "もっとゆっくり話してください。": {
+        "file": "audio/sentences/daily/ja/e303b91a1aab26fe.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "c09c2fb57686603b30213371064dd9671a04e395a98fb95ff57b1d9750aac055",
+        "text": "もっとゆっくり話してください。"
+      },
+      "もらっても": {
+        "file": "audio/sentences/daily/ja/bf66419615776f19.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "53305f21d71c4b9f998e03b2f0fb49c81a5236963ab424b6cb5e0182225976a5",
+        "text": "もらっても"
+      },
+      "ゆっくり": {
+        "file": "audio/ja/vocab-0039.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "2b0a67aceebd4da5e84ade515992fa420f1759d99cb6f3f99eab33de9fb366f9",
+        "text": "ゆっくり"
+      },
+      "りんごが": {
+        "file": "audio/sentences/daily/ja/abd603d282254d4b.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "cae70c0149c9394c82636137852d7b06b4bb9d87eb881651d134ce82e74b76ff",
+        "text": "りんごが"
+      },
+      "りんごが好きです。": {
+        "file": "audio/sentences/daily/ja/55a342cc678554ce.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "17d5df720b918d7d56033d34ec8df90544080525b377799d11c65ec116bf7c20",
+        "text": "りんごが好きです。"
+      },
+      "りんごはいかがですか？": {
+        "file": "audio/sentences/daily/ja/fd84f9066a163ea6.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "87e7b7039471e5e56be042f875c6995f5bc9547cec033223ffdcaf8927c3edb7",
+        "text": "りんごはいかがですか？"
+      },
+      "りんごを": {
+        "file": "audio/sentences/daily/ja/458e3cf0838e1203.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "e4ddfffdde0c20ca89f1882b9f6a37133adefb28844e8ea00ea339b6d9615c67",
+        "text": "りんごを"
+      },
+      "りんごをいくつ持っていますか？": {
+        "file": "audio/sentences/daily/ja/93e7a90e2bd76ade.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "1b3ee48502f358ac710ad63035d31242b83bb0e1cbd48385dd201512ef0f1c9f",
+        "text": "りんごをいくつ持っていますか？"
+      },
+      "りんごをもらってもいいですか？": {
+        "file": "audio/sentences/daily/ja/80720710e564b995.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "e5abd3dbfd7b7ab1e8651537957c15d252fd687dcc756da0b43195d457cfd882",
+        "text": "りんごをもらってもいいですか？"
+      },
+      "りんごを一つお願いします。": {
+        "file": "audio/sentences/daily/ja/eb3e47f517c8d5a1.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "d2a7c249050522f71c85d8141408cc75d1c7875f2226bc42166a90a28f519448",
+        "text": "りんごを一つお願いします。"
+      },
+      "りんごを一つ持っています。": {
+        "file": "audio/sentences/daily/ja/cf8c92db1f8fb27a.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "abe30c77b18ad927ca38f9fc754201b8ba1cc23835c0b6a0293176df2b23b2b4",
+        "text": "りんごを一つ持っています。"
+      },
+      "りんごを三つ持っています。": {
+        "file": "audio/sentences/daily/ja/52daf0b95ab7bdf8.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "a6d9b082b19487c93abdecf6ef1c148f4daa312425dc678bd2a0535b4bdad325",
+        "text": "りんごを三つ持っています。"
+      },
+      "りんごを二つ持っています。": {
+        "file": "audio/sentences/daily/ja/71bb90239425bae4.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "88f205b1ec43190c28b92b8bd4626144a9bc1b4e49ae7620072791fcc44fc697",
+        "text": "りんごを二つ持っています。"
+      },
+      "りんごを五つ持っています。": {
+        "file": "audio/sentences/daily/ja/1b447e8da5b5304d.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "ad4e36622b0cd978a62eed8fc9646d9da8dbde12b651d1abbe21ddc1f43b8ee8",
+        "text": "りんごを五つ持っています。"
+      },
+      "りんごを六つ持っています。": {
+        "file": "audio/sentences/daily/ja/e00eedafced888f3.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "56d6cb4e3ab5b17b3d6c7ea6696e253c2e8fdb38ba31c666fac119250e5b15d6",
+        "text": "りんごを六つ持っています。"
+      },
+      "アンナです。ラトビアから来ました。": {
+        "file": "audio/sentences/daily/ja/dc97d52682439af1.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "be2ea941a872ff554aba917585640ecbec165e806ab96f5f15de1c214a23aa02",
+        "text": "アンナです。ラトビアから来ました。"
+      },
+      "トイレはあそこです。右側にあります。": {
+        "file": "audio/sentences/daily/ja/421f31508836b3d7.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "03142b1fcb2f838a70a5f6233cd70088622e015fe4d086c9277e7d79fefd6cef",
+        "text": "トイレはあそこです。右側にあります。"
+      },
+      "パンと": {
+        "file": "audio/sentences/daily/ja/c70fb1e73f73e71d.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "5e3f61921501e0ff8c353953e08efbdf42b0d021aa84c58bafe9f775c6aafadc",
+        "text": "パンと"
+      },
+      "パンとりんごが欲しいです。": {
+        "file": "audio/sentences/daily/ja/13f6a08b130c9e97.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "01962ba4ed21ae3578a846eb6995e8fd5ff8d03166df26b422f99a4a444868c6",
+        "text": "パンとりんごが欲しいです。"
+      },
+      "ペンは": {
+        "file": "audio/sentences/daily/ja/86a6ac65fc219652.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "3db01284de769dd3c9525bb198a0b64b486dcfaa27b0464d525477654531660d",
+        "text": "ペンは"
+      },
+      "マックスです。": {
+        "file": "audio/sentences/daily/ja/43548f9b0f06eab3.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "25f7e0e6be6c770022646380fe0b17427faae8ce04d3598d4f63140891254c83",
+        "text": "マックスです。"
+      },
+      "マックスです。ラトビアから来ました。": {
+        "file": "audio/sentences/daily/ja/8b17736dcf537827.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "3940252b1ecb99971d69cf6a5b3ca046eccc007b59ec68ce47fc36a3e5a09c95",
+        "text": "マックスです。ラトビアから来ました。"
+      },
+      "一つ": {
+        "file": "audio/sentences/daily/ja/0d6a3f1b9aaf4ade.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "a3f11adaf79573178ab24c5ba9c01c2131a9b8ef6e90e847f12b0573118efa2a",
+        "text": "一つ"
+      },
+      "五つ": {
+        "file": "audio/sentences/daily/ja/36e300667a893f2c.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "56e9249ebb631fbc8fb5ed61fe6f6c7802714f9332acce7b7f8a21eddeef2ea8",
+        "text": "五つ"
+      },
+      "今日、": {
+        "file": "audio/sentences/daily/ja/681bf0c7c70115a4.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "93e0f9e979d818b48d751b170d61563f170d52b3297f36d3c191460f824bf1a3",
+        "text": "今日、"
+      },
+      "今日、会いましょうか？": {
+        "file": "audio/sentences/daily/ja/5459a9b6f7367c92.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "726d4e61b314c1ee361ae337929dc0f9fa3ef01f5344006b52a33a0b5711e05d",
+        "text": "今日、会いましょうか？"
+      },
+      "今日、何時に会いましょうか？": {
+        "file": "audio/sentences/daily/ja/750561504e2dcefb.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "5fd7051425c9a46c42ee0e4d770e35cbf0d702c41eaf84e6f7411ac7ff56a052",
+        "text": "今日、何時に会いましょうか？"
+      },
+      "会いましょう。": {
+        "file": "audio/sentences/daily/ja/7a9f34763c5ab05e.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "79d44c2b25523d0ae8ddec900ec28ac8c1477af8006154b70288d5e04de0608a",
+        "text": "会いましょう。"
+      },
+      "会いましょうか？": {
+        "file": "audio/sentences/daily/ja/c39ddecfc1bb9246.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "795b5e8c992c47be797ebdcd4f7cde73b8e7e6db1c51ffc6381a23a80b508d0f",
+        "text": "会いましょうか？"
+      },
+      "何ですか？": {
+        "file": "audio/sentences/daily/ja/997f1e9630e47418.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "84ac2232ae095182ef911b59b1d6e6b3fdf26cee9b14ca7499fcab7c2c471227",
+        "text": "何ですか？"
+      },
+      "具合が悪いです。お母さんに電話しないといけません。": {
+        "file": "audio/sentences/daily/ja/bfa3312ac158af9b.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "7d1d7816c1ad25cc0edf1df441fa3702c02c5542242998e0162d3c2b4f35893f",
+        "text": "具合が悪いです。お母さんに電話しないといけません。"
+      },
+      "具合が悪いです。助けが必要です。": {
+        "file": "audio/sentences/daily/ja/e05bd37e455d1afe.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "6fa7078c06975cdc6621c11e2d606c79565c77eebd7a1561836ddd100cd992e5",
+        "text": "具合が悪いです。助けが必要です。"
+      },
+      "分かりました。": {
+        "file": "audio/sentences/daily/ja/1c40e26e416cd803.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "6c95e5c2bffb63c31f05c795e69fdb5a3b02b1881ea7e311d439803ba2b9eb06",
+        "text": "分かりました。"
+      },
+      "分かりますか？": {
+        "file": "audio/sentences/daily/ja/d3f4273de37a7e06.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "b34bdd5b04b2de58665a7c381b2c9256df9b08644a622d68f7fde5f8b23213e0",
+        "text": "分かりますか？"
+      },
+      "分かりません。もう一度お願いします。": {
+        "file": "audio/sentences/daily/ja/44bc67252a2f4659.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "d2a279ca1f6321d27613f5520bc820c51ab8de3661469c68480c0df9c27b23ed",
+        "text": "分かりません。もう一度お願いします。"
+      },
+      "分かりません。もっとゆっくり話してください。": {
+        "file": "audio/sentences/daily/ja/24aa1dfd323ecdd3.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "1d21cd800b784caea7db83dbd3842c7ad7a18916913ae338658daa16acc9ee61",
+        "text": "分かりません。もっとゆっくり話してください。"
+      },
+      "助けが必要です。お医者さんが必要です。": {
+        "file": "audio/sentences/daily/ja/ff35c5831c37fdd7.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "44d91514b9be7ca5b66a5488a14d402b572909d2ae1f43111ca83a7891c31e02",
+        "text": "助けが必要です。お医者さんが必要です。"
+      },
+      "助けてください。": {
+        "file": "audio/sentences/daily/ja/6fc1f2e4d8398701.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "49f355f8461690906e0996434520f28af9748cc529868fe4f493802738a36dff",
+        "text": "助けてください。"
+      },
+      "助けてください。お医者さんが必要です。": {
+        "file": "audio/sentences/daily/ja/af7e2740aa9e2c56.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "034e9c1c1e9270e931559309f9f94823f1fc49543d326bde2d4544634b56d4d2",
+        "text": "助けてください。お医者さんが必要です。"
+      },
+      "右側にあります。": {
+        "file": "audio/sentences/daily/ja/4ae5ddb788827cf7.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "8f0448d3fb81bd23cf7514695db45a585ed24d76f7e519e90c416cb825a116d3",
+        "text": "右側にあります。"
+      },
+      "四時に": {
+        "file": "audio/sentences/daily/ja/fc525f0580bd2b3e.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "d27fd35225dae41b70ebf4a3da9d03314d53d30bf2144d4c1084f09bb1132bee",
+        "text": "四時に"
+      },
+      "大丈夫ですか？": {
+        "file": "audio/sentences/dialogue/ja/4bfc48a77291ee72.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "5b23f7b323b16ab5a9abfd7beebca539f9436a86535b4f4acb723a95ec868707",
+        "text": "大丈夫ですか？"
+      },
+      "好きです。": {
+        "file": "audio/sentences/daily/ja/48a12cfade82670a.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "ef05f20e9fc65a4e2e76c3ee208f451b98d24854aad7747c7bbeeaa507298094",
+        "text": "好きです。"
+      },
+      "学校の近くで三時に会いましょう。": {
+        "file": "audio/sentences/daily/ja/fc3d5f01dde20c42.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "db4cdfaddbf28ae9a6185df45d45d316d6c966032b915ceb005c01d4e0c572d0",
+        "text": "学校の近くで三時に会いましょう。"
+      },
+      "学校の近くで四時に会いましょう。": {
+        "file": "audio/sentences/daily/ja/ea113ec625a51c4f.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "dd0714aef70609c6b56f61da791b7989e85815656b6804840c1d5382b160c853",
+        "text": "学校の近くで四時に会いましょう。"
+      },
+      "学校は": {
+        "file": "audio/sentences/daily/ja/f2deaafebb9f74cd.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "7ccffb70d448c01e3bac7d8c0b713593e13da2a9c59f56bac9a5080cb057e8e7",
+        "text": "学校は"
+      },
+      "学校はあそこです。右側にあります。": {
+        "file": "audio/sentences/daily/ja/10cabeee0bd797e6.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "8ff71de4e055990b81e257471d1e56be966231124652df3a1e2f7d38f15c9e05",
+        "text": "学校はあそこです。右側にあります。"
+      },
+      "学校はどこですか？": {
+        "file": "audio/sentences/daily/ja/df6decbb8b116d74.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "622bf4ff559678f543263dc9b120d5998464faa932e8172e1040b4572cad62e6",
+        "text": "学校はどこですか？"
+      },
+      "座っても": {
+        "file": "audio/sentences/daily/ja/6edd98e26b37814b.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "c95553ede088b2bf789b3c06a21ae50490b52a2a82ef8c6f76845f5911066d36",
+        "text": "座っても"
+      },
+      "待ってください。": {
+        "file": "audio/sentences/daily/ja/bfea0ffe67e60c0b.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "e5cbb4636735e489d675ec3dc2046c7e46e68ea9845d95e60fceddc596df2bab",
+        "text": "待ってください。"
+      },
+      "待ってください。通学かばんが見つかりません。": {
+        "file": "audio/sentences/daily/ja/54d56208644427f1.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "19bdabba3f39003f5ec278c28d64046c9fe307f8bfc8f0489cbb83fd5a28a189",
+        "text": "待ってください。通学かばんが見つかりません。"
+      },
+      "必要です。": {
+        "file": "audio/sentences/daily/ja/e50b6e6f23f506ad.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "58765a5b14d6db204e7fb0eb64ebf069fd11856a26a6d78cfd49d46fcac8e5b0",
+        "text": "必要です。"
+      },
+      "持っています。": {
+        "file": "audio/sentences/daily/ja/7ed03e857f3ade6b.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "239b5d5bcb2995a63e5e572ab4c08a8bc20094d071311cdca7bb44ae32f59fb0",
+        "text": "持っています。"
+      },
+      "授業の後で": {
+        "file": "audio/sentences/daily/ja/38f94952574ce183.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "c272be5e30c41c90bcd5455a5dc7569e37658167b38b251b7c4a9b610220b80b",
+        "text": "授業の後で"
+      },
+      "授業の後で遊びましょう。": {
+        "file": "audio/sentences/daily/ja/2b96f9561d8af4dc.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "42560c4dc19040a58c769833b1feaf92d122d334e128b7551c4e907b75f9e0a1",
+        "text": "授業の後で遊びましょう。"
+      },
+      "明日、": {
+        "file": "audio/sentences/daily/ja/ae2ea719d8832f65.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "bce66e73cb11400cc9151771f98b479125e9c6504c26139944f22824101314e2",
+        "text": "明日、"
+      },
+      "明日、何時に会いましょうか？": {
+        "file": "audio/sentences/daily/ja/72f753db0d1455af.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "da759cc887ced9787bba72adde66fb753c9e67f97a9e3f403983bb9258ee1289",
+        "text": "明日、何時に会いましょうか？"
+      },
+      "明日、四時に会いましょう。": {
+        "file": "audio/sentences/daily/ja/5fde2083cee7186d.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "ae2d01612eabaaae642358fbb097ef7b2c7f342fbc3b4887d02d3c6af6da10a4",
+        "text": "明日、四時に会いましょう。"
+      },
+      "欲しいです。": {
+        "file": "audio/sentences/daily/ja/7081b86de0cc1292.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "c02ff695f13e6b792944398af4e46ef72078430f65a2bd9ebd759385225a6974",
+        "text": "欲しいです。"
+      },
+      "牛乳はいかがですか？": {
+        "file": "audio/sentences/daily/ja/b2b2d314f8d0b4fb.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "80730646bf59d90f6b4941cba4f440f71e9e4d302664a1fbcacd6cee6fa85424",
+        "text": "牛乳はいかがですか？"
+      },
+      "私の": {
+        "file": "audio/sentences/ja-cefc4de4bd14adcb.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "20bb188c190864be0f6410f000b8c1a709fa358ecb4bad1b265e61f338991430",
+        "text": "私の"
+      },
+      "私のペンが見つかりません。": {
+        "file": "audio/sentences/daily/ja/aebdb363b503013d.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "074b438c6600b696008724b49ab6bf4e1eb7e768c38d2bbcb2a9a9ef776e01a0",
+        "text": "私のペンが見つかりません。"
+      },
+      "私のペンはどこですか？": {
+        "file": "audio/sentences/daily/ja/a98cb498ac775af3.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "6d46c3b8d4c9bf9e3ff3737d99acf61fb1786aaa1f8d212211be4981f6712722",
+        "text": "私のペンはどこですか？"
+      },
+      "私の本が": {
+        "file": "audio/sentences/daily/ja/d85d77711714c869.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "1986c46a06ba302ba8cd0c3328301b9c5f0c6309d428b7f43636f84805318ad5",
+        "text": "私の本が"
+      },
+      "私の本が見つかりません。": {
+        "file": "audio/sentences/daily/ja/b852d8a70d25475a.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "7325f8570fa94edaa707e1509661206e692a6783278bb7434e930ebd4ee5ee7a",
+        "text": "私の本が見つかりません。"
+      },
+      "私の本はどこですか？": {
+        "file": "audio/sentences/daily/ja/036e013214188818.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "0dbbea51c6c36b9c2b1fa9de3b8cca48a881643df191a26ce9e6c99f02eca609",
+        "text": "私の本はどこですか？"
+      },
+      "私の通学かばんはどこですか？": {
+        "file": "audio/sentences/daily/ja/28df54cd511462f9.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "8261dd89c1d714ac8da222c56f808436f6f6f2c9e12a31a7357a6a4499c37d14",
+        "text": "私の通学かばんはどこですか？"
+      },
+      "見つかりません。": {
+        "file": "audio/sentences/daily/ja/85be1455e12ee3bb.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "6303e4791edc619e0ed4a07778fbb84822b26160e8444b1f7411e4429c15c216",
+        "text": "見つかりません。"
+      },
+      "話してください。": {
+        "file": "audio/sentences/daily/ja/64253c464687bc65.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "12af3fb87ab7245c839ef8bcc6de6856d0a1ff3acc06abc2c8361d0a126468eb",
+        "text": "話してください。"
+      },
+      "通学かばんはここです。椅子の上にあります。": {
+        "file": "audio/sentences/daily/ja/5e80569a585575ca.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "8033e5c4a4129d2ac91f5f95b5fcde1552c380fdbade7fd03665e60e367dce76",
+        "text": "通学かばんはここです。椅子の上にあります。"
+      },
+      "遊びましょう。": {
+        "file": "audio/sentences/daily/ja/5921cba9ed22611f.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "774c60994b9c67f33c29251e6c8dc697bbaec78d7885d8fa9c352a0ddfac0872",
+        "text": "遊びましょう。"
+      },
+      "電話しないと": {
+        "file": "audio/sentences/daily/ja/9f9dabcf0befcf2f.mp3",
+        "provider": "gtts",
+        "reused": false,
+        "sha256": "2b33f7b3ddec640a34e8791b105ce9c8785832f1e55fc77d6b2789c96e3329f5",
+        "text": "電話しないと"
+      }
+    },
+    "ru": {
+      "Во сколько встретимся завтра?": {
+        "file": "audio/sentences/dialogue/ru/d43134c1b7437f82.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "48dd7b916a2cfcdfe0fc6ac7d6590c1474e6de34e27fc6591f0b32634322b36e",
+        "text": "Во сколько встретимся завтра?"
+      },
+      "Во сколько встретимся сегодня?": {
+        "file": "audio/sentences/dialogue/ru/56e41835b8710b7a.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "fc770611de592aabed8c4cf8b8caac050012bddca868cad525ff5395df053bc0",
+        "text": "Во сколько встретимся сегодня?"
+      },
+      "Встретимся": {
+        "file": "audio/sentences/ru-bdc299b5474e52bd.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "dae38ad35060099278d55d1a85efa4b2da9898027b5a2defe8d1d96a6612f7e2",
+        "text": "Встретимся"
+      },
+      "Встретимся в три у школы.": {
+        "file": "audio/sentences/dialogue/ru/582c3736de4e0cbe.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "6fd79fe8df9dfbcc587d6c7047856c095087a9e78649dfe5efb1c90907fc2277",
+        "text": "Встретимся в три у школы."
+      },
+      "Встретимся в четыре у школы.": {
+        "file": "audio/sentences/dialogue/ru/712ded6062b6d8d3.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "772689f8f3896b91c1795c46dce42666f9d21d94471739b4fa55afdf88fd184b",
+        "text": "Встретимся в четыре у школы."
+      },
+      "Встретимся завтра в четыре.": {
+        "file": "audio/sentences/dialogue/ru/692ce6e52e058708.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "47d0713a65135d455332922411800396c4714ef40d3da39320e9adba3340197a",
+        "text": "Встретимся завтра в четыре."
+      },
+      "Встретимся сегодня?": {
+        "file": "audio/sentences/dialogue/ru/07f334c918f9dad4.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "9974c1925b441aebedb4478ab0e1c066ed9a4d0eb721434fda2b79f65b61e038",
+        "text": "Встретимся сегодня?"
+      },
+      "Где": {
+        "file": "audio/sentences/ru-4a7ac81df69a39d2.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "60ad83ed21986cc64d2637da0fb25b19cac7643047e8bc5037c726c759c560c7",
+        "text": "Где"
+      },
+      "Где мой рюкзак?": {
+        "file": "audio/sentences/dialogue/ru/89f3eba8061ddbed.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "fdcd58a74f93684adb4e5c290a7368b8f3d6d5127eabc0ce165a2a4672f9bb6d",
+        "text": "Где мой рюкзак?"
+      },
+      "Где моя книга?": {
+        "file": "audio/sentences/dialogue/ru/4c73487c33b2bf22.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "171faaab099aa2e66e71540041eca77c6403dc09efc1eec625de30695496e9cf",
+        "text": "Где моя книга?"
+      },
+      "Где моя ручка?": {
+        "file": "audio/sentences/dialogue/ru/172ca8732381a8fc.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "17fe12a9e7187547f52534d59a0693904a2f1d5da8e74f52e1ca3f74121efcb4",
+        "text": "Где моя ручка?"
+      },
+      "Где школа?": {
+        "file": "audio/sentences/dialogue/ru/e31e5eb2052cb30f.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "112a285e1c6bf99ee928c30600ffc132fa1f6ce4e5c6c77222e0d7a221983176",
+        "text": "Где школа?"
+      },
+      "Говорите": {
+        "file": "audio/sentences/ru-eea270db1cc82501.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "d7a900d5dbad18a8cb6a1534b3cf5f2b414804acc68e05ea9e7826f376dc555c",
+        "text": "Говорите"
+      },
+      "Говорите медленнее, пожалуйста.": {
+        "file": "audio/sentences/dialogue/ru/778174bb06f2a665.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "c3c199b3c35eef7792b89fedc47025c82b133f5f61a89457c358bd733a81dba8",
+        "text": "Говорите медленнее, пожалуйста."
+      },
+      "Да, конечно. Вот, пожалуйста.": {
+        "file": "audio/sentences/dialogue/ru/7c66b8bcae1bb0d7.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "633e4d85b975399f2f7486f3616acf4e1320cb13b950bb7b21b8e9c19496fe0a",
+        "text": "Да, конечно. Вот, пожалуйста."
+      },
+      "Да, спасибо. Я люблю яблоки.": {
+        "file": "audio/sentences/dialogue/ru/5bd96ea684e46178.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "b89dfa31ce0281c1c3ae315294d06d3d25a3a4148f6962b8334ba0b07121b366",
+        "text": "Да, спасибо. Я люблю яблоки."
+      },
+      "Давай": {
+        "file": "audio/sentences/ru-b4bcae558b09b6ba.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "cb563d22ea9d4dec2fb6f757bcc7a9a8ab7b55f52f5e704ca366135024f27370",
+        "text": "Давай"
+      },
+      "Давай поиграем после урока.": {
+        "file": "audio/sentences/dialogue/ru/88489264e8669dd4.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "0d659b3a6a133f0731d7461e6566a83ddab7fe7eee0ecbdf4f58335d9de9fad1",
+        "text": "Давай поиграем после урока."
+      },
+      "Здравствуйте!": {
+        "file": "audio/sentences/ru-92d6a4ecc0932cf0.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "cabdd44c2f0adc436cac33e7220e8883b6a84f181b6dd95f2e3b08a5cf548096",
+        "text": "Здравствуйте!"
+      },
+      "Здравствуйте! Меня зовут Макс.": {
+        "file": "audio/sentences/dialogue/ru/9fcb6cbe834cdc26.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "e946c9053d85b4e1a67b69027c2fdd260c63de14c8d22d7fc6a4a07de9f82573",
+        "text": "Здравствуйте! Меня зовут Макс."
+      },
+      "Иди прямо, потом налево.": {
+        "file": "audio/sentences/dialogue/ru/3b20c3d54170d1d3.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "af2345975fbdf03bdf0e63a1944e276a8b3c81ac3887d245bb29850871750854",
+        "text": "Иди прямо, потом налево."
+      },
+      "Извините, где туалет?": {
+        "file": "audio/sentences/dialogue/ru/3239815806cc0359.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "d2ac995a5848b6396fdd112f0277a89eb512cce7e3bde4a2299d973c6b4160cb",
+        "text": "Извините, где туалет?"
+      },
+      "Извините, где школа?": {
+        "file": "audio/sentences/dialogue/ru/6bbbc66f056b1ac3.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "43b2b06023537cc345774792a51d93cd7a002585ef74ac45be5188c6962561c0",
+        "text": "Извините, где школа?"
+      },
+      "Как": {
+        "file": "audio/sentences/ru-09d3fd9e7c1e5da3.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "7a3c663b3144ff2a28266d2e89f6e26b8217ea97b386fcbcf0640f0326f89fe3",
+        "text": "Как"
+      },
+      "Как вас зовут?": {
+        "file": "audio/ru/focus-s08.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "bab5621f444cedfa2df27e184c6a3a3b0fde3f8c4900cdf4bdbf7f0f86775ab7",
+        "text": "Как вас зовут?"
+      },
+      "Конечно. Твоя очередь.": {
+        "file": "audio/sentences/dialogue/ru/ac3f0cf80f3dcf5a.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "3d964eece296b98d29d4f9692a6edc730abaf946ed33fdf5f574d67362b64741",
+        "text": "Конечно. Твоя очередь."
+      },
+      "Макс.": {
+        "file": "audio/sentences/ru-5f546a78ff8184c0.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "150381e59551aecdfd974e236a1ad00593253bbe9ae30793b901da5bdc8751ce",
+        "text": "Макс."
+      },
+      "Меня": {
+        "file": "audio/sentences/ru-29915e7f6c90a936.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "c3624779a0b427cee18b20d4b63c1133c475a8a4e3db5aabf9e798b6597438f2",
+        "text": "Меня"
+      },
+      "Меня зовут Анна. Я из Латвии.": {
+        "file": "audio/sentences/dialogue/ru/9ea3e94170ac59bf.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "02947227caf12009cda1ba16803ebd78e0252dcc141a5a4f5953cdaf8ce300fa",
+        "text": "Меня зовут Анна. Я из Латвии."
+      },
+      "Меня зовут Макс. Я из Латвии.": {
+        "file": "audio/sentences/dialogue/ru/1ecba6faf1fbd420.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "06ebc2c91f503e780cbd1ab0afe2bfa3c1625975e97223c7a899f455856abe55",
+        "text": "Меня зовут Макс. Я из Латвии."
+      },
+      "Мне": {
+        "file": "audio/sentences/ru-e8b6c937005abc9c.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "075eb71860d343d284a392211031b6f42e4b58a5be5b0e386914be393603b1d3",
+        "text": "Мне"
+      },
+      "Мне нужна помощь. Мне нужен врач.": {
+        "file": "audio/sentences/dialogue/ru/ce33999030f3e7f3.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "3024337b104922629ca8147fb1f0f799d74a9300a4ca54a404b5299155ca5c60",
+        "text": "Мне нужна помощь. Мне нужен врач."
+      },
+      "Мне нужно позвонить маме.": {
+        "file": "audio/sentences/dialogue/ru/4b0f50fe805c65fc.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "d640c11455b97e459f4431146ccf87bfd52e69e9c21ea551d127155784997978",
+        "text": "Мне нужно позвонить маме."
+      },
+      "Можно": {
+        "file": "audio/sentences/ru-e32fa4a3a6c85ead.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "56521cba0ee897f2d955d227f3fa38a8eb2be990184d8899ac946f1e749daaa1",
+        "text": "Можно"
+      },
+      "Можно здесь сесть, пожалуйста?": {
+        "file": "audio/sentences/dialogue/ru/4449c58e3405f228.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "274722ad39120ec4be310a618b8612092aaa3ee1c28888b4c9f997653830380e",
+        "text": "Можно здесь сесть, пожалуйста?"
+      },
+      "Можно здесь сесть?": {
+        "file": "audio/ru/focus-s27.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "d8ca0e9ac6fadcd2e3e9d6aec1fa9894e864518723a0092a4464c1e8d4f12419",
+        "text": "Можно здесь сесть?"
+      },
+      "Можно мне воды, пожалуйста?": {
+        "file": "audio/sentences/dialogue/ru/7d4304ff2056bf53.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "91350d9ced1d1754093e418d2a0437ac067778f37411a15979355983ed5cccc3",
+        "text": "Можно мне воды, пожалуйста?"
+      },
+      "Можно мне яблоко, пожалуйста?": {
+        "file": "audio/sentences/dialogue/ru/d454512d6235da4c.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "040f8a8dee2f50716f9accecb52435b8d65a2d40f7415719eba479be802dd434",
+        "text": "Можно мне яблоко, пожалуйста?"
+      },
+      "Можно мне яблоко?": {
+        "file": "audio/sentences/dialogue/ru/e462a84c952b8145.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "49d43e372e9cc1debc271d8e4781e4923853c334e55c7b2bca425bd750d9a063",
+        "text": "Можно мне яблоко?"
+      },
+      "Нет, спасибо. Я не люблю молоко.": {
+        "file": "audio/sentences/dialogue/ru/2b0d441f25e9036a.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "4228e5f8a4365f8f1d27af562e98c79d5d3f295d3f448db38bc32b32b47689d1",
+        "text": "Нет, спасибо. Я не люблю молоко."
+      },
+      "Повторите медленнее, пожалуйста.": {
+        "file": "audio/sentences/dialogue/ru/e8cd896e710c06b0.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "c58df0c38599b8d784389fb77e2763e736c81270c2dbe1a587fff01f4a821201",
+        "text": "Повторите медленнее, пожалуйста."
+      },
+      "Подожди": {
+        "file": "audio/sentences/ru-aa5542b305577c24.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "3cf65c8931dbfd170ff6ee41e07913f7a78b9eebb4662e5edf185075fc5efb53",
+        "text": "Подожди"
+      },
+      "Подожди меня, пожалуйста.": {
+        "file": "audio/sentences/dialogue/ru/63356b13a32326ee.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "6893816d3b101344004e98398656e315e4ec19111891e97b8e3b0d49e3262395",
+        "text": "Подожди меня, пожалуйста."
+      },
+      "Подожди меня, пожалуйста. Я не могу найти свой рюкзак.": {
+        "file": "audio/sentences/dialogue/ru/84e1e7d4fb1e8e98.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "ba66311de6b77398c5bcd9c4c3a33fd8bbbf07c7b553175ce89ffec5a6941616",
+        "text": "Подожди меня, пожалуйста. Я не могу найти свой рюкзак."
+      },
+      "Помогите": {
+        "file": "audio/ru/focus-s71.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "08c8c014631f7e22b112cac7c0ed6ff8df117ee0483ad79e07e637578fc92835",
+        "text": "Помогите"
+      },
+      "Помогите мне, пожалуйста. Мне нужен врач.": {
+        "file": "audio/sentences/dialogue/ru/e531add141e9fb15.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "8abf9f71d771ae23c0b4401bd5fa04fe79e1b11ff3536ab04d2eb93c88d3111a",
+        "text": "Помогите мне, пожалуйста. Мне нужен врач."
+      },
+      "Привет! Давай поиграем завтра в три.": {
+        "file": "audio/sentences/dialogue/ru/4d3ae2f20ebceda5.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "5e6dbcd09c6b86300672034d68fcf34e796810ffe90bb04be4747f3053beb4f5",
+        "text": "Привет! Давай поиграем завтра в три."
+      },
+      "Привет! Как тебя зовут?": {
+        "file": "audio/sentences/dialogue/ru/93e8aba0d6118009.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "6c59ebf26a224877170ce5894d29aece1607c1777151c0e141aeb3bd3b5bb9b4",
+        "text": "Привет! Как тебя зовут?"
+      },
+      "Привет! Меня зовут Анна.": {
+        "file": "audio/sentences/dialogue/ru/7c74055eb72341c4.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "c12197dae46b0e4388fbc6bfb521ecfa4660db316c471f19c60f24e710ab7f6c",
+        "text": "Привет! Меня зовут Анна."
+      },
+      "Привет! Можно с тобой поиграть?": {
+        "file": "audio/sentences/dialogue/ru/426526b72268431f.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "b50ad3f767510ea7e5fbf4ccf7b71ae49e05855c56ed5425d3b14888ccc1f6d4",
+        "text": "Привет! Можно с тобой поиграть?"
+      },
+      "Сколько у тебя яблок?": {
+        "file": "audio/sentences/dialogue/ru/d69aebd86676f48c.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "d02035cb6e2623d4738825fe5269368dfbd4a1abee1e6044cc65f5cc526fefc3",
+        "text": "Сколько у тебя яблок?"
+      },
+      "Спасибо.": {
+        "file": "audio/sentences/ru-d34921bc56be01bb.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "24f2ab1149bd10397a53028761a97a13aedecafd00c02b6707c5495786d9bc9a",
+        "text": "Спасибо."
+      },
+      "Спасибо. Теперь я понимаю.": {
+        "file": "audio/sentences/dialogue/ru/339cecb91e86e8a0.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "cd5404cdd45e55ac545c596104cd9b0778a49dae44fcd7b34150e22e147deb85",
+        "text": "Спасибо. Теперь я понимаю."
+      },
+      "Твой рюкзак здесь, на стуле.": {
+        "file": "audio/sentences/dialogue/ru/e4cc4b5ca9ccaf7c.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "c55fb910a67408cce81b2093a911913668b99b4094ca45a9a5a29b8ea0919198",
+        "text": "Твой рюкзак здесь, на стуле."
+      },
+      "Теперь": {
+        "file": "audio/sentences/ru-1368623371d59d01.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "d8455735e9e2507882b36a20507dd523aa312f4692c72124c7873b1e58967a8d",
+        "text": "Теперь"
+      },
+      "Туалет там, справа.": {
+        "file": "audio/sentences/dialogue/ru/d2da8f8a38561ca2.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "67abbf9121a6f001375d9b8216d31da3dbb99ecb5e50bc15db4ff9b9e432f143",
+        "text": "Туалет там, справа."
+      },
+      "Ты понимаешь?": {
+        "file": "audio/sentences/dialogue/ru/66cd268eea7348b4.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "0155ef4d9e92f1cb37dd9ff3ae4ee4324c814aba9f555edad8b7046a1749c6f3",
+        "text": "Ты понимаешь?"
+      },
+      "Ты хочешь молоко?": {
+        "file": "audio/sentences/dialogue/ru/1251df776768cf9f.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "53444190dcd1474b274f42640777a14461b6e459f5ffa79545c2f495afe990ee",
+        "text": "Ты хочешь молоко?"
+      },
+      "Ты хочешь яблоко?": {
+        "file": "audio/sentences/dialogue/ru/8af3cb4f34106763.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "981c9ecd99e5f8b133bbecc998125094465e74d3a0d8483a34e9629615a45c07",
+        "text": "Ты хочешь яблоко?"
+      },
+      "У меня": {
+        "file": "audio/sentences/ru-68886c9d71de09e5.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "a8fa8b000fcaa23b7cf31b1c8a43b8c06c96c2de1bfc2dcf1f2590b21592939f",
+        "text": "У меня"
+      },
+      "У меня два яблока.": {
+        "file": "audio/sentences/dialogue/ru/68fc7dd97db6cdee.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "7d215a83255983b571aef8e9860602a9137cc1494c1c97e0adfe621295d62dd6",
+        "text": "У меня два яблока."
+      },
+      "У меня одно яблоко.": {
+        "file": "audio/sentences/dialogue/ru/def420bbe4d3d0a3.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "861d62fb2b81b328765dd53a940f942d563a932e22434f6e8a823c75179730e6",
+        "text": "У меня одно яблоко."
+      },
+      "У меня пять яблок.": {
+        "file": "audio/sentences/dialogue/ru/2ba5ab5e398ff6c4.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "483fb88e7c616299eca0dc4d8e603a538fc9869ae0022b4a07f768e3931c6b8c",
+        "text": "У меня пять яблок."
+      },
+      "У меня три яблока.": {
+        "file": "audio/sentences/dialogue/ru/786a59521786b2af.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "7b6610fa598211873d6ea920af47eb5b934e75d71df2a5c26a0b3d2d7cdc3af1",
+        "text": "У меня три яблока."
+      },
+      "У меня шесть яблок.": {
+        "file": "audio/sentences/dialogue/ru/989c4b9cfd27c60c.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "a29d0e7966efbe79530000a9c1e6f6453153736d16ca4e27315ad7714f2d145e",
+        "text": "У меня шесть яблок."
+      },
+      "У тебя всё хорошо?": {
+        "file": "audio/sentences/dialogue/ru/494fa06592a6a577.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "7a41ecb0ddd9181b206c9a72378b8fadf836a5ec32d3db71b74e0f6b2d5c39ac",
+        "text": "У тебя всё хорошо?"
+      },
+      "Школа": {
+        "file": "audio/sentences/ru-14250cd1bef84549.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "ae25d6c90c71758364d5eb5db77b9fac4bfc5796847b25f533320f79feab5d2c",
+        "text": "Школа"
+      },
+      "Школа там, справа.": {
+        "file": "audio/sentences/dialogue/ru/b04fc134c2d97901.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "452797d7048d4c5b7861166e19c78720b3dfb848e92ebbdde27a5d00f39e91b3",
+        "text": "Школа там, справа."
+      },
+      "Я": {
+        "file": "audio/sentences/ru-52b99c2a977b538a.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "1178bff0aa7081d1d43742ca5611d2fe7d6161f186f461f29f7d41d64ffe2371",
+        "text": "Я"
+      },
+      "Я люблю яблоки.": {
+        "file": "audio/sentences/dialogue/ru/fefe69f9775e66ff.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "2310b76aecff0e1f757c0901533df46f5bbc55084b6bd7fdefe276d198903ffd",
+        "text": "Я люблю яблоки."
+      },
+      "Я не могу найти свою книгу.": {
+        "file": "audio/sentences/dialogue/ru/5b80e43a97252c67.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "e09a1bf5bc68a0e702b0777038855cb520484eca5071fe8a97a175d77e224b89",
+        "text": "Я не могу найти свою книгу."
+      },
+      "Я не могу найти свою ручку.": {
+        "file": "audio/sentences/dialogue/ru/101b6c6680212fa7.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "bf8041f85946b60eac94d649c0d813ed303f1545e391c835bc1bfcb4e206b861",
+        "text": "Я не могу найти свою ручку."
+      },
+      "Я не понимаю. Говорите медленнее, пожалуйста.": {
+        "file": "audio/sentences/dialogue/ru/6ce67e4a5b526ed3.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "10f47f3ef178ac348ff2c5d425464c221bff53c88b14380642f5743bdb7c5ab3",
+        "text": "Я не понимаю. Говорите медленнее, пожалуйста."
+      },
+      "Я не понимаю. Повторите, пожалуйста.": {
+        "file": "audio/sentences/dialogue/ru/408ad42475ae9b64.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "8db6704e6e3d2a29c56b7ddc0d88dc34418901ee3309eddb5e0e8c6367232352",
+        "text": "Я не понимаю. Повторите, пожалуйста."
+      },
+      "Я плохо себя чувствую. Мне нужна помощь.": {
+        "file": "audio/sentences/dialogue/ru/b4e4d2cd57ca63ec.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "b0d83de5d1f4455d81a3d7e7d65d5341b8a0db2a4ae0c5a494b324847b40d7ab",
+        "text": "Я плохо себя чувствую. Мне нужна помощь."
+      },
+      "Я плохо себя чувствую. Мне нужно позвонить маме.": {
+        "file": "audio/sentences/dialogue/ru/962f36b2c5a62d60.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "267f764daf480cc2433f60ec889d684ed123c189b33fbb711c71bedcf87f06bb",
+        "text": "Я плохо себя чувствую. Мне нужно позвонить маме."
+      },
+      "Я хочу хлеб и яблоко.": {
+        "file": "audio/sentences/dialogue/ru/fba290fabf6733ec.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "f96dc508e36ec8a8487b6d5ebf5b52e0cb42aab748db426f32fd1098d0b02757",
+        "text": "Я хочу хлеб и яблоко."
+      },
+      "в четыре.": {
+        "file": "audio/sentences/ru-bee8a59c4ae6c7d6.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "eb678a787758f9853f547c3897db2596e25610e9dd5a577099c486bc1c6c5a98",
+        "text": "в четыре."
+      },
+      "вас": {
+        "file": "audio/sentences/ru-39a80106a1b16e0b.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "4b800bbaba01c24b094aba059b27b18f6ab80ab89abcce3a3db5b082de0a7195",
+        "text": "вас"
+      },
+      "завтра": {
+        "file": "audio/ru/vocab-0306.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "dec9de0a094bc58939c48a1f1eecff6a8f96b1fd3e42b590f5407af11c1b8b39",
+        "text": "завтра"
+      },
+      "здесь": {
+        "file": "audio/ru/vocab-0033.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "a20c9441cd499b001bb6aa4babea98f181702f06f0d7fb7424dfd096f5a6c625",
+        "text": "здесь"
+      },
+      "зовут": {
+        "file": "audio/sentences/ru-acaf7755e1b62743.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "b1dcbf9406bd3aedf0b0a38cd270a5c3ca59b5e3cadb1db64202d15ad9a19335",
+        "text": "зовут"
+      },
+      "зовут?": {
+        "file": "audio/sentences/ru-6fe9e4778e4d36b9.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "50b5869dd89aa9bbf38cc45a080bfd119eb3e2de148c1b634e84dc011d93f3a8",
+        "text": "зовут?"
+      },
+      "и": {
+        "file": "audio/ru/vocab-0481.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "26374ff36e85b21228e5f9c2c57a92e63f34459c67bd41036289be3ac0443fa9",
+        "text": "и"
+      },
+      "люблю": {
+        "file": "audio/sentences/ru-2884459f5d9ccb0a.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "a4b3835818f633bdfcdd9ff2a18fb1fd49a1aa79a8df97ddcc2d5293c8d3188a",
+        "text": "люблю"
+      },
+      "маме.": {
+        "file": "audio/sentences/ru-fa56b4f943ce3a1a.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "1e591135b4cf284e2299c9964d90107d30b80abeb51ec32f359bf19d608165a7",
+        "text": "маме."
+      },
+      "медленнее,": {
+        "file": "audio/sentences/ru-017062d81b5bf1da.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "d4f92c1b36936fcfda01471ec19f5b5651661beb7a7e03dbdfaf8d1eb5dc1bbc",
+        "text": "медленнее,"
+      },
+      "меня,": {
+        "file": "audio/sentences/ru-ea1807997668063f.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "7c63e84f14f52c716c780f559e9813f655f923224e011a426773497b1e5b3c15",
+        "text": "меня,"
+      },
+      "мне": {
+        "file": "audio/sentences/ru-5d3be07a0aa9917d.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "643a22eb7dd26126303d8cddac0d733730a1a61023aa8d74d5e63e81dc0238eb",
+        "text": "мне"
+      },
+      "мне,": {
+        "file": "audio/sentences/ru-5a847db94ebd439c.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "4743bf0220d8f1e9aab8edc24d44b54c851bd38f3fa751cd13bb25fdb4842855",
+        "text": "мне,"
+      },
+      "моя": {
+        "file": "audio/sentences/ru-7286b88cb3f9d90c.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "069b1b77afa8e04cbd391989586d04da43cd6078651236fd445155aba889bc85",
+        "text": "моя"
+      },
+      "найти": {
+        "file": "audio/sentences/ru-be27dc4dc6b29d64.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "c6acc1c09b24253f143f2d5fd27980058a5326289ccdaa240a0b5b5dd34ceb2c",
+        "text": "найти"
+      },
+      "не могу": {
+        "file": "audio/sentences/ru-442319eb6f131050.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "79845f9e556aebcc6851e44bfbe8ef1dc9423976fb3078117f5d55eee28e03f9",
+        "text": "не могу"
+      },
+      "нужен врач.": {
+        "file": "audio/sentences/ru-177bc169182d3446.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "0b575842f71e131a0d5d7f4f303da401b4da0f9acf2299c766f16c1f771b45c8",
+        "text": "нужен врач."
+      },
+      "нужно": {
+        "file": "audio/sentences/ru-e4e89e68d82e86eb.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "b98229693f6b115714d21bc7302055f5750e4d83bc70da66901e6535f934d26d",
+        "text": "нужно"
+      },
+      "одно": {
+        "file": "audio/sentences/ru-daea981c3ace6d30.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "f1dddce12fec16b222420743088091a6cd0ac87a5fdf3dd6fbcbca03f12d8594",
+        "text": "одно"
+      },
+      "пожалуйста.": {
+        "file": "audio/sentences/ru-0828736abf18ec2d.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "9ab641fc2420fee9fe2c60e25d2c45d901b33cdff45acf2ae9a9c77521bee8fd",
+        "text": "пожалуйста."
+      },
+      "позвонить": {
+        "file": "audio/sentences/ru-c977c956a1fef81a.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "15b88df195d4d5d75713ac53892e13ac5e4118b68b6bf7059811076a6b0d7526",
+        "text": "позвонить"
+      },
+      "поиграем": {
+        "file": "audio/sentences/ru-6fce9ee5e46394a9.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "7407bc85cadafabf43b4db399db39e6072b8be79f75c7dbcd74027d8faf459a3",
+        "text": "поиграем"
+      },
+      "понимаю.": {
+        "file": "audio/sentences/ru-d463313925829b36.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "d1e65f4b9a7be9359f9c76a79f1db1c9cda159c57048516c54f7635f239386c7",
+        "text": "понимаю."
+      },
+      "после урока.": {
+        "file": "audio/sentences/ru-11f6bd2f9ca30ba6.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "a8ea7d30eb858d7ba02ff2aa83e5ca91daf2dcf252089de3e903aa67553945b0",
+        "text": "после урока."
+      },
+      "пять": {
+        "file": "audio/ru/vocab-0025.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "7324f1b43578c5fab2240806c82c52ed09273bba32be9d6d488117f33d5b86a5",
+        "text": "пять"
+      },
+      "ручка?": {
+        "file": "audio/sentences/ru-1b0525576b4a1984.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "ea4189e1e7f62e54425d8aeee04b1c47819c74d52dcd9c4a8cafe59bb6eeacf7",
+        "text": "ручка?"
+      },
+      "свою книгу.": {
+        "file": "audio/sentences/ru-1c236497d4378eab.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "115b2cea59eb949880deac80d68b4115e9a7704bb3c87da87780870e46c72e68",
+        "text": "свою книгу."
+      },
+      "сегодня?": {
+        "file": "audio/sentences/ru-73fd34fa4708a7d7.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "02296d3993596212e909a64246d0a1086466b49854786b6fe5f761fe9e93ca88",
+        "text": "сегодня?"
+      },
+      "сесть?": {
+        "file": "audio/sentences/ru-e31e35f59cbd1a20.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "5fd7db3e98ddf0b10d9a6155c81b35e802dee5e41ac63989c43d48434d1b8e54",
+        "text": "сесть?"
+      },
+      "справа.": {
+        "file": "audio/sentences/ru-5f067cb44cc46183.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "7e70b9572e0ad2f575cb8ae409375c2e152bd4bab98d10a19008cc4a9e5f81ed",
+        "text": "справа."
+      },
+      "там,": {
+        "file": "audio/sentences/ru-88c8d49a22720187.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "a44083cb721886a716d0a829351f5b6c93dd344fa1f6f77471990f43f40b5ef6",
+        "text": "там,"
+      },
+      "хлеб": {
+        "file": "audio/ru/vocab-0052.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "5cf62b5583f78ad9a2f4b069d17771e09d293134373e3135ed6b34ed3d3be706",
+        "text": "хлеб"
+      },
+      "хочу": {
+        "file": "audio/sentences/ru-ea6d22115cd083b3.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "982dc829aee1ce2ae490ff958e796e0443ec4a2e22f714bebda96203d8f53cdf",
+        "text": "хочу"
+      },
+      "школа?": {
+        "file": "audio/sentences/ru-1c0dba168a73ccac.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "e64af89185c50b456a9bbd5e2bd3b24657e5930145e85d6d753eeef20495752c",
+        "text": "школа?"
+      },
+      "я": {
+        "file": "audio/ru/vocab-0491.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "f5ec46782a7477efac1c1d3b78fdbff062e1e1c793d18b158464361133dd6afa",
+        "text": "я"
+      },
+      "яблок.": {
+        "file": "audio/sentences/ru-db0c6bb951c992b7.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "efd75f30512478608bb6d874c24970bad612fa9846dcb58ff03f715105f3af14",
+        "text": "яблок."
+      },
+      "яблоки.": {
+        "file": "audio/sentences/ru-4720ef0032ca5c94.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "7653e40c0dd553543b5f6f8fcbab85e1df10de78a162cbe4acd832ba34e25100",
+        "text": "яблоки."
+      },
+      "яблоко.": {
+        "file": "audio/sentences/ru-0262d1c3192c81ed.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "01d0bc5827860ee50397abd2f98429f5b6e96855f5ce58539ab1fe477ae14414",
+        "text": "яблоко."
+      },
+      "яблоко?": {
+        "file": "audio/sentences/ru-a169ccc910983c68.mp3",
+        "provider": "gtts",
+        "reused": true,
+        "sha256": "079a863795066414fd2f6847420c680c1a634fa1ad75884fbcbe1b2fef330a16",
+        "text": "яблоко?"
+      }
+    }
+  },
+  "schemaVersion": 1
+}

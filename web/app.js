@@ -87,10 +87,15 @@
       for (const [id, value] of Object.entries(messages.static)) $(id).textContent = value;
       if (activeCourses) {
         document.documentElement.dataset.courseTheme=$('direction').value==='en-ja'?'ja':'ru';renderTheme();
-        $('direction-caption').textContent = 'Choose a course';
+        const ru=source==='ru',copy=(en,ruText)=>ru?ruText:en;
+        $('direction-caption').textContent=copy('Choose a course','Выберите курс');
+        $('alphabet-start').textContent=copy('Learn alphabet','Учить алфавит');
+        $('mode-listening').textContent=copy('Listening','Аудирование');$('mode-writing').textContent=copy('Writing','Письмо');$('alphabet-exit').textContent=copy('Back to courses','Назад к курсам');
+        $('writing-mode').setAttribute('aria-label',copy('Practice mode','Режим занятия'));
+        for(const tile of $('course-tiles').querySelectorAll('label')){const [from,to]=tile.querySelector('input').value.split('-');tile.querySelector('span').textContent=messages.names[from].label+' → '+messages.names[to].label;}
         $('alphabet-start').hidden=false;
-        $('intro').textContent = 'Each direction uses the same 100 essential words and short phrases.';
-        $('outline-note').textContent = 'Ten short lessons in each course.';
+        $('intro').textContent=copy('The same 100 essential words and everyday phrases in every direction.','Одни и те же 100 основных слов и повседневных фраз в каждом направлении.');
+        $('outline-note').textContent=copy('Ten short lessons in each course.','Десять коротких уроков в каждом курсе.');
       }
       for (const option of $('direction').options) {
         const [from, to] = option.value.split('-');
@@ -197,10 +202,10 @@
     }
     function renderAlphabet(){
       const target=alphabet.direction.split('-')[1],pack=writingData.targets[target],id=pack.alphabetOrder[alphabet.index],entry=pack.alphabetEntries[id];
-      if(!entry){setup();$('alphabet-status').hidden=false;$('alphabet-status').textContent='Alphabet completed.';return;}
+      if(!entry){setup();$('alphabet-status').hidden=false;$('alphabet-status').textContent=$('direction').value.startsWith('ru-')?'Алфавит пройден.':'Alphabet completed.';return;}
       const q={alphabet:true,direction:alphabet.direction,target,source:alphabet.direction.split('-')[0],promptId:id,revision:alphabet.index,correctId:id,text:entry.groups[0][1],reading:entry.groups[0][1],options:[{id,text:entry.text}]};
       $('writing-mode').hidden=false;$('mode-listening').hidden=true;$('mode-writing').hidden=true;$('alphabet-exit').hidden=false;$('writing-panel').hidden=false;document.body.classList.add('writing-active');
-      if(!writing.show(q,{alphabetCount:pack.alphabetOrder.length,promptIndex:alphabet.index})){setup();$('alphabet-status').hidden=false;$('alphabet-status').textContent='Alphabet unavailable.';}
+      if(!writing.show(q,{alphabetCount:pack.alphabetOrder.length,promptIndex:alphabet.index})){setup();$('alphabet-status').hidden=false;$('alphabet-status').textContent=$('direction').value.startsWith('ru-')?'Алфавит недоступен.':'Alphabet unavailable.';}
     }
     function beginAlphabet(){
       const direction=$('direction').value;if(!writing?.available(direction))return;

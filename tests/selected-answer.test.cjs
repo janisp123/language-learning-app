@@ -20,7 +20,7 @@ test('correct submissions play fully in every course/direction and wait one addi
   });
   await page.goto('http://127.0.0.1:'+server.address().port);
   const directions=await page.locator('#direction option').evaluateAll(es=>es.map(e=>e.value));
-  assert.deepEqual(directions,['en-ru','en-ja']);
+  assert.deepEqual(directions,['en-ru','en-ja','ru-en']);
   for(const direction of directions){
    const selection='basic';await page.locator('#course-tile-'+direction).check();await page.click('#start');
    const result=await page.evaluate(({direction,selection})=>{

@@ -25,7 +25,8 @@
     const data = document.getElementById('sentence-data')?.textContent;
     if (!data || !dialog?.showModal) return null;
     const packs = JSON.parse(data);
-    let lang, units, unit, step, voiceLine, tileGeneration=0;
+    let lang, source, units, unit, step, voiceLine, tileGeneration=0;
+    const copy=(en,ru)=>source==='ru'?ru:en;
     const node = (tag, text, cls) => {
       const el = document.createElement(tag);
       if (text) el.textContent = text;
@@ -49,7 +50,7 @@
     function pattern() {
       const tip = node('p', '', 'speech-tip');
       // Mark target-language examples even inside English guidance.
-      const targetScript = lang === 'ja' ? /([ぁ-んァ-ヺー一-龯々]+)/u : /([а-яё]+(?: [а-яё]+)*)/iu;
+      const targetScript = lang === 'en' ? /([A-Za-z][A-Za-z'… ]*)/u : lang === 'ja' ? /([ぁ-んァ-ヺー一-龯々]+)/u : /([а-яё]+(?: [а-яё]+)*)/iu;
       units[unit].tip.split(targetScript).forEach((part, index) => {
         tip.append(index % 2 ? target('strong', part) : part);
       });
@@ -68,14 +69,14 @@
       if (!playTile) return;
       stop();
       const ticket=tileGeneration;
-      const unavailable=()=>{if(ticket===tileGeneration) $('status').textContent='Recording unavailable. You can still build the sentence.';};
+      const unavailable=()=>{if(ticket===tileGeneration) $('status').textContent=copy('Recording unavailable. You can still build the sentence.','Запись недоступна. Вы всё равно можете собрать фразу.');};
       Promise.resolve(playTile(lang,value,unavailable)).then(result=>{if(result===false) unavailable();},unavailable);
     }
     function listen(line) {
       stop();
       if(playLine){
         const ticket=tileGeneration;
-        const unavailable=()=>{if(ticket===tileGeneration){$('status').textContent='Recording unavailable. Tap Listen to retry.';$('status').scrollIntoView({block:'nearest'});}};
+        const unavailable=()=>{if(ticket===tileGeneration){$('status').textContent=copy('Recording unavailable. Tap Listen to retry.','Запись недоступна. Нажмите «Слушать», чтобы повторить.');$('status').scrollIntoView({block:'nearest'});}};
         Promise.resolve(playLine(lang,line,unavailable)).then(result=>{if(result===false)unavailable();},unavailable);
         return;
       }
@@ -105,8 +106,8 @@
       const box = node('div', '', 'speech-model');
       box.append(target('strong', text));
       if (item[3]&&item[3]!==text) box.append(target('span', item[3], 'speech-reading'));
-      const play = button('Listen', () => listen(original));
-      play.setAttribute('aria-label', 'Listen to “' + item[0] + '” on this device');
+      const play = button(copy('Listen','Слушать'), () => listen(original));
+      play.setAttribute('aria-label', copy('Listen to','Прослушать')+' “'+item[0]+'”');
       box.append(play);
       return box;
     }
@@ -126,14 +127,14 @@
       scene.replaceChildren();
       const items = units[unit].items;
       const title = node('h3', [
-        'Read both parts aloud', 'Build a sentence · 1 of 2', 'Build a sentence · 2 of 2',
-        'Say it from memory · 1 of 2', 'Say it from memory · 2 of 2', 'Make it your own'
+        copy('Read both parts aloud','Прочитайте обе реплики вслух'), copy('Build a sentence · 1 of 2','Соберите фразу · 1 из 2'), copy('Build a sentence · 2 of 2','Соберите фразу · 2 из 2'),
+        copy('Say it from memory · 1 of 2','Скажите по памяти · 1 из 2'), copy('Say it from memory · 2 of 2','Скажите по памяти · 2 из 2'), copy('Make it your own','Попробуйте сами')
       ][step], 'eyebrow');
       title.tabIndex = -1;
       scene.append(title);
       if (step === 0) {
         scene.append(line(items[0]), line(items[1]), pattern(),
-          button('Build a sentence', () => showStep(1), 'primary'));
+          button(copy('Build a sentence','Собрать фразу'), () => showStep(1), 'primary'));
       } else if (step < 5) {
         const item = items[step + 1];
         const prompt = node('div', '', 'speech-prompt');
@@ -142,13 +143,13 @@
         if (step < 3) build(item);
         else recall(item);
       } else {
-        scene.append(node('p', 'Say both parts of the conversation without looking back.'),
+        scene.append(node('p', copy('Say both parts of the conversation without looking back.','Скажите обе реплики диалога, не подсматривая.')),
           node('p', items[0][0], 'speech-line'), node('p', items[1][0], 'speech-line'),
-          node('p', units[unit].challenge || 'Change the time, the place or one other detail. Say both lines again.', 'speech-tip'));
-        const again = button('Practise again', () => showStep(0));
+          node('p', units[unit].challenge || copy('Change the time, the place or one other detail. Say both lines again.','Измените время, место или другую деталь. Повторите обе реплики.'), 'speech-tip'));
+        const again = button(copy('Practise again','Повторить'), () => showStep(0));
         const forward = unit + 1 < units.length
-          ? button('Next conversation', () => choose(unit + 1), 'primary')
-          : button('Finish practice', () => dialog.close(), 'primary');
+          ? button(copy('Next conversation','Следующий диалог'), () => choose(unit + 1), 'primary')
+          : button(copy('Finish practice','Завершить занятие'), () => dialog.close(), 'primary');
         scene.append(actions(again, forward));
       }
       title.focus({preventScroll:true});
@@ -157,23 +158,23 @@
     function solution(item, attempt, shownAttempt=attempt) {
       const answer = node('section', '', 'speech-solution');
       const matched = attempt === join(pieces(item));
-      const heading = node('h3', matched ? 'That matches. Say it aloud.' : 'One way to say it');
+      const heading = node('h3', matched ? copy('That matches. Say it aloud.','Совпало. Произнесите вслух.') : copy('One way to say it','Один из вариантов'));
       heading.tabIndex = -1;
       if (attempt && !matched) {
-        answer.append(node('p', 'Your line', 'small'), target('p', shownAttempt, 'speech-attempt'));
+        answer.append(node('p', copy('Your line','Ваша фраза'), 'small'), target('p', shownAttempt, 'speech-attempt'));
       }
       answer.append(heading, model(item), pattern(),
-        actions(button('Try again', () => showStep(step)), button(step === 4 ? 'Use it in a conversation' : 'Next line', () => showStep(step + 1), 'primary')));
+        actions(button(copy('Try again','Попробовать снова'), () => showStep(step)), button(step === 4 ? copy('Use it in a conversation','Использовать в диалоге') : copy('Next line','Следующая фраза'), () => showStep(step + 1), 'primary')));
       scene.append(answer);
       (answer.querySelector('.speech-attempt') || heading).scrollIntoView({block:'center'});
       heading.focus({preventScroll:true});
     }
     function recall(item) {
-      scene.append(node('p', 'Say the whole line aloud before you look. Compare your words with the example. Your voice is never recorded.'));
+      scene.append(node('p', copy('Say the whole line aloud before you look. Compare your words with the example. Your voice is never recorded.','Произнесите фразу вслух, не подсматривая. Сравните с примером. Ваш голос не записывается.')));
       const hint = target('p', '', 'speech-hint');
       hint.setAttribute('role', 'status');
-      const row = actions(button('First words', () => { hint.textContent = shownPieces(item)[0] + ' …'; }),
-        button('Show example', () => { row.remove(); hint.remove(); solution(item); }, 'primary'));
+      const row = actions(button(copy('First words','Первые слова'), () => { hint.textContent = shownPieces(item)[0] + ' …'; }),
+        button(copy('Show example','Показать пример'), () => { row.remove(); hint.remove(); solution(item); }, 'primary'));
       scene.append(hint, row);
     }
     function build(item) {
@@ -190,23 +191,23 @@
       const hint = node('p', '', 'speech-hint');
       hint.setAttribute('role', 'status');
       const words = () => order.map(i => pool[i]);
-      const undo = button('Undo', () => {
+      const undo = button(copy('Undo','Отменить'), () => {
         stop();
         const tile = tray.children[order.pop()];
         update();
         tile.focus();
       });
-      const check = button('Compare', () => {
+      const check = button(copy('Compare','Сравнить'), () => {
         stop();
         board.remove();
         solution(item, join(words()),join(words().map(display)));
       }, 'primary');
-      const help = button('Hint', () => {
+      const help = button(copy('Hint','Подсказка'), () => {
         const attempt = words();
         const i = answer.findIndex((value, index) => value !== attempt[index]);
-        if (i < 0) hint.textContent = 'Ready to compare.';
+        if (i < 0) hint.textContent = copy('Ready to compare.','Можно сравнить.');
         else {
-          hint.textContent = 'For this pattern, piece ' + (i + 1) + ' is ';
+          hint.textContent = copy('For this pattern, piece ','В этом примере часть ')+(i+1)+copy(' is ',' — ');
           hint.append(target('strong', display(answer[i])));
         }
       });
@@ -228,7 +229,7 @@
         tray.append(tile);
       }
       update();
-      board.append(node('p', 'Choose ' + answer.length + ' pieces in order, then say your line aloud.'), assembled, tray, hint, actions(undo, help, check));
+      board.append(node('p', copy('Choose ','Выберите ')+answer.length+copy(' pieces in order, then say your line aloud.',' частей по порядку, затем произнесите фразу вслух.')), assembled, tray, hint, actions(undo, help, check));
       scene.append(board);
     }
     function choose(index) {
@@ -259,14 +260,15 @@
       units = pack?.audience === audience ? pack.units : null;
       $('start').hidden = !units;
       if (!units) return;
-      lang = pair.split('-')[1];
-      $('title').textContent = lang === 'ja' ? 'Japanese in anime' : 'Everyday Russian';
-      $('start').textContent = lang === 'ja' ? 'Practise anime dialogue' : 'Build Russian sentences';
+      [source,lang]=pair.split('-');dialog.lang=source;
+      $('close').textContent=copy('Close','Закрыть');dialog.querySelector('label[for="speak-unit-list"]').textContent=copy('Practise a conversation','Выберите диалог');
+      if(audience==='basic'){$('title').textContent=lang==='ja'?'Everyday Japanese':lang==='ru'?'Everyday Russian':'Повседневный английский';$('start').textContent=copy('Practise everyday sentences','Практика повседневных фраз');}
+      else {$('title').textContent = lang === 'ja' ? 'Japanese in anime' : 'Everyday Russian';$('start').textContent = lang === 'ja' ? 'Practise anime dialogue' : 'Build Russian sentences';}
     }
     function offer(index, complete) {
       if (!units || !units[index]) return;
       const el = $(complete ? 'end' : 'unit');
-      el.textContent = 'Speak · ' + units[index].title;
+      el.textContent = copy('Speak · ','Диалог · ')+units[index].title;
       el.onclick = () => open(index);
       el.hidden = false;
       // Enlarging the sticky banner can cover a question that already had focus.

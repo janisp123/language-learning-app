@@ -9,8 +9,7 @@ from focused_loader import load_focused_content
 
 from active_courses import ACTIVE_COURSES, project_active
 from writing_loader import load_writing
-from hiragana import project_dialogues
-from sentence_audio import add_sentence_audio, add_dialogue_audio
+from daily_sentences import project_daily, add_daily_audio
 
 def load_sentences(root: Path, focused):
     """Keep the speaking activities separate from scored questions and recording IDs."""
@@ -51,10 +50,14 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
         course,focused,required=project_active(course,focused)
         audio=load_active_course_audio(root,course,focused,required,source_for_clip=source_for_clip)
         active=ACTIVE_COURSES;default_direction=next(iter(active))
-        locales={'en':locales['en']}
+        locales={l:locales[l] for l in dict.fromkeys(d.split('-')[0] for d in active)}
         titles=['Family & basics','People & school','Questions & actions','Instructions','Needs','Everyday things','Greetings','Questions & directions','Time & numbers','More essentials']
         locales['en']['static']['course-basic']='Basic 100'
-        locales['en']['static']['badge']='Basic 100 · 0.6.2'
+        locales['en']['static']['badge']='Basic 100 · 0.7.0'
+        locales['ru']['static']['course-basic']='Базовые 100'
+        locales['ru']['static']['badge']='Базовые 100 · 0.7.0'
+        ru_titles=['Семья и основы','Люди и школа','Вопросы и действия','Указания','Потребности','Повседневные вещи','Приветствия','Вопросы и дорога','Время и числа','Другие основы']
+        locales['ru']['focusedLessons'].update({f'basic100-{i+1:02d}':title for i,title in enumerate(ru_titles)})
         locales['en']['focusedLessons'].update({f'basic100-{i+1:02d}':title for i,title in enumerate(titles)})
     default_source = default_direction.split('-')[0]
     default_ui = locales[default_source]
@@ -95,11 +98,8 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
     html = html.replace('<!--UI-->', ui_data)
     sentence_packs = load_sentences(root, archive_focused)
     if not archive_review:
-        for pack in sentence_packs.values():pack["audience"]="basic"
-    if not archive_review:
-        add_sentence_audio(root, sentence_packs, audio, source_for_clip=source_for_clip)
-        add_dialogue_audio(root, sentence_packs, audio, source_for_clip=source_for_clip)
-        project_dialogues(root,sentence_packs)
+        sentence_packs=project_daily(root,sentence_packs)
+        add_daily_audio(root,sentence_packs,audio,source_for_clip=source_for_clip)
     practice = json.dumps(sentence_packs, ensure_ascii=False, separators=(',', ':'))
     html = html.replace('<!--SENTENCES-->', practice.replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026'))
     module = (root/'web/sentences.js').read_text(encoding='utf-8')
