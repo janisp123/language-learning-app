@@ -70,8 +70,11 @@ def load_all_course_audio(root:Path, legacy_course:dict, focused_data:dict, *, s
 def load_active_course_audio(root, course, focused, required, *, source_for_clip=None):
     manifest=read_module(root/'content','basic100/audio.json')
     require(manifest.get('contentVersion')==focused['contentVersion'],'stale Basic audio revision')
-    require(set(required)<=set(manifest['clips']) and all(set(manifest['clips'][l])==ids for l,ids in required.items()),'Basic audio coverage differs')
-    manifest={**manifest,'clips':{l:manifest['clips'][l] for l in required}}
+    extra=read_module(root/'content','basic100/extra-audio.json');require(extra.get('schemaVersion')==1 and extra.get('contentVersion')==focused['contentVersion'],'stale extra audio revision')
+    extra_ids={p['id'] for p in read_module(root/'content','basic100/extras.json')['rows']}
+    require(set(required)<=set(manifest['clips']) and set(extra['clips'])==set(required) and all(set(manifest['clips'][l])==ids-extra_ids and set(extra['clips'][l])==extra_ids for l,ids in required.items()),'Basic/extra audio coverage differs')
+    require(all(e.get('provider')=='gtts' for clips in extra['clips'].values() for e in clips.values()),'extra pronunciation must use the active Google source')
+    manifest={**manifest,'clips':{l:{**manifest['clips'][l],**extra['clips'][l]} for l in required}}
     bank={**course,'contentVersion':focused['contentVersion']}
     result=load_audio(root,bank,{**manifest,'directions':course['directions']},source_for_clip=source_for_clip)
     result['ui']={l:result['ui'][l] for l in dict.fromkeys(d.split('-')[0] for d in course['directions'])}

@@ -12,6 +12,7 @@ from pathlib import Path
 
 from build_browser import load_sentences
 from active_courses import ACTIVE_COURSES,project_active
+from daily_sentences import project_daily
 from content_loader import load_content, require, unique_object
 from focused_loader import load_focused_content
 
@@ -42,7 +43,7 @@ def project(course, focused):
                         key, others = q["correctAnswerId"], q["distractorIds"]
                     else:
                         key = q.get("conceptId") or q["conceptByDirection"][direction]
-                        others = q["distractorIdsByDirection"][direction]
+                        others = q.get("distractorIds") or q["distractorIdsByDirection"][direction]
                     choices = [[i, bank[i][target]] for i in [key, *others]]
                     rows.append([direction, preset, lesson["id"], q["id"], bank[key][source], choices])
     return bank, rows
@@ -69,7 +70,7 @@ def indexes(rows):
 
 
 def check_audio(bank,required=None):
-    manifests = [read(ROOT/"content/audio/manifest.json"), read(ROOT/"content/focused/audio.json")]
+    manifests = [read(ROOT/"content/audio/manifest.json"), read(ROOT/"content/focused/audio.json")] if required is None else [read(ROOT/"content/basic100/audio.json"),read(ROOT/"content/basic100/extra-audio.json")]
     files = set()
     for lang in required if required is not None else ("lv", "ru", "en", "ja"):
         clips = {i: c for m in manifests for i, c in m["clips"][lang].items()}
@@ -145,8 +146,9 @@ def audit(prior=None, readings=None, *, include_rows=False, archive_review=False
     if not archive_review:
         require(prior is None and readings is None,'historical comparison requires explicit --archive-review')
         active,pack,required=project_active(course,focused)
-        bank={p['id']:p for p in active['phrases']+pack['extensions']}
-        rows=[row for row in rows if ACTIVE_COURSES.get(row[0])==row[1]]
+        bank,rows=project(active,pack)
+        rows=[row for row in rows if row[0] in ACTIVE_COURSES and row[1] in ("basic","extras")]
+        speaking=project_daily(ROOT,speaking)
     by_key, usage, repeated, competing = indexes(rows)
     summary = {
         "catalog": len(bank), "questions": len({k[2] for k in by_key}),
@@ -157,7 +159,7 @@ def audit(prior=None, readings=None, *, include_rows=False, archive_review=False
         "multipleAnswersAcrossQuestions": repeated, "competingInSameQuestion": competing,
         "speaking": {pair: {"preset": p["audience"], "units": len(p["units"]),
                             "lines": sum(len(u["items"]) for u in p["units"]),
-                            "readings": sum(len(i) == 4 for u in p["units"] for i in u["items"])}
+                            "readings": sum(len(i) >= 4 for u in p["units"] for i in u["items"])}
                      for pair, p in speaking.items()},
     }
     if prior:
