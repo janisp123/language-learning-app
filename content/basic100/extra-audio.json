@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "basic100-2026-12-31-family",
+  "clips": {
+    "en": {
+      "basic100-extra-price": {
+        "text": "How much?",
+        "provider": "gtts",
+        "file": "audio/basic100/extra/en/basic100-extra-price.mp3",
+        "sha256": "19847c11fe49a0c258ced5bb4f82d9abb09dd00a3487333a7da7e24003a90824",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+      },
+      "vocab-0264": {
+        "text": "not now",
+        "provider": "gtts",
+        "file": "audio/basic100/extra/en/vocab-0264.mp3",
+        "sha256": "c673b6290d942efcd01872ea144649530647b6f11d753afeb2efaac94d848c70",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+      },
+      "basic100-extra-maybe-later": {
+        "text": "Sorry, maybe later.",
+        "provider": "gtts",
+        "file": "audio/basic100/extra/en/basic100-extra-maybe-later.mp3",
+        "sha256": "95d00d6c7a90e2c3bdd2b0e1b6dfce361e166a50f77793c6d26b2c2b3b87b159",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+      },
+      "vocab-0461": {
+        "file": "audio/en/vocab-0461.mp3",
+        "sha256": "68fef55907277d762a9adca00df1c46aed8ab683ad83006af981cf089a7cc808",
+        "text": "good",
+        "provider": "gtts"
+      },
+      "vocab-0462": {
+        "file": "audio/en/vocab-0462.mp3",
+        "sha256": "b7712cfad2b54334b1c11ef42e8b3c865f98b4328ed1875c075e3688ab434d9d",
+        "text": "bad",
+        "provider": "gtts"
+      }
+    },
+    "ru": {
+      "basic100-extra-price": {
+        "text": "Сколько?",
+        "provider": "gtts",
+        "file": "audio/basic100/extra/ru/basic100-extra-price.mp3",
+        "sha256": "9902c6d8bf1b0033bc92c684b8abfbba9488d1465125b4c158d8d4d03cda6157",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+      },
+      "vocab-0264": {
+        "file": "audio/ru/vocab-0264.mp3",
+        "sha256": "f8001349de175f009e56a8617a2a030d41778d5e2831e76182d4812fb1926690",
+        "text": "не сейчас",
+        "provider": "gtts"
+      },
+      "basic100-extra-maybe-later": {
+        "text": "Извините, может, позже.",
+        "provider": "gtts",
+        "file": "audio/basic100/extra/ru/basic100-extra-maybe-later.mp3",
+        "sha256": "9a12b4e5179d7dac250e1df667f0c637af09cd92ece27eb9ac49136a27f4cb71",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+      },
+      "vocab-0461": {
+        "file": "audio/ru/vocab-0461.mp3",
+        "sha256": "d6b1defc6bc092814aaa51fa174490848d1e1d27be18e7b3e33adee0d9293f5f",
+        "text": "хороший",
+        "provider": "gtts"
+      },
+      "vocab-0462": {
+        "file": "audio/ru/vocab-0462.mp3",
+        "sha256": "3c3acfcfb3e20efc80a94fc36b6041e5ca815f09297dbc821c9a15ad2d5bf0b2",
+        "text": "плохой",
+        "provider": "gtts"
+      }
+    },
+    "ja": {
+      "basic100-extra-price": {
+        "text": "いくらですか？",
+        "provider": "gtts",
+        "file": "audio/basic100/extra/ja/basic100-extra-price.mp3",
+        "sha256": "b9518fef33b9954fb2ee3b4460996cc6e58b85f222f0085c750309300c4c9568",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+      },
+      "vocab-0264": {
+        "file": "audio/ja/vocab-0264.mp3",
+        "sha256": "a7a31ae74ca6e1f661732dd42459f731074d73d21236861005fc2bcb43ad6200",
+        "text": "今はだめ",
+        "provider": "gtts"
+      },
+      "basic100-extra-maybe-later": {
+        "text": "すみません、また後で。",
+        "provider": "gtts",
+        "file": "audio/basic100/extra/ja/basic100-extra-maybe-later.mp3",
+        "sha256": "3da3c8711cebc386e57852c0f3e892ee2bc03d66c0ec39e28638b34ef64ebd90",
+        "source": "Google Translate speech (gTTS-compatible; owner-selected personal noncommercial learning use)"
+      },
+      "vocab-0461": {
+        "file": "audio/ja/vocab-0461.mp3",
+        "sha256": "16e8c445609a03344419d559cf4f5942fd56fbb12ef96a3c14ae85c799d0e31a",
+        "text": "良い",
+        "provider": "gtts"
+      },
+      "vocab-0462": {
+        "file": "audio/ja/vocab-0462.mp3",
+        "sha256": "3d2bf8031afca5fba7a6537c9008e2fc3d100dc878499cbde42b9010428c1189",
+        "text": "悪い",
+        "provider": "gtts"
+      }
+    }
+  }
+}

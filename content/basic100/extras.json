@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "rows": [
+    {"id":"basic100-extra-price","en":"How much?","ru":"Сколько?","ja":"いくらですか？","jaGroups":[["い","い"],["く","く"],["ら","ら"],["で","で"],["す","す"],["か","か"]]},
+    {"id":"vocab-0264","en":"not now","ru":"не сейчас","ja":"今はだめ","jaGroups":[["今","いま"],["は","わ"],["だ","だ"],["め","め"]]},
+    {"id":"basic100-extra-maybe-later","en":"Sorry, maybe later.","ru":"Извините, может, позже.","ja":"すみません、また後で。","jaGroups":[["す","す"],["み","み"],["ま","ま"],["せ","せ"],["ん","ん"],["ま","ま"],["た","た"],["後","あと"],["で","で"]]},
+    {"id":"vocab-0461","en":"good","ru":"хороший","ja":"良い","jaGroups":[["良","よ"],["い","い"]]},
+    {"id":"vocab-0462","en":"bad","ru":"плохой","ja":"悪い","jaGroups":[["悪","わる"],["い","い"]]}
+  ],
+  "order": ["basic100-extra-price","vocab-0264","basic100-extra-maybe-later","vocab-0003","vocab-0461","vocab-0462","vocab-0036","vocab-0005","vocab-0035","focus-a11"],
+  "related": [["basic100-extra-price","focus-a11"],["basic100-extra-maybe-later","vocab-0264","vocab-0036","vocab-0005"]]
+}

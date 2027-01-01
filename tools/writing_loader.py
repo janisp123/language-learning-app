@@ -15,7 +15,10 @@ def load_target(root,bank,lang,names,source_for_clip=None):
         require(addition['schemaVersion']==1 and addition['viewBox']==109 and not set(stroke_data['glyphs'])&set(addition['glyphs']),'invalid stroke additions')
         glyphs={**stroke_data['glyphs'],**addition['glyphs']};attribution={**stroke_data['attribution'],'modifications':stroke_data['attribution']['modifications']+' '+addition['attribution']['modifications']}
     require(reading_data.get('schemaVersion')==stroke_data.get('schemaVersion')==1 and stroke_data.get('viewBox')==109,'invalid writing data schema')
-    entries=reading_data['entries'];require(set(entries)==set(bank) and len(entries)==100,'writing must cover exact Basic100')
+    entries=reading_data['entries'];require(len(entries)==100 and set(entries)<=set(bank),'writing must preserve exact Basic100')
+    extra=read('basic100/extras.json');extra_rows={p['id']:p for p in extra['rows']}
+    require(set(bank)-set(entries)==set(extra_rows),'writing coverage differs from extras')
+    entries={**entries,**{ident:{'text':row[lang],'groups':row['jaGroups'] if lang=='ja' else [[c,names[lang][c.lower()]] for c in writable(row[lang])]} for ident,row in extra_rows.items()}}
     letters=ALPHABETS[lang];alphabet=[]
     if lang=='ja':alphabet=[(c,'お' if c=='を' else c) for c in letters]
     else:alphabet=[(form,names[lang][c]) for c in letters for form in (c.upper(),c)]

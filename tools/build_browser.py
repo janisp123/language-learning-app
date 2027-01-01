@@ -53,9 +53,11 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
         locales={l:locales[l] for l in dict.fromkeys(d.split('-')[0] for d in active)}
         titles=['Family & basics','People & school','Questions & actions','Instructions','Needs','Everyday things','Greetings','Questions & directions','Time & numbers','More essentials']
         locales['en']['static']['course-basic']='Basic 100'
-        locales['en']['static']['badge']='Basic 100 · 0.7.0'
+        locales['en']['static']['badge']='Basic 100 · 0.7.1'
         locales['ru']['static']['course-basic']='Базовые 100'
-        locales['ru']['static']['badge']='Базовые 100 · 0.7.0'
+        locales['ru']['static']['badge']='Базовые 100 · 0.7.1'
+        locales['en']['focusedLessons']['extra-daily-phrases']='Extra daily phrases'
+        locales['ru']['focusedLessons']['extra-daily-phrases']='Дополнительные фразы на каждый день'
         ru_titles=['Семья и основы','Люди и школа','Вопросы и действия','Указания','Потребности','Повседневные вещи','Приветствия','Вопросы и дорога','Время и числа','Другие основы']
         locales['ru']['focusedLessons'].update({f'basic100-{i+1:02d}':title for i,title in enumerate(ru_titles)})
         locales['en']['focusedLessons'].update({f'basic100-{i+1:02d}':title for i,title in enumerate(titles)})
@@ -72,7 +74,7 @@ def build(root: Path, output: Path, *, source_for_clip=None, archive_review=Fals
     engine = (root / 'core/engine.js').read_text(encoding='utf-8')
     app = (root / 'web/app.js').read_text(encoding='utf-8')
     data = json.dumps(course, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
-    html = template.replace('<!--BASIC-OPTION-->', '<option id="course-basic" value="basic">Basic 100</option>' if active else '').replace('<!--STYLE-->', '<style>\n' + css + '\n</style>')
+    html = template.replace('<!--BASIC-OPTION-->', '<option id="course-basic" value="basic">Basic 100</option><option id="course-extras" value="extras">Extra daily phrases</option>' if active else '').replace('<!--STYLE-->', '<style>\n' + css + '\n</style>')
     for key, value in default_ui['static'].items():
         html = html.replace('<!--TEXT:' + key + '-->', escape(value))
     html = html.replace('<!--APP-VERSION-->', escape(json.loads((root/'package.json').read_text())['version']))

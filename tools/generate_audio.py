@@ -17,15 +17,17 @@ def generate(root, language, ident):
     legacy, _ = load_content(root)
     course, focused, required = project_active(legacy, load_focused_content(root, legacy), root=root)
     require(ident in required.get(language,set()), 'inactive course clip is archived; no update authorized')
-    manifest_path = root/'content/basic100/audio.json'
-    manifest = read_module(root/'content', 'basic100/audio.json')
+    extra_ids={p['id'] for p in read_module(root/'content','basic100/extras.json')['rows']}
+    relative_manifest='basic100/extra-audio.json' if ident in extra_ids else 'basic100/audio.json'
+    manifest_path=root/'content'/relative_manifest
+    manifest=read_module(root/'content',relative_manifest)
     require(manifest.get('schemaVersion') == 1 and manifest.get('contentVersion') == focused['contentVersion'], 'stale Basic audio revision')
     phrase = next(p for p in course['phrases'] if p['id'] == ident)
     require(ident in manifest['clips'].get(language, {}), 'register this Basic clip in the manifest first')
     entry = manifest['clips'][language][ident]
     require(entry.get('provider') == 'gtts', 'active Basic audio requires Google authoring provider')
     # Never overwrite an archive alias, even when the Basic concept reuses its bytes.
-    relative = Path('audio')/'basic100'/language/(ident+'.mp3')
+    relative = Path('audio')/'basic100'/('extra' if ident in extra_ids else '')/language/(ident+'.mp3')
     path = (root/relative).resolve()
     require(path == root.resolve()/relative and path.suffix == '.mp3', 'unsafe audio path')
     path.parent.mkdir(parents=True, exist_ok=True)
